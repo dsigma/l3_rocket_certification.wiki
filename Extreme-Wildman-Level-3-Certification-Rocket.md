@@ -15,13 +15,13 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 
 ## Bill of Materials: 
 
-The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubing, 3/16 G10 fiberglass fins, fiberglass nosecone with aluminum tip. A 2ft diameter drogue parachute will be used, with a 10ft diameter main parachute. I'm targeting a decent rate under the main of 15FPS, and a decent rate under drogue of 50FPS. 
+The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubing, 3/16 G10 fiberglass fins, fiberglass nosecone with aluminum tip. A 2ft diameter drogue parachute will be used, with a 10ft diameter main parachute. I'm targeting a decent rate under the main of 15FPS, and a decent rate under drogue of somewhere between 65FPS and 100FPS. 
 
 [Full Bill of Materials](https://docs.google.com/spreadsheet/ccc?key=0ApozAAmjpp5kdFV4QXVXeVdXSGdfeVA0QlVMQ05SLXc&usp=sharing)
 
 ## Recovery System
 
-The rocket will use a RocketMan 3ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. _TODO: confirm the target decent rates work with the as-built rocket masses_. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
+The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. _TODO: confirm the target decent rates work with the as-built rocket masses_. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
 
 The main altimeter will be configured to deploy the drogue 1 second after apogee, and the main at 1000ft AGL. The backup altimeter will be configured to deploy the drogue 2 seconds after apogee, and the main at 750ft AGL. 
 
