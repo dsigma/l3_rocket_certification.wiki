@@ -40,6 +40,9 @@ Open Rocket simulations can be download from [https://github.com/dsigma/l3_rocke
 
 _ADD: screenshots and data from open rocket, flight profile data for both motors_
 
+![OpenRocket Screenshot 1](images/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)
+![OpenRocket Screenshot 2](images/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)
+
 ## Stability Calculations
 
 _ADD: location of CG and CP_
