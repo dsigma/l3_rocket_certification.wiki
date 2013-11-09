@@ -22,6 +22,9 @@ _ADD: construction techniques, motor retainer type, sheer pin specs and calculat
 
 # Calculations and Simulations
 
+Open Rocket simulations can be download from [https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork](https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork)
+
+
 _ADD: screenshots and data from open rocket, flight profile data for both motors_
 
 ## Stability Calculations
