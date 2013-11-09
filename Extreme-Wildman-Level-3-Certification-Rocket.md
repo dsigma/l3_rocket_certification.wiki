@@ -15,18 +15,17 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 
 ## Bill of Materials: 
 
-
 The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubing, 3/16 G10 fiberglass fins, fiberglass nosecone with aluminum tip. A 2ft diameter drogue parachute will be used, with a 10ft diameter main parachute. I'm targeting a decent rate under the main of 15FPS, and a decent rate under drogue of 50FPS. 
 
 [Full Bill of Materials](https://docs.google.com/spreadsheet/ccc?key=0ApozAAmjpp5kdFV4QXVXeVdXSGdfeVA0QlVMQ05SLXc&usp=sharing)
 
 ## Recovery System
 
-The rocket will use a RocketMan 3ft diamater standard parachute for the drogue, and a RocketMan 10ft diamater standard parachute for the main. _TODO: confirm the target decent rates work with the as-built rocket masses_. You can see a table of decent rates onthe rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
+The rocket will use a RocketMan 3ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. _TODO: confirm the target decent rates work with the as-built rocket masses_. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
 
-The main altimiter will be configured to deploy the drogue 1 second after appogee, and the main at 1000ft AGL. The backup altimeter will be configured to deploy the drogue 2 seconds after apogee, and the main at 750ft AGL. 
+The main altimeter will be configured to deploy the drogue 1 second after apogee, and the main at 1000ft AGL. The backup altimeter will be configured to deploy the drogue 2 seconds after apogee, and the main at 750ft AGL. 
 
-_ADD: mathmatical calculations for decent velocity for both dogue and main, power switch types, schematic of all electronics, calculations for chamber PSI for pyro charges_
+_ADD: mathematical calculations for decent velocity for both drogue and main, power switch types, schematic of all electronics, calculations for chamber PSI for pyro charges_
 
 
 # Fabrication
@@ -38,10 +37,15 @@ _ADD: construction techniques, motor retainer type, sheer pin specs and calculat
 Open Rocket simulations can be download from [https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork](https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork)
 
 
-_ADD: screenshots and data from open rocket, flight profile data for both motors_
+_ADD: Update screenshots when parts are in hand and final masses are known_
 
-![OpenRocket Screenshot 1](images/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)
-![OpenRocket Screenshot 2](images/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)
+[![OpenRocket Screenshot 1](images/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)]
+(images/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)
+
+[![OpenRocket Screenshot 2](images/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)](images/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)
+
+[![OpenRocket Screenshot 3](images/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)]
+(images/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)
 
 ## Stability Calculations
 
