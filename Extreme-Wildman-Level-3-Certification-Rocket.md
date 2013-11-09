@@ -2,7 +2,16 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 
 # Specifications
 
-_ADD: Length/Diamater/Weight/Motor Weight(s)/Motor Type(s)/_
+* Kit: [Extreme Wildman](http://www.wildmanrocketry.com/ProductDetail.aspx?product=2889)
+* Length: 98.385in??? _(confirm this exact length)_
+* Diamater: 4in
+* Weight: 15lbs??? _(confirm exact weight)_
+* Motor 1: [CTI 1635K445-17A](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_54_Reload_Kits), 54mm with a 75mm to 54mm adapter
+* Motor 2: [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm
+* Altimeter 1: ARTS-2 (main)
+* Altimeter 2: TeleMetrum (backup)
+* Parachute: [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
+
 
 ## Bill of Materials: 
 
