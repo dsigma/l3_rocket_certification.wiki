@@ -32,6 +32,23 @@ _ADD: mathematical calculations for decent velocity for both drogue and main, po
 
 _ADD: construction techniques, motor retainer type, sheer pin specs and calculations_
 
+## Pre-Assembly Photos
+
+These photos show the layout of the various components, before actual assembly.
+
+[![Pre Assembly 1](images/20140108_215533_Pre_Assembly.jpg)]
+(images/20140108_215533_Pre_Assembly.jpg)
+[![Pre Assembly 1](images/20140108_215601_Pre_Assembly.jpg)]
+(images/20140108_215601_Pre_Assembly.jpg)
+[![Pre Assembly 1](images/20140108_215610_Pre_Assembly.jpg)]
+(images/20140108_215610_Pre_Assembly.jpg)
+[![Pre Assembly 1](images/20140108_215616_Pre_Assembly.jpg)]
+(images/20140108_215616_Pre_Assembly.jpg)
+[![Pre Assembly 1](images/20140108_215648_Pre_Assembly.jpg)]
+(images/20140108_215648_Pre_Assembly.jpg)
+
+
+
 # Calculations and Simulations
 
 Open Rocket simulations can be download from [https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork](https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork)
