@@ -68,7 +68,7 @@ _ADD: Update screenshots when parts are in hand and final masses are known_
 
 ## Stability Calculations
 
-_ADD: location of CG and CP_
+_ADD: location of CG and CP, thrust to weight ratio, max velocity, max altitude_
 
 
 # Testing
