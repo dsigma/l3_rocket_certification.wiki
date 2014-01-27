@@ -13,11 +13,17 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 * Parachute: [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
 
 
-## Bill of Materials: 
+## Materials: 
 
 The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubing, 3/16 G10 fiberglass fins, fiberglass nosecone with aluminum tip. A 2ft diameter drogue parachute will be used, with a 10ft diameter main parachute. I'm targeting a decent rate under the main of 15FPS, and a decent rate under drogue of somewhere between 65FPS and 100FPS. 
 
 [Full Bill of Materials](https://docs.google.com/spreadsheet/ccc?key=0ApozAAmjpp5kdFV4QXVXeVdXSGdfeVA0QlVMQ05SLXc&usp=sharing)
+
+### General Material Selection ahd Fabrication Highlights
+  * West System 105/205 Epoxy will be used throughout rocket
+  * All structural fillets will be reinforced with chopped carbon fiber
+  * Anti-zipper mechanism will be used on shock-cords
+  * 5/16 Rail buttons will be used, suitable for 15/15 rail at OROC launch
 
 ## Recovery System
 
