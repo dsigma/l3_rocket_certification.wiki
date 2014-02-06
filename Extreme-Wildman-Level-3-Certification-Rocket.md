@@ -42,20 +42,40 @@ _ADD: construction techniques, motor retainer type, sheer pin specs and calculat
 
 These photos show the layout of the various components, before actual assembly.
 
-[![Pre Assembly 1](images/20140108_215533_Pre_Assembly.jpg)]
+[![Pre Assembly 1](images/small/20140108_215533_Pre_Assembly.jpg)]
 (images/20140108_215533_Pre_Assembly.jpg)
-[![Pre Assembly 1a](images/20140108_215533_Pre_Assembly_annotated.jpg)]
+[![Pre Assembly 1a](images/small/20140108_215533_Pre_Assembly_annotated.jpg)]
 (images/20140108_215533_Pre_Assembly_annotated.jpg)
-[![Pre Assembly 2](images/20140108_215601_Pre_Assembly.jpg)]
+[![Pre Assembly 2](images/small/20140108_215601_Pre_Assembly.jpg)]
 (images/20140108_215601_Pre_Assembly.jpg)
-[![Pre Assembly 3](images/20140108_215610_Pre_Assembly.jpg)]
+[![Pre Assembly 3](images/small/20140108_215610_Pre_Assembly.jpg)]
 (images/20140108_215610_Pre_Assembly.jpg)
-[![Pre Assembly 4](images/20140108_215616_Pre_Assembly.jpg)]
+[![Pre Assembly 4](images/small/20140108_215616_Pre_Assembly.jpg)]
 (images/20140108_215616_Pre_Assembly.jpg)
-[![Pre Assembly 5](images/20140108_215648_Pre_Assembly.jpg)]
+[![Pre Assembly 5](images/small/20140108_215648_Pre_Assembly.jpg)]
 (images/20140108_215648_Pre_Assembly.jpg)
 
+### Soaking to dissolve mold release
 
+[![Soaking 1](images/small/IMG_20140205_155118.jpg)]
+(images/IMG_20140205_155118.jpg)
+[![Soaking 2](images/small/IMG_20140205_155127.jpg)]
+(images/IMG_20140205_155127.jpg)
+
+### Electronics Bay
+
+[![Electronics Bay 1](images/small/IMG_20140203_181855.jpg)]
+(images/IMG_20140203_181855.jpg)
+[![Electronics Bay 2](images/small/IMG_20140205_181728.jpg)]
+(images/IMG_20140205_181728.jpg)
+[![Electronics Bay 3](images/small/IMG_20140205_181741.jpg)]
+(images/IMG_20140205_181741.jpg)
+[![Electronics Bay 4](images/small/IMG_20140205_181748.jpg)]
+(images/IMG_20140205_181748.jpg)
+[![Electronics Bay 5](images/small/IMG_20140205_181804.jpg)]
+(images/IMG_20140205_181804.jpg)
+[![Electronics Bay 6](images/small/IMG_20140205_181810.jpg)]
+(images/IMG_20140205_181810.jpg)
 
 # Calculations and Simulations
 
