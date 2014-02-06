@@ -84,12 +84,12 @@ Open Rocket simulations can be download from [https://github.com/dsigma/l3_rocke
 
 _ADD: Update screenshots when parts are in hand and final masses are known_
 
-[![OpenRocket Screenshot 1](images/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)]
+[![OpenRocket Screenshot 1](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)]
 (images/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)
 
-[![OpenRocket Screenshot 2](images/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)](images/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)
+[![OpenRocket Screenshot 2](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)](images/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)
 
-[![OpenRocket Screenshot 3](images/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)]
+[![OpenRocket Screenshot 3](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)]
 (images/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)
 
 ## Stability Calculations
