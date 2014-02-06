@@ -55,7 +55,9 @@ These photos show the layout of the various components, before actual assembly.
 [![Pre Assembly 5](images/tiny/20140108_215648_Pre_Assembly.jpg)]
 (images/20140108_215648_Pre_Assembly.jpg)
 
-### Soaking to dissolve mold release
+### Soaking in Water
+
+Fiberglass parts were soaked in water for 24 hours to dissolve any remaining mold release agent on the fiberglass. 
 
 [![Soaking 1](images/tiny/IMG_20140205_155118.jpg)]
 (images/IMG_20140205_155118.jpg)
@@ -63,6 +65,10 @@ These photos show the layout of the various components, before actual assembly.
 (images/IMG_20140205_155127.jpg)
 
 ### Electronics Bay
+
+Eye bolts are 1/4-20 Stainless Steel, which came with the kit, with a top hex nut, a bottom hex nut that is tightened against the lower half of the bulk head, then a nylon-lock nut that is tightened as a jam-nut against the lower hex nut. This is over-engineered, but will provide plenty of strength and avoid vibrating loose.
+
+The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. There should be no need to remove these lock nuts. The lower bulkhead has a pair of hex nuts in a jam-nut configuration for the interior half of the bulk head, and the upper side of the bulk will had a normal hex nut to tighten it down. It is expected that from time to time the avionics sled will need to be removed, and it's very easy to 'break' the jam-nut configuration and remove all the nuts with only fingers. The upper side of the bulk head specifically avoids wing nuts as they are critical load bearing nuts and I don't like wing-nuts for critical applications. I may also setup the upper nuts in a jam-nut configuration, or possibly use a lock washer.
 
 [![Electronics Bay 1](images/tiny/IMG_20140203_181855.jpg)]
 (images/IMG_20140203_181855.jpg)
