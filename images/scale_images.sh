@@ -1,6 +1,6 @@
 #!/bin/bash -x
 
-for i in *.jpg
+for i in *.jpg *.png
 do
   OUTFILE=small/$i
   if [ ! -e $OUTFILE ]
