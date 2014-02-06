@@ -13,7 +13,7 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 * Parachute: [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
 
 
-## Materials: 
+### Materials: 
 
 The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubing, 3/16 G10 fiberglass fins, fiberglass nosecone with aluminum tip. A 2ft diameter drogue parachute will be used, with a 10ft diameter main parachute. I'm targeting a decent rate under the main of 15FPS, and a decent rate under drogue of somewhere between 65FPS and 100FPS. 
 
@@ -25,7 +25,7 @@ The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubi
   * Anti-zipper mechanism will be used on shock-cords
   * 5/16 Rail buttons will be used, suitable for 15/15 rail at OROC launch
 
-## Recovery System
+### Recovery System
 
 The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. _TODO: confirm the target decent rates work with the as-built rocket masses_. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
 
@@ -38,7 +38,7 @@ _ADD: mathematical calculations for decent velocity for both drogue and main, po
 
 _ADD: construction techniques, motor retainer type, sheer pin specs and calculations_
 
-## Pre-Assembly Photos
+### Pre-Assembly Photos
 
 These photos show the layout of the various components, before actual assembly.
 
@@ -98,7 +98,7 @@ _ADD: Update screenshots when parts are in hand and final masses are known_
 [![OpenRocket Screenshot 3](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)]
 (images/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)
 
-## Stability Calculations
+### Stability Calculations
 
 _ADD: location of CG and CP, thrust to weight ratio, max velocity, max altitude_
 
