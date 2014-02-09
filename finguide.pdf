@@ -1,0 +1,161 @@
+%PDF-1.3
+%‚„œ”
+
+1 0 obj
+<< /Type /Catalog
+/Outlines 2 0 R
+/Pages 3 0 R >>
+endobj
+2 0 obj
+<< /Type /Outlines /Count 0 >>
+endobj
+3 0 obj
+<< /Type /Pages
+/Kids [6 0 R
+]
+/Count 1
+/Resources <<
+/ProcSet 4 0 R
+/Font << 
+/F1 8 0 R
+/F2 9 0 R
+/F3 10 0 R >>
+>>
+/MediaBox [0.000 0.000 792.000 1224.000]
+ >>
+endobj
+4 0 obj
+[/PDF /Text ]
+endobj
+5 0 obj
+<<
+/Creator (R and OS php pdf writer, http://www.ros.co.nz)
+/CreationDate (D:20140209)
+>>
+endobj
+6 0 obj
+<< /Type /Page
+/Parent 3 0 R
+/Contents [
+7 0 R
+11 0 R
+]
+>>
+endobj
+7 0 obj
+<<
+/Length 1240 >>
+stream
+
+BT 396.000 1175.504 Td ET
+BT 396.000 1157.008 Td ET
+BT 396.000 1138.512 Td ET
+BT 331.528 1120.016 Td /F1 16.0 Tf  (PayloadBay.com  ) Tj ET
+BT 396.000 1101.520 Td ET
+0.000 0.000 0.000 rg
+0.800 0.800 0.800 RG
+BT 293.584 1091.080 Td /F3 8.0 Tf  (Diameter) Tj ET
+BT 342.368 1091.080 Td /F3 8.0 Tf  (Fins) Tj ET
+BT 371.760 1091.080 Td /F3 8.0 Tf  (Fin Width) Tj ET
+BT 425.392 1091.080 Td /F3 8.0 Tf  (Fin Thickness) Tj ET
+q
+
+Q
+0.000 0.000 0.000 RG
+541.800 612.000 m 
+541.800 650.170 526.087 688.106 499.096 715.096 c
+472.106 742.087 434.170 757.800 396.000 757.800 c
+357.830 757.800 319.894 742.087 292.904 715.096 c
+265.913 688.106 250.200 650.170 250.200 612.000 c
+250.200 573.830 265.913 535.894 292.904 508.904 c
+319.894 481.913 357.830 466.200 396.000 466.200 c
+434.170 466.200 472.106 481.913 499.096 508.904 c
+526.087 535.894 541.800 573.830 541.800 612.000 c s
+396.000 612.000 m 1117.800 612.000 l S
+396.000 612.000 m 35.100 1237.097 l S
+396.000 612.000 m 35.100 -13.097 l S
+1 w [ 2 1 ] 0 d
+396.000 605.250 m 1117.800 605.250 l S
+396.000 618.750 m 1117.800 618.750 l S
+401.846 615.375 m 40.946 1240.472 l S
+390.154 608.625 m 29.254 1233.722 l S
+390.154 615.375 m 29.254 -9.722 l S
+401.846 608.625 m 40.946 -16.472 l S
+1 w [ 100000 ] 0 d
+endstream
+endobj
+
+8 0 obj
+<< /Type /Font
+/Subtype /Type1
+/Name /F1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+endobj
+9 0 obj
+<< /Type /Font
+/Subtype /Type1
+/Name /F2
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+>>
+endobj
+10 0 obj
+<< /Type /Font
+/Subtype /Type1
+/Name /F3
+/BaseFont /Courier-Bold
+/Encoding /WinAnsiEncoding
+>>
+endobj
+11 0 obj
+<<
+/Length 552 >>
+stream
+
+BT 293.584 1076.640 Td /F2 8.0 Tf  (4.05) Tj ET
+BT 342.368 1076.640 Td /F2 8.0 Tf  (3) Tj ET
+BT 371.760 1076.640 Td /F2 8.0 Tf  (8) Tj ET
+BT 425.392 1076.640 Td /F2 8.0 Tf  (.1875) Tj ET
+0.000 0.000 0.000 RG
+1 w
+288.584 1101.520 m 288.584 1072.640 l S
+1 w
+337.368 1101.520 m 337.368 1072.640 l S
+1 w
+366.760 1101.520 m 366.760 1072.640 l S
+1 w
+420.392 1101.520 m 420.392 1072.640 l S
+1 w
+493.416 1101.520 m 493.416 1072.640 l S
+1 w
+288.084 1101.520 m 493.916 1101.520 l S
+288.584 1087.080 m 493.416 1087.080 l S
+288.084 1072.640 m 493.916 1072.640 l S
+endstream
+endobj
+
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000080 00000 n 
+0000000126 00000 n 
+0000000302 00000 n 
+0000000331 00000 n 
+0000000436 00000 n 
+0000000510 00000 n 
+0000001803 00000 n 
+0000001910 00000 n 
+0000002015 00000 n 
+0000002126 00000 n 
+
+trailer
+  << /Size 12
+     /Root 1 0 R
+     /Info 5 0 R
+  >>
+startxref
+2731
+%%EOF
