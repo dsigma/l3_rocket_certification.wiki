@@ -85,6 +85,12 @@ The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. The
 (images/IMG_20140205_181804.jpg)
 [![Electronics Bay 6](images/tiny/IMG_20140205_181810.jpg)]
 (images/IMG_20140205_181810.jpg)
+[![Electronics Bay 6](images/tiny/IMG_20140209_120137.jpg)]
+(images/IMG_20140209_120137.jpg)
+[![Electronics Bay 6](images/tiny/IMG_20140209_120143.jpg)]
+(images/IMG_20140209_120143.jpg)
+[![Electronics Bay 6](images/tiny/IMG_20140209_120153.jpg)]
+(images/IMG_20140209_120153.jpg)
 
 
 ### Aft
@@ -94,8 +100,8 @@ A mixture of epoxy and chopped carbon fiber will be used for structural bonding 
 [![Drawing 2](images/tail_asm_1.png)]
 (images/tail_asm_1.png) 
 
-[![Parts](images/tiny/IMG_20140208_232714.jpg)]
-(images/IMG_20140208_232714.jpg)
+[![Parts](images/tiny/IMG_20140209_134218.jpg)]
+(images/IMG_20140209_134218.jpg)
 [![Parts](images/tiny/IMG_20140208_232727.jpg)]
 (images/IMG_20140208_232727.jpg)
 
@@ -115,12 +121,53 @@ _TODO Add pictures of 10/10 launch lugs_
 [![Parts](images/tiny/IMG_20140208_231033.jpg)]
 (images/IMG_20140208_231033.jpg)
 
-75mm and 54mm Motor Casings
+
+Locating lines were drawn along the length of tubes in varios places, including a line for the launch lugs, lines for where the shear pins will intersect, and lines for where the vents should go. 
+
+[![Parts](images/tiny/IMG_20140209_132134.jpg)]
+(images/IMG_20140209_132134.jpg)
+[![Parts](images/tiny/IMG_20140209_133721.jpg)]
+(images/IMG_20140209_133721.jpg)
+
+
+For fin alignment during epoxying, I generated a paper alignment guide from http://www.payloadbay.com/index.php and used spray adhesive to affix it to a piece of plywood. I then used a table router to route out the center, and screwed in 2x4's from the bottom. 
+
+[![Parts](images/tiny/IMG_20140209_121457.jpg)]
+(images/IMG_20140209_121457.jpg)
+[![Parts](images/tiny/IMG_20140209_122029.jpg)]
+(images/IMG_20140209_122029.jpg)
+[![Parts](images/tiny/IMG_20140209_123818.jpg)]
+(images/IMG_20140209_123818.jpg)
+[![Parts](images/tiny/IMG_20140209_125146.jpg)]
+(images/IMG_20140209_125146.jpg)
+[![Parts](images/tiny/IMG_20140209_125227.jpg)]
+(images/IMG_20140209_125227.jpg)
+[![Parts](images/tiny/IMG_20140209_130258.jpg)]
+(images/IMG_20140209_130258.jpg)
+[![Parts](images/tiny/IMG_20140209_130311.jpg)]
+(images/IMG_20140209_130311.jpg)
+[![Parts](images/tiny/IMG_20140209_130321.jpg)]
+(images/IMG_20140209_130321.jpg)
+[![Parts](images/tiny/.jpg)]
+
+
+
+
+
+75mm and 54mm Motor Casings. An Areopac 74mm to 54mm adapter will be used for an initial test flight of the airframe on the K motor.
 
 [![Parts](images/tiny/IMG_20140208_232828.jpg)]
 (images/IMG_20140208_233031.jpg)
 [![Parts](images/tiny/IMG_20140208_233031.jpg)]
 (images/IMG_20140208_233031.jpg)
+[![Parts](images/tiny/IMG_20140209_113630.jpg)]
+(images/IMG_20140209_113630.jpg)
+[![Parts](images/tiny/IMG_20140209_113641.jpg)]
+(images/IMG_20140209_113641.jpg)
+[![Parts](images/tiny/IMG_20140209_113856.jpg)]
+(images/IMG_20140209_113856.jpg)
+[![Parts](images/tiny/IMG_20140209_113910.jpg)]
+(images/IMG_20140209_113910.jpg)
 
 
 
