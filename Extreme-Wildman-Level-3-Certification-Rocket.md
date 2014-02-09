@@ -108,7 +108,7 @@ A slimline motor retainer will be used to retain the motor. An additional plywoo
 (images/IMG_20140208_231033.jpg)
 
 
-Launch Lugs will be affixed via machine screws. T-Nuts will be epoxied in place on the inside wall of the tube. Two different thread pitches will be used in each location to accommodate launch lugs for both 10/10 and 15/15 rails.
+Launch Lugs will be affixed via 10-24 Steel machine screws. T-Nuts will be epoxied in place on the inside wall of the tube. Two different thread pitches will be used in each location to accommodate launch lugs for both 10/10 and 15/15 rails.
 
 _TODO Add pictures of 10/10 launch lugs_
 
