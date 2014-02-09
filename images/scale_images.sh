@@ -13,4 +13,10 @@ do
   then
     convert -resize 10% $i $OUTFILE
   fi
+
+  OUTFILE=medium/$i
+  if [ ! -e $OUTFILE ]
+  then
+    convert -resize 50% $i $OUTFILE
+  fi
 done
