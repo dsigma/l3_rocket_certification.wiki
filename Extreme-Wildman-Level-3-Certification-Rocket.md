@@ -13,7 +13,7 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 * Parachute: [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
 
 
-## Materials: 
+### Materials: 
 
 The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubing, 3/16 G10 fiberglass fins, fiberglass nosecone with aluminum tip. A 2ft diameter drogue parachute will be used, with a 10ft diameter main parachute. I'm targeting a decent rate under the main of 15FPS, and a decent rate under drogue of somewhere between 65FPS and 100FPS. 
 
@@ -25,7 +25,7 @@ The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubi
   * Anti-zipper mechanism will be used on shock-cords
   * 5/16 Rail buttons will be used, suitable for 15/15 rail at OROC launch
 
-## Recovery System
+### Recovery System
 
 The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. _TODO: confirm the target decent rates work with the as-built rocket masses_. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
 
@@ -38,7 +38,7 @@ _ADD: mathematical calculations for decent velocity for both drogue and main, po
 
 _ADD: construction techniques, motor retainer type, sheer pin specs and calculations_
 
-## Pre-Assembly Photos
+### Pre-Assembly Photos
 
 These photos show the layout of the various components, before actual assembly.
 
@@ -55,7 +55,9 @@ These photos show the layout of the various components, before actual assembly.
 [![Pre Assembly 5](images/tiny/20140108_215648_Pre_Assembly.jpg)]
 (images/20140108_215648_Pre_Assembly.jpg)
 
-### Soaking to dissolve mold release
+### Soaking in Water
+
+Fiberglass parts were soaked in water for 24 hours to dissolve any remaining mold release agent on the fiberglass. 
 
 [![Soaking 1](images/tiny/IMG_20140205_155118.jpg)]
 (images/IMG_20140205_155118.jpg)
@@ -63,6 +65,10 @@ These photos show the layout of the various components, before actual assembly.
 (images/IMG_20140205_155127.jpg)
 
 ### Electronics Bay
+
+Eye bolts are 1/4-20 Stainless Steel, which came with the kit, with a top hex nut, a bottom hex nut that is tightened against the lower half of the bulk head, then a nylon-lock nut that is tightened as a jam-nut against the lower hex nut. This is over-engineered, but will provide plenty of strength and avoid vibrating loose.
+
+The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. There should be no need to remove these lock nuts. The lower bulkhead has a pair of hex nuts in a jam-nut configuration for the interior half of the bulk head, and the upper side of the bulk will had a normal hex nut to tighten it down. It is expected that from time to time the avionics sled will need to be removed, and it's very easy to 'break' the jam-nut configuration and remove all the nuts with only fingers. The upper side of the bulk head specifically avoids wing nuts as they are critical load bearing nuts and I don't like wing-nuts for critical applications. I may also setup the upper nuts in a jam-nut configuration, or possibly use a lock washer.
 
 [![Electronics Bay 1](images/tiny/IMG_20140203_181855.jpg)]
 (images/IMG_20140203_181855.jpg)
@@ -92,7 +98,7 @@ _ADD: Update screenshots when parts are in hand and final masses are known_
 [![OpenRocket Screenshot 3](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)]
 (images/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)
 
-## Stability Calculations
+### Stability Calculations
 
 _ADD: location of CG and CP, thrust to weight ratio, max velocity, max altitude_
 
