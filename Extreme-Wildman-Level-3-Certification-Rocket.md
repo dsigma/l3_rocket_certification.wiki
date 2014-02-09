@@ -36,9 +36,12 @@ _ADD: mathematical calculations for decent velocity for both drogue and main, po
 
 # Fabrication
 
-Assembly procedures will largly follow the instructions from Wildman Rocketry, [https://github.com/dsigma/l3_rocket_certification/blob/master/Extreme_Wildman_Instructions.pdf] . These procedures are tested and proven and known to work well. 
+Assembly procedures will largely follow the instructions from Wildman Rocketry, [Extreme Wildman Instructions][https://github.com/dsigma/l3_rocket_certification/blob/master/Extreme_Wildman_Instructions.pdf] . These procedures are tested and proven and known to work well. 
 
 _ADD: construction techniques, motor retainer type, sheer pin specs and calculations_
+
+[![Drawing 1](images/full_rocket_drawing.png)]
+(images/full_rocket_drawing.png)
 
 ### Pre-Assembly Photos
 
@@ -88,13 +91,43 @@ The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. The
 
 ### Aft
 
-A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings.
-
-[![Drawing 1](images/full_rocket_drawing.png)]
-(images/full_rocket_drawing.png)
+A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings. The interior fillets between the fin root and the motor tube will be done via the injection method. Following that, exterior fillets will be added between the fin and the main motor tube.
 
 [![Drawing 2](images/tail_asm_1.png)]
 (images/tail_asm_1.png) 
+
+[![Parts](images/tiny/IMG_20140208_232714.jpg)]
+(images/IMG_20140208_232714.jpg)
+[![Parts](images/tiny/IMG_20140208_232727.jpg)]
+(images/IMG_20140208_232727.jpg)
+
+
+A slimline motor retainer will be used to retain the motor. An additional plywood centering ring was made to sit just below the lowest centering ring on the motor tube. That plywood will be drilled and machine threaded inserts screwed in, allowing for the slimline screws to be threaded into those and securely mount the slimline to the bottom of the rocket.
+
+[![Parts](images/tiny/IMG_20140208_231322.jpg)]
+(images/IMG_20140208_231322.jpg)
+[![Parts](images/tiny/IMG_20140208_231607.jpg)]
+(images/IMG_20140208_231033.jpg)
+
+
+Launch Lugs will be affixed via machine screws. T-Nuts will be epoxied in place on the inside wall of the tube. Two different thread pitches will be used in each location to accommodate launch lugs for both 10/10 and 15/15 rails.
+
+_TODO Add pictures of 10/10 launch lugs_
+
+[![Parts](images/tiny/IMG_20140208_231033.jpg)]
+(images/IMG_20140208_231033.jpg)
+
+75mm and 54mm Motor Casings
+
+[![Parts](images/tiny/IMG_20140208_232828.jpg)]
+(images/IMG_20140208_233031.jpg)
+[![Parts](images/tiny/IMG_20140208_233031.jpg)]
+(images/IMG_20140208_233031.jpg)
+
+
+
+
+
 
 
 
