@@ -36,9 +36,7 @@ _ADD: mathematical calculations for decent velocity for both drogue and main, po
 
 # Fabrication
 
-Assembly procedures will largely follow the instructions from Wildman Rocketry, [Extreme Wildman Instructions][https://github.com/dsigma/l3_rocket_certification/blob/master/Extreme_Wildman_Instructions.pdf] . These procedures are tested and proven and known to work well. 
-
-_ADD: construction techniques, motor retainer type, sheer pin specs and calculations_
+Assembly procedures will largely follow the instructions from Wildman Rocketry, [Extreme Wildman Instructions](https://github.com/dsigma/l3_rocket_certification/blob/master/Extreme_Wildman_Instructions.pdf) . These procedures are tested and proven and known to work well. 
 
 [![Drawing 1](images/full_rocket_drawing.png)]
 (images/full_rocket_drawing.png)
