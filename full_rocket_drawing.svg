@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="990"
+   height="765"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.47 r22583"
+   sodipodi:docname="full_rocket_drawing.svg">
+  <defs
+     id="defs4">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective10" />
+    <inkscape:perspective
+       id="perspective2902"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2955"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3056"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3145"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3161"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3193"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3245"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3272"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3304"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3333"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3365"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.979899"
+     inkscape:cx="548.50942"
+     inkscape:cy="341.5556"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1005"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-287.36218)">
+    <image
+       y="655.14795"
+       x="24.486176"
+       id="image3147"
+       height="126.78554"
+       width="922.45624"
+       xlink:href="file:///home/paradox/psas/l3_rocket_certification.wiki/images/whole_rocket_openrocket.png" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="729.00476"
+       y="652.97498"
+       id="text2986"><tspan
+         sodipodi:role="line"
+         x="729.00476"
+         y="652.97498"
+         id="tspan2990">Motor</tspan><tspan
+         sodipodi:role="line"
+         x="729.00476"
+         y="665.47498"
+         id="tspan3321">Casing</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="589.09753"
+       y="659.25995"
+       id="text2994"><tspan
+         sodipodi:role="line"
+         id="tspan2996"
+         x="589.09753"
+         y="659.25995">Drogue</tspan><tspan
+         sodipodi:role="line"
+         x="589.09753"
+         y="671.75995"
+         id="tspan3000">Chute</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.86637568px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 442.07605,718.85756 0.8479,-50.13362"
+       id="path3008" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 520,437.14286 517.14286,317.85714"
+       id="path3010"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 420.71429,428.57143 0.71428,-112.14286 45.71429,-47.85714 49.28571,50"
+       id="path3012"
+       transform="translate(0,287.36218)" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="441.42859"
+       y="540.93359"
+       id="text3014"><tspan
+         sodipodi:role="line"
+         x="441.42859"
+         y="540.93359"
+         id="tspan3018">Bulk Plates</tspan><tspan
+         sodipodi:role="line"
+         x="441.42859"
+         y="553.43359"
+         id="tspan3022">&amp; Eyebolts</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="433.57141"
+       y="661.64789"
+       id="text3024"><tspan
+         sodipodi:role="line"
+         x="433.57141"
+         y="661.64789"
+         id="tspan3028">E-Bay</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="375.71429"
+       y="662.7193"
+       id="text3032"><tspan
+         sodipodi:role="line"
+         id="tspan3034"
+         x="375.71429"
+         y="662.7193">Shock</tspan><tspan
+         sodipodi:role="line"
+         x="375.71429"
+         y="675.2193"
+         id="tspan3038">Cord</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="289.64285"
+       y="661.64789"
+       id="text3042"><tspan
+         sodipodi:role="line"
+         id="tspan3044"
+         x="289.64285"
+         y="661.64789">Main</tspan><tspan
+         sodipodi:role="line"
+         x="289.64285"
+         y="674.14789"
+         id="tspan3046">Chute</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="532.89453"
+       y="659.84021"
+       id="text3032-3"><tspan
+         sodipodi:role="line"
+         id="tspan3034-3"
+         x="532.89453"
+         y="659.84021">Shock</tspan><tspan
+         sodipodi:role="line"
+         x="532.89453"
+         y="672.34021"
+         id="tspan3038-7">Cord</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 690.89286,732.00504 1.42857,40.71429"
+       id="path3078" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 788.03572,732.36218 -1.42858,44.28571"
+       id="path3080" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="678.75"
+       y="779.14789"
+       id="text3082"><tspan
+         sodipodi:role="line"
+         id="tspan3084"
+         x="678.75"
+         y="779.14789">Center of</tspan><tspan
+         sodipodi:role="line"
+         x="678.75"
+         y="791.64789"
+         id="tspan3088">Mass</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="766.60718"
+       y="785.93359"
+       id="text3092"><tspan
+         sodipodi:role="line"
+         id="tspan3094"
+         x="766.60718"
+         y="785.93359">Center of</tspan><tspan
+         sodipodi:role="line"
+         x="766.60718"
+         y="798.43359"
+         id="tspan3096">Pressure</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 278.8021,435.18519 276.7818,319.52273 466.69048,269.0151"
+       id="path3151"
+       transform="translate(0,287.36218)" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="378.41522"
+       y="806.26233"
+       id="text3024-3"><tspan
+         sodipodi:role="line"
+         x="378.41522"
+         y="806.26233"
+         id="tspan3028-1">Screws to</tspan><tspan
+         sodipodi:role="line"
+         x="378.41522"
+         y="818.76233"
+         id="tspan3181">Connect EBay</tspan><tspan
+         sodipodi:role="line"
+         x="378.41522"
+         y="831.26233"
+         id="tspan3183">To Body Tube</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="466.95593"
+       y="813.48041"
+       id="text3024-3-9"><tspan
+         sodipodi:role="line"
+         x="466.95593"
+         y="813.48041"
+         id="tspan3183-8">Shear Pins</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 493.92857,454.64286 12.14286,62.14285"
+       id="path3219"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 438.21429,455.71429 -6.07143,60.35714"
+       id="path3225"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 303.21429,433.21429 -1.07143,-41.78572"
+       id="path3227"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 395,432.85714 -7.5,-40.71428"
+       id="path3229"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 544.28572,430.71429 -0.71429,-41.07143"
+       id="path3231"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 608.21429,434.64286 -4.64286,-43.92857"
+       id="path3233"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 742.85714,438.21429 0.35715,-55.35715"
+       id="path3235"
+       transform="translate(0,287.36218)" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="516.65326"
+       y="838.40234"
+       id="text3024-3-9-6"><tspan
+         sodipodi:role="line"
+         x="516.65326"
+         y="838.40234"
+         id="tspan3183-8-9">Charges</tspan><tspan
+         sodipodi:role="line"
+         x="516.65326"
+         y="850.90234"
+         id="tspan3262">(Redundant)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="305.90445"
+       y="787.11725"
+       id="text3024-3-9-6-4"><tspan
+         sodipodi:role="line"
+         x="305.90445"
+         y="787.11725"
+         id="tspan3183-8-9-9">Charges</tspan><tspan
+         sodipodi:role="line"
+         x="305.90445"
+         y="799.61725"
+         id="tspan3262-6">(Redundant)</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 351.53309,500.84511 67.68022,-41.92133"
+       id="path3292"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 522.75394,458.4187 21.71828,82.83251"
+       id="path3294"
+       transform="translate(0,287.36218)" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="673.11072"
+       y="651.81757"
+       id="text2986-2"><tspan
+         sodipodi:role="line"
+         x="673.11072"
+         y="651.81757"
+         id="tspan2990-1">Rail</tspan><tspan
+         sodipodi:role="line"
+         x="673.11072"
+         y="664.31757"
+         id="tspan3323">Button</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="947.62427"
+       y="656.89087"
+       id="text2986-2-7"><tspan
+         sodipodi:role="line"
+         x="947.62427"
+         y="656.89087"
+         id="tspan2990-1-3">Rail</tspan><tspan
+         sodipodi:role="line"
+         x="947.62427"
+         y="669.39087"
+         id="tspan3323-2">Button</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 689.93419,380.88949 4.29315,52.2754"
+       id="path3353"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 931.10811,434.93266 27.52666,-49.49748"
+       id="path3355"
+       transform="translate(0,287.36218)" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="936.51959"
+       y="795.02924"
+       id="text3092-1"><tspan
+         sodipodi:role="line"
+         x="936.51959"
+         y="795.02924"
+         id="tspan3096-3">Slimline</tspan><tspan
+         sodipodi:role="line"
+         x="936.51959"
+         y="807.52924"
+         id="tspan3387">Retainer</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 944.24009,455.64078 11.8693,41.92133"
+       id="path3389"
+       transform="translate(0,287.36218)" />
+  </g>
+</svg>
