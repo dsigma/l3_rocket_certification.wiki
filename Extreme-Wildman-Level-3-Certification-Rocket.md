@@ -27,7 +27,7 @@ The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubi
 
 ### Recovery System
 
-The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. _TODO: confirm the target decent rates work with the as-built rocket masses_. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
+The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
 
 The main altimeter will be configured to deploy the drogue 1 second after apogee, and the main at 1000ft AGL. The backup altimeter will be configured to deploy the drogue 2 seconds after apogee, and the main at 750ft AGL. 
 
@@ -95,7 +95,7 @@ The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. The
 
 ### Aft
 
-A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings. The interior fillets between the fin root and the motor tube will be done via the injection method. Following that, exterior fillets will be added between the fin and the main motor tube.
+A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings. The interior fillets between the fin root and the motor tube will be done via the injection method. Following that, exterior fillets will be added between the fin and the main motor tube. Some fillets will also include colloidal silica as a thickener based on the wildman instruction manual.
 
 [![Drawing 2](images/tail_asm_1.png)]
 (images/tail_asm_1.png) 
