@@ -31,6 +31,8 @@ The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, 
 
 The main altimeter will be configured to deploy the drogue 1 second after apogee, and the main at 1000ft AGL. The backup altimeter will be configured to deploy the drogue 2 seconds after apogee, and the main at 750ft AGL. 
 
+_TODO: Confirm that 1 second and 2 second thresholds are appropriate???_
+
 _ADD: mathematical calculations for decent velocity for both drogue and main, power switch types, schematic of all electronics, calculations for chamber PSI for pyro charges_
 
 
@@ -122,7 +124,7 @@ _TODO Add pictures of 10/10 launch lugs_
 (images/IMG_20140208_231033.jpg)
 
 
-Locating lines were drawn along the length of tubes in varios places, including a line for the launch lugs, lines for where the shear pins will intersect, and lines for where the vents should go. 
+Locating lines were drawn along the length of tubes in various places, including a line for the launch lugs, lines for where the shear pins will intersect, and lines for where the vents should go. 
 
 [![Parts](images/tiny/IMG_20140209_132134.jpg)]
 (images/IMG_20140209_132134.jpg)
