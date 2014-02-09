@@ -36,6 +36,8 @@ _ADD: mathematical calculations for decent velocity for both drogue and main, po
 
 # Fabrication
 
+Assembly procedures will largly follow the instructions from Wildman Rocketry, [https://github.com/dsigma/l3_rocket_certification/blob/master/Extreme_Wildman_Instructions.pdf] . These procedures are tested and proven and known to work well. 
+
 _ADD: construction techniques, motor retainer type, sheer pin specs and calculations_
 
 ### Pre-Assembly Photos
@@ -82,6 +84,19 @@ The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. The
 (images/IMG_20140205_181804.jpg)
 [![Electronics Bay 6](images/tiny/IMG_20140205_181810.jpg)]
 (images/IMG_20140205_181810.jpg)
+
+
+### Aft
+
+A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings.
+
+[![Drawing 1](images/full_rocket_drawing.png)]
+(images/full_rocket_drawing.png)
+
+[![Drawing 2](images/tail_asm_1.png)]
+(images/tail_asm_1.png) 
+
+
 
 # Calculations and Simulations
 
