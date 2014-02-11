@@ -256,6 +256,8 @@ charge_pressure_factor_of_safety =
 Based on the calculations above, I'll need 1.97g of BP for the main charges, and 2.8g of BP for the drogue. 
 
 
+_Note: I double-checked these calculations using the web-based calculator at [http://www.info-central.org/?article=303](http://www.info-central.org/?article=303) ._
+
 
 ### Stability Calculations
 
