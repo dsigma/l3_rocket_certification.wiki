@@ -24,6 +24,8 @@ The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubi
   * All structural fillets will be reinforced with chopped carbon fiber
   * Anti-zipper mechanism will be used on shock-cords
   * 5/16 Rail buttons will be used, suitable for 15/15 rail at OROC launch
+  * Sets of (3) 2-56 nylon shear pins will be used
+  * 1/8" vents in the body tubes
 
 ### Recovery System
 
