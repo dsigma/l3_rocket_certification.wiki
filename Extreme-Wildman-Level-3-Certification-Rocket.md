@@ -118,12 +118,14 @@ A slimline motor retainer will be used to retain the motor. An additional plywoo
 (images/IMG_20140208_231607.jpg)
 
 
-Launch Lugs will be affixed via 10-24 Steel machine screws. T-Nuts will be epoxied in place on the inside wall of the tube. Two different thread pitches will be used in each location to accommodate launch lugs for both 10/10 and 15/15 rails.
-
-_TODO Add pictures of 10/10 launch lugs_
+The 5/16" 1515 launch lugs will be affixed via 10-24 steel machine screws. The 1/4" 1010 Launch lugs will be affixed using 8-32 steel machine screws. T-Nuts will be epoxied in place on the inside wall of the tube. Two different thread pitches will be used in each location to accommodate launch lugs for both 10/10 and 15/15 rails.
 
 [![Parts](images/tiny/IMG_20140208_231033.jpg)]
 (images/IMG_20140208_231033.jpg)
+[![Parts](images/tiny/IMG_20140211_232344.jpg)]
+(images/IMG_20140211_232344.jpg)
+[![Parts](images/tiny/IMG_20140211_232431.jpg)]
+(images/IMG_20140211_232431.jpg)
 
 
 Locating lines were drawn along the length of tubes in various places, including a line for the launch lugs, lines for where the shear pins will intersect, and lines for where the vents should go. 
@@ -155,7 +157,7 @@ For fin alignment during epoxying, I generated a paper alignment guide from http
 75mm and 54mm Motor Casings. An Areopac 74mm to 54mm adapter will be used for an initial test flight of the airframe on the K motor.
 
 [![Parts](images/tiny/IMG_20140208_232828.jpg)]
-(images/IMG_20140208_233031.jpg)
+(images/IMG_20140208_232828.jpg)
 [![Parts](images/tiny/IMG_20140208_233031.jpg)]
 (images/IMG_20140208_233031.jpg)
 [![Parts](images/tiny/IMG_20140209_113630.jpg)]
