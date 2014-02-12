@@ -24,12 +24,16 @@ The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubi
   * All structural fillets will be reinforced with chopped carbon fiber
   * Anti-zipper mechanism will be used on shock-cords
   * 5/16 Rail buttons will be used, suitable for 15/15 rail at OROC launch
+  * Sets of (3) 2-56 nylon shear pins will be used
+  * 1/8" vents in the body tubes
 
 ### Recovery System
 
-The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. _TODO: confirm the target decent rates work with the as-built rocket masses_. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
+The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
 
 The main altimeter will be configured to deploy the drogue 1 second after apogee, and the main at 1000ft AGL. The backup altimeter will be configured to deploy the drogue 2 seconds after apogee, and the main at 750ft AGL. 
+
+_TODO: Confirm that 1 second and 2 second thresholds are appropriate???_
 
 _ADD: mathematical calculations for decent velocity for both drogue and main, power switch types, schematic of all electronics, calculations for chamber PSI for pyro charges_
 
@@ -95,7 +99,7 @@ The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. The
 
 ### Aft
 
-A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings. The interior fillets between the fin root and the motor tube will be done via the injection method. Following that, exterior fillets will be added between the fin and the main motor tube.
+A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings. The interior fillets between the fin root and the motor tube will be done via the injection method. Following that, exterior fillets will be added between the fin and the main motor tube. Some fillets will also include colloidal silica as a thickener based on the wildman instruction manual.
 
 [![Drawing 2](images/tail_asm_1.png)]
 (images/tail_asm_1.png) 
@@ -111,7 +115,7 @@ A slimline motor retainer will be used to retain the motor. An additional plywoo
 [![Parts](images/tiny/IMG_20140208_231322.jpg)]
 (images/IMG_20140208_231322.jpg)
 [![Parts](images/tiny/IMG_20140208_231607.jpg)]
-(images/IMG_20140208_231033.jpg)
+(images/IMG_20140208_231607.jpg)
 
 
 Launch Lugs will be affixed via 10-24 Steel machine screws. T-Nuts will be epoxied in place on the inside wall of the tube. Two different thread pitches will be used in each location to accommodate launch lugs for both 10/10 and 15/15 rails.
@@ -122,7 +126,7 @@ _TODO Add pictures of 10/10 launch lugs_
 (images/IMG_20140208_231033.jpg)
 
 
-Locating lines were drawn along the length of tubes in varios places, including a line for the launch lugs, lines for where the shear pins will intersect, and lines for where the vents should go. 
+Locating lines were drawn along the length of tubes in various places, including a line for the launch lugs, lines for where the shear pins will intersect, and lines for where the vents should go. 
 
 [![Parts](images/tiny/IMG_20140209_132134.jpg)]
 (images/IMG_20140209_132134.jpg)
@@ -147,12 +151,6 @@ For fin alignment during epoxying, I generated a paper alignment guide from http
 [![Parts](images/tiny/IMG_20140209_130311.jpg)]
 (images/IMG_20140209_130311.jpg)
 [![Parts](images/tiny/IMG_20140209_130321.jpg)]
-(images/IMG_20140209_130321.jpg)
-[![Parts](images/tiny/.jpg)]
-
-
-
-
 
 75mm and 54mm Motor Casings. An Areopac 74mm to 54mm adapter will be used for an initial test flight of the airframe on the K motor.
 
@@ -190,6 +188,76 @@ _ADD: Update screenshots when parts are in hand and final masses are known_
 
 [![OpenRocket Screenshot 3](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)]
 (images/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)
+
+## Ejection Charge Calculations
+
+Matlab [code](https://github.com/dsigma/l3_rocket_certification/blob/master/l3_calculations.m) to calculate ejection charge:
+
+~~~
+airframe_diameter = 4.0  %inches
+airframe_radius = airframe_diameter / 2.0;
+number_of_shear_pins = 3
+shear_force_per_shear_pin = 35  % approx 35 pounds to shear a 2-56 nylon screw
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%Calculations for BP charge sizes
+%
+%From http://www.info-central.org/?article=303
+%C * D * D * L = grams of BP Where:
+
+%C - one of the values listed below
+%0.002 = 5 psi
+%0.004 = 10 psi
+%0.006 = 15 psi
+%0.0072 = 18 psi
+%0.008 = 20 psi
+%D = airframe diameter, in inches
+%L = length of the cavity to be pressurized, in inches
+
+charge_psi = 17;
+C = 0.0065;  %from table above
+D = airframe_diameter;    %inches
+Lmain = 24.0 - 5.0;   % inches, compensate for the E-bay
+Ldrogue = 52.0 - 7.0 - 18.0; %inches, compensate for E-Bay and Motor
+
+
+main_grams_of_bp = C * D * D * Lmain
+drogue_grams_of_bp = C * D * D * Ldrogue
+
+% The number of pounds over the expected shear force 
+% necessary for all the shear pins
+ejection_force_necessary = (number_of_shear_pins * shear_force_per_shear_pin)
+charge_force = (pi() * airframe_radius^2 * charge_psi)
+charge_pressure_factor_of_safety = charge_force / ejection_force_necessary
+~~~
+
+Output of code
+
+~~~
+airframe_diameter =
+     4
+number_of_shear_pins =
+     3
+shear_force_per_shear_pin =
+    35
+main_grams_of_bp =
+    1.9760
+drogue_grams_of_bp =
+    2.8080
+ejection_force_necessary =
+   105
+charge_force =
+  213.6283
+charge_pressure_factor_of_safety =
+    2.0346
+~~~
+
+Based on the calculations above, I'll need 1.97g of BP for the main charges, and 2.8g of BP for the drogue. 
+
+
+_Note: I double-checked these calculations using the web-based calculator at [http://www.info-central.org/?article=303](http://www.info-central.org/?article=303) ._
+
 
 ### Stability Calculations
 
