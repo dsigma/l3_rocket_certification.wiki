@@ -118,7 +118,7 @@ A slimline motor retainer will be used to retain the motor. An additional plywoo
 (images/IMG_20140208_231607.jpg)
 
 
-The 5/16" 1515 launch lugs will be affixed via 10-24 steel machine screws. The 1/4" 1010 Launch lugs will be affixed using 8-32 steel machine screws. T-Nuts will be epoxied in place on the inside wall of the tube. Two different thread pitches will be used in each location to accommodate launch lugs for both 10/10 and 15/15 rails.
+The 5/16" 1515 rail buttons will be affixed via 10-24 steel machine screws. The 1/4" 1010 rail buttons will be affixed using 8-32 steel machine screws. T-Nuts will be epoxied in place on the inside wall of the tube. Two different thread pitches will be used in each location to accommodate rail buttons for both 10/10 and 15/15 rails.
 
 [![Parts](images/tiny/IMG_20140208_231033.jpg)]
 (images/IMG_20140208_231033.jpg)
@@ -128,7 +128,7 @@ The 5/16" 1515 launch lugs will be affixed via 10-24 steel machine screws. The 1
 (images/IMG_20140211_232431.jpg)
 
 
-Locating lines were drawn along the length of tubes in various places, including a line for the launch lugs, lines for where the shear pins will intersect, and lines for where the vents should go. 
+Locating lines were drawn along the length of tubes in various places, including a line for the rail buttons, lines for where the shear pins will intersect, and lines for where the vents should go. 
 
 [![Parts](images/tiny/IMG_20140209_132134.jpg)]
 (images/IMG_20140209_132134.jpg)
