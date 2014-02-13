@@ -270,6 +270,8 @@ _ADD: location of CG and CP, thrust to weight ratio, max velocity, max altitude_
 
 _ADD: Yard test of pyros deploying chutes_
 
+_NOTE: Confirm that there is not so much BP to actually stretch the nylon cord_
+
 
 # Checklists
 
