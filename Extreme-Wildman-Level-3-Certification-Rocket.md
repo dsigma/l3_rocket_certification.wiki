@@ -138,6 +138,15 @@ A mixture of epoxy and chopped carbon fiber will be used for structural bonding 
 (images/IMG_20140208_232727.jpg)
 
 
+
+Locating lines were drawn along the length of tubes in various places, including a line for the rail buttons, lines for where the shear pins will intersect, and lines for where the vents should go. 
+
+[![Parts](images/tiny/IMG_20140209_132134.jpg)]
+(images/IMG_20140209_132134.jpg)
+[![Parts](images/tiny/IMG_20140209_133721.jpg)]
+(images/IMG_20140209_133721.jpg)
+
+
 A slimline motor retainer will be used to retain the motor. An additional plywood centering ring was made to sit just below the lowest centering ring on the motor tube. That plywood will be drilled and machine threaded inserts screwed in, allowing for the slimline screws to be threaded into those and securely mount the slimline to the bottom of the rocket.
 
 [![Parts](images/tiny/IMG_20140208_231322.jpg)]
@@ -165,14 +174,6 @@ I buried the T-Nuts for the rail buttons in epoxy on the inside diameter of the 
 (images/IMG_20140215_114753.jpg)
 [![Parts](images/tiny/IMG_20140215_124049.jpg)]
 (images/IMG_20140215_124049.jpg)
-
-
-Locating lines were drawn along the length of tubes in various places, including a line for the rail buttons, lines for where the shear pins will intersect, and lines for where the vents should go. 
-
-[![Parts](images/tiny/IMG_20140209_132134.jpg)]
-(images/IMG_20140209_132134.jpg)
-[![Parts](images/tiny/IMG_20140209_133721.jpg)]
-(images/IMG_20140209_133721.jpg)
 
 
 Motor Tube 
