@@ -103,7 +103,7 @@ Below is the schematic for the electronics bay. Rotary switches are used in a do
 [Schematic SVG](schematic.svg)
 
 [![Schematic](images/schematic.png)]
-(images/schematic.jpg)
+(images/schematic.png)
 
 
 ### Aft
