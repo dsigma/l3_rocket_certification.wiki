@@ -176,14 +176,6 @@ I buried the T-Nuts for the rail buttons in epoxy on the inside diameter of the 
 (images/IMG_20140215_124049.jpg)
 
 
-Motor Tube 
-
-_more to come_
-
-[![Parts](images/tiny/IMG_20140215_124010.jpg)]
-(images/IMG_20140215_124010.jpg)
-
-
 
 For fin alignment during epoxying, I generated a paper alignment guide from http://www.payloadbay.com/index.php and used spray adhesive to affix it to a piece of plywood. I then used a table router to route out the center, and screwed in 2x4's from the bottom. 
 
