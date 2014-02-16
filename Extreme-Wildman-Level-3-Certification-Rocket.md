@@ -174,6 +174,27 @@ I buried the T-Nuts for the rail buttons in epoxy on the inside diameter of the 
 (images/IMG_20140215_114753.jpg)
 [![Parts](images/tiny/IMG_20140215_124049.jpg)]
 (images/IMG_20140215_124049.jpg)
+[![Parts](images/tiny/IMG_20140216_100159.jpg)]
+(images/IMG_20140216_100159.jpg)
+[![Parts](images/tiny/IMG_20140216_100207.jpg)]
+(images/IMG_20140216_100207.jpg)
+[![Parts](images/tiny/IMG_20140216_100234.jpg)]
+(images/IMG_20140216_100234.jpg)
+[![Parts](images/tiny/IMG_20140216_103553.jpg)]
+(images/IMG_20140216_103553.jpg)
+
+Motor Tube
+
+The recovery harness was epoxied to the outside diamater of the motor tube, then buried in epoxy to provide additional mechanical support.
+
+[![Parts](images/tiny/IMG_20140216_093651.jpg)]
+(images/IMG_20140216_093651.jpg)
+[![Parts](images/tiny/IMG_20140216_093704.jpg)]
+(images/IMG_20140216_093704.jpg)
+[![Parts](images/tiny/IMG_20140216_100610.jpg)]
+(images/IMG_20140216_100610.jpg)
+[![Parts](images/tiny/IMG_20140216_103635.jpg)]
+(images/IMG_20140216_103635.jpg)
 
 
 
