@@ -96,6 +96,15 @@ The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. The
 [![Electronics Bay 6](images/tiny/IMG_20140209_120153.jpg)]
 (images/IMG_20140209_120153.jpg)
 
+### Schematic
+
+Below is the schematic for the electronics bay. Rotary switches are used in a double-contact configuration to minimize the possibility of power glitches due to contact vibration during flight. Molex 4 and 8 pin keyed/locking connectors are used. This insures that it's mechanically impossible to connect things incorrectly while in the field. A buzzer circuit was added to this to ease locating the rocket in the field in the event that GPS coordinates are not available from the Telemetrum. 
+
+[Schematic SVG](schematic.svg)
+
+[![Schematic](images/schematic.png)]
+(images/schematic.jpg)
+
 
 ### Aft
 
