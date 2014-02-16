@@ -89,12 +89,16 @@ The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. The
 (images/IMG_20140205_181804.jpg)
 [![Electronics Bay 6](images/tiny/IMG_20140205_181810.jpg)]
 (images/IMG_20140205_181810.jpg)
-[![Electronics Bay 6](images/tiny/IMG_20140209_120137.jpg)]
+[![Electronics Bay 7](images/tiny/IMG_20140209_120137.jpg)]
 (images/IMG_20140209_120137.jpg)
-[![Electronics Bay 6](images/tiny/IMG_20140209_120143.jpg)]
+[![Electronics Bay 8](images/tiny/IMG_20140209_120143.jpg)]
 (images/IMG_20140209_120143.jpg)
-[![Electronics Bay 6](images/tiny/IMG_20140209_120153.jpg)]
+[![Electronics Bay 9](images/tiny/IMG_20140209_120153.jpg)]
 (images/IMG_20140209_120153.jpg)
+[![Electronics Bay 10](images/tiny/IMG_20140215_114829.jpg)]
+(images/IMG_20140215_114829.jpg)
+
+
 
 ### Electronics Sled
 
@@ -134,6 +138,15 @@ A mixture of epoxy and chopped carbon fiber will be used for structural bonding 
 (images/IMG_20140208_232727.jpg)
 
 
+
+Locating lines were drawn along the length of tubes in various places, including a line for the rail buttons, lines for where the shear pins will intersect, and lines for where the vents should go. 
+
+[![Parts](images/tiny/IMG_20140209_132134.jpg)]
+(images/IMG_20140209_132134.jpg)
+[![Parts](images/tiny/IMG_20140209_133721.jpg)]
+(images/IMG_20140209_133721.jpg)
+
+
 A slimline motor retainer will be used to retain the motor. An additional plywood centering ring was made to sit just below the lowest centering ring on the motor tube. That plywood will be drilled and machine threaded inserts screwed in, allowing for the slimline screws to be threaded into those and securely mount the slimline to the bottom of the rocket.
 
 [![Parts](images/tiny/IMG_20140208_231322.jpg)]
@@ -151,13 +164,17 @@ The 5/16" 1515 rail buttons will be affixed via 10-24 steel machine screws. The 
 [![Parts](images/tiny/IMG_20140211_232431.jpg)]
 (images/IMG_20140211_232431.jpg)
 
+I buried the T-Nuts for the rail buttons in epoxy on the inside diameter of the fin tube. I tightened up the screws from the outside to hold the t-nut in place, let the epoxy cure, then unscrewed the screws and cleaned up the hole a bit by hand. For the upper T-Nut, I went ahead and drilled the vent hole directly opposite the T-Nuts, thus allowing me to use the injection method to gravity-drop the epoxy into the backside of the upper t-nuts. Again, I used masking tape to make a dam on either side of the t-nuts to hold the epoxy in place. This will will be sanded such that there is a contour going into the inside wall of the fin tube, as I don't want cords or the parachute to snag on anything. 
 
-Locating lines were drawn along the length of tubes in various places, including a line for the rail buttons, lines for where the shear pins will intersect, and lines for where the vents should go. 
+[![Parts](images/tiny/IMG_20140214_195219.jpg)]
+(images/IMG_20140214_195219.jpg)
+[![Parts](images/tiny/IMG_20140214_195237.jpg)]
+(images/IMG_20140214_195237.jpg)
+[![Parts](images/tiny/IMG_20140215_114753.jpg)]
+(images/IMG_20140215_114753.jpg)
+[![Parts](images/tiny/IMG_20140215_124049.jpg)]
+(images/IMG_20140215_124049.jpg)
 
-[![Parts](images/tiny/IMG_20140209_132134.jpg)]
-(images/IMG_20140209_132134.jpg)
-[![Parts](images/tiny/IMG_20140209_133721.jpg)]
-(images/IMG_20140209_133721.jpg)
 
 
 For fin alignment during epoxying, I generated a paper alignment guide from http://www.payloadbay.com/index.php and used spray adhesive to affix it to a piece of plywood. I then used a table router to route out the center, and screwed in 2x4's from the bottom. 
