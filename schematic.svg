@@ -326,12 +326,12 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.4"
-     inkscape:cx="265.4723"
-     inkscape:cy="320.64296"
+     inkscape:zoom="0.7"
+     inkscape:cx="478.79374"
+     inkscape:cy="530.23526"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
-     showgrid="false"
+     showgrid="true"
      inkscape:window-width="1920"
      inkscape:window-height="1005"
      inkscape:window-x="0"
@@ -354,7 +354,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -362,6 +362,10 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 451.42857,474.50504 450,242.36218 l -40,0 0,-110 80,0 0,-39.999997"
+       id="path4459" />
     <rect
        style="fill:#ffffff;stroke:#000000;stroke-width:7.61941004;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        id="rect2816"
@@ -400,13 +404,6 @@
          x="570.34662"
          y="408.30948"
          id="tspan2876">Battery</tspan></text>
-    <rect
-       style="fill:#ffffff;stroke:#000000;stroke-width:3.52331567;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-       id="rect2816-8-1"
-       width="59.128521"
-       height="52.443459"
-       x="371.26324"
-       y="156.39911" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
@@ -436,6 +433,14 @@
          y="94.862175"
          id="tspan3055">Block</tspan></text>
     <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 492.44937,75.292132 4.79822,-35.102801"
+       id="path3079" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 506.33896,75.54467 500.27805,40.694407"
+       id="path3081" />
+    <path
        sodipodi:type="arc"
        style="fill:#000000;stroke:#ff0000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        id="path2882-8-4"
@@ -445,14 +450,6 @@
        sodipodi:ry="2.1428571"
        d="m 418.57144,597.00507 a 2.5,2.1428571 0 1 1 -5,0 2.5,2.1428571 0 1 1 5,0 z"
        transform="translate(82.691379,-559.08857)" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 492.44937,75.292132 4.79822,-35.102801"
-       id="path3079" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 506.33896,75.54467 500.27805,40.694407"
-       id="path3081" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
@@ -485,6 +482,14 @@
          y="101.17969"
          id="tspan3055-6">Block</tspan></text>
     <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 275.61041,81.609645 4.79822,-35.102801"
+       id="path3079-7" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 289.5,81.862183 283.43909,47.01192"
+       id="path3081-7" />
+    <path
        sodipodi:type="arc"
        style="fill:#000000;stroke:#ff0000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        id="path2882-8-4-3"
@@ -494,14 +499,6 @@
        sodipodi:ry="2.1428571"
        d="m 418.57144,597.00507 a 2.5,2.1428571 0 1 1 -5,0 2.5,2.1428571 0 1 1 5,0 z"
        transform="translate(-134.14758,-552.77105)" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 275.61041,81.609645 4.79822,-35.102801"
-       id="path3079-7" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 289.5,81.862183 283.43909,47.01192"
-       id="path3081-7" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
@@ -535,6 +532,14 @@
          y="963.74976"
          id="tspan3055-9">Block</tspan></text>
     <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 265.63324,963.36371 -4.79822,35.1028"
+       id="path3079-8" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 251.74365,963.11117 6.06091,34.85026"
+       id="path3081-0" />
+    <path
        sodipodi:type="arc"
        style="fill:#000000;stroke:#ff0000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        id="path2882-8-4-9"
@@ -544,14 +549,6 @@
        sodipodi:ry="2.1428571"
        d="m 418.57144,597.00507 a 2.5,2.1428571 0 1 1 -5,0 2.5,2.1428571 0 1 1 5,0 z"
        transform="matrix(-1,0,0,-1,675.39124,1597.7444)" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 265.63324,963.36371 -4.79822,35.1028"
-       id="path3079-8" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 251.74365,963.11117 6.06091,34.85026"
-       id="path3081-0" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
@@ -571,6 +568,14 @@
        y="-962.36218"
        transform="scale(-1,-1)" />
     <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 505.63325,962.64358 -4.79822,35.1028"
+       id="path3079-7-6" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 491.74366,962.39104 6.06091,34.85027"
+       id="path3081-7-3" />
+    <path
        sodipodi:type="arc"
        style="fill:#000000;stroke:#ff0000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        id="path2882-8-4-3-0"
@@ -580,14 +585,6 @@
        sodipodi:ry="2.1428571"
        d="m 418.57144,597.00507 a 2.5,2.1428571 0 1 1 -5,0 2.5,2.1428571 0 1 1 5,0 z"
        transform="matrix(-1,0,0,-1,915.39124,1597.0243)" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 505.63325,962.64358 -4.79822,35.1028"
-       id="path3079-7-6" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 491.74366,962.39104 6.06091,34.85027"
-       id="path3081-7-3" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
@@ -612,13 +609,6 @@
          x="520.3194"
          y="1001.3814"
          id="tspan3113-9-4">E-Match</tspan></text>
-    <rect
-       style="fill:#ffffff;stroke:#000000;stroke-width:5.35273647;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-       id="rect2816-8-1-9"
-       width="138.00221"
-       height="51.862202"
-       x="283.2605"
-       y="780.69464" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
@@ -661,6 +651,14 @@
          x="498.67188"
          y="1032.4598"
          id="tspan3391-6">BP Charge</tspan></text>
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 240.40355,402.10964 -30,0 0,75"
+       id="path3035" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 115.15739,402.07648 34.84261,0.2857 0,75"
+       id="path3037" />
     <rect
        style="fill:#ffffff;stroke:#000000;stroke-width:7.61941004;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        id="rect2816-4"
@@ -687,21 +685,21 @@
        id="rect2816-8-4"
        width="71.326256"
        height="52.497402"
-       x="204.6765"
-       y="372.84235" />
+       x="238.96866"
+       y="381.57208" />
     <text
        xml:space="preserve"
        style="font-size:14px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="239.95001"
-       y="393.63245"
+       x="274.24219"
+       y="402.36218"
        id="text2822-3-9"><tspan
          sodipodi:role="line"
-         x="239.95001"
-         y="393.63245"
+         x="274.24219"
+         y="402.36218"
          id="tspan2876-5">9V</tspan><tspan
          sodipodi:role="line"
-         x="239.95001"
-         y="411.13245"
+         x="274.24219"
+         y="419.86218"
          id="tspan3486">Battery</tspan></text>
     <rect
        style="fill:#ffffff;stroke:#000000;stroke-width:3.87169361;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
@@ -709,38 +707,38 @@
        width="71.326256"
        height="52.497402"
        x="44.221603"
-       y="371.96271" />
+       y="381.96271" />
     <text
        xml:space="preserve"
        style="font-size:14px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
        x="79.495117"
-       y="392.75281"
+       y="402.75281"
        id="text2822-3-9-7"><tspan
          sodipodi:role="line"
          x="79.495117"
-         y="392.75281"
+         y="402.75281"
          id="tspan2876-5-8">9V</tspan><tspan
          sodipodi:role="line"
          x="79.495117"
-         y="410.25281"
+         y="420.25281"
          id="tspan3486-6">Battery</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="88.187782"
-       y="245.93361"
+       x="108.18778"
+       y="245.90907"
        id="text2991-7"><tspan
          sodipodi:role="line"
          id="tspan2993-9"
-         x="88.187782"
-         y="245.93361">Rotary</tspan><tspan
+         x="108.18778"
+         y="245.90907">Rotary</tspan><tspan
          sodipodi:role="line"
-         x="88.187782"
-         y="258.43362"
+         x="108.18778"
+         y="258.40906"
          id="tspan2995-8">Power Switch</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 205,412.36218 -20,0 0,65"
+       d="m 240.35534,413.11979 -20,0 0,65"
        id="path3605" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.91287094px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -774,10 +772,6 @@
        style="fill:none;stroke:#00ff00;stroke-width:1.05822241px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 283.82041,805.81148 134.38016,0"
        id="path4451" />
-    <path
-       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 451.42857,474.50504 450,242.36218 l -40,0 0,-110 80,0 0,-39.999997"
-       id="path4459" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 462.85714,474.50504 460,232.36218 l -40,0 0,-90 80,0 0,-49.999997"
@@ -883,6 +877,13 @@
        style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 465.35714,559.86218 -0.35714,192.5 -60,0 0,150 95,0 0,40"
        id="path4676" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:5.35273646999999997;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       id="rect2816-8-1-9"
+       width="138.00221"
+       height="51.862202"
+       x="283.2605"
+       y="780.69464" />
     <path
        sodipodi:type="arc"
        style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
@@ -940,6 +941,13 @@
        style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 280,102.36218 0,40 100,0 0,350 -130,0"
        id="path4779" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:3.52331567000000012;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       id="rect2816-8-1"
+       width="59.128521"
+       height="52.443459"
+       x="371.26324"
+       y="156.39911" />
     <text
        xml:space="preserve"
        style="font-size:18px;font-style:normal;font-weight:bold;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Charter Bold"
@@ -1114,7 +1122,7 @@
        id="path4945" />
     <g
        id="g4990"
-       transform="translate(-55,70.024536)">
+       transform="translate(-35,70.000003)">
       <rect
          y="197.33765"
          x="140.78345"
@@ -1175,107 +1183,6 @@
          d="M 150.35714,237.71932 160,212.36218"
          style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     </g>
-    <g
-       id="g4990-4"
-       transform="translate(50,70.000003)">
-      <rect
-         y="197.33765"
-         x="140.78345"
-         height="54.467743"
-         width="59.216553"
-         id="rect2816-8-4-3-4-0-4-2"
-         style="fill:#ffffff;stroke:#0000ff;stroke-width:1.03421092;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
-      <path
-         transform="translate(-231.07144,-387.50003)"
-         d="m 418.57144,597.00507 c 0,1.18346 -1.11929,2.14285 -2.5,2.14285 -1.38071,0 -2.5,-0.95939 -2.5,-2.14285 0,-1.18347 1.11929,-2.14286 2.5,-2.14286 1.38071,0 2.5,0.95939 2.5,2.14286 z"
-         sodipodi:ry="2.1428571"
-         sodipodi:rx="2.5"
-         sodipodi:cy="597.00507"
-         sodipodi:cx="416.07144"
-         id="path2882-8-6-9-9"
-         style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-         sodipodi:type="arc" />
-      <path
-         transform="translate(-231.07144,-357.50003)"
-         d="m 418.57144,597.00507 c 0,1.18346 -1.11929,2.14285 -2.5,2.14285 -1.38071,0 -2.5,-0.95939 -2.5,-2.14285 0,-1.18347 1.11929,-2.14286 2.5,-2.14286 1.38071,0 2.5,0.95939 2.5,2.14286 z"
-         sodipodi:ry="2.1428571"
-         sodipodi:rx="2.5"
-         sodipodi:cy="597.00507"
-         sodipodi:cx="416.07144"
-         id="path2882-8-6-5-0-3"
-         style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-         sodipodi:type="arc" />
-      <path
-         transform="translate(-266.07144,-387.50003)"
-         d="m 418.57144,597.00507 c 0,1.18346 -1.11929,2.14285 -2.5,2.14285 -1.38071,0 -2.5,-0.95939 -2.5,-2.14285 0,-1.18347 1.11929,-2.14286 2.5,-2.14286 1.38071,0 2.5,0.95939 2.5,2.14286 z"
-         sodipodi:ry="2.1428571"
-         sodipodi:rx="2.5"
-         sodipodi:cy="597.00507"
-         sodipodi:cx="416.07144"
-         id="path2882-8-6-2-2-7"
-         style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-         sodipodi:type="arc" />
-      <path
-         transform="translate(-266.07144,-357.50003)"
-         d="m 418.57144,597.00507 c 0,1.18346 -1.11929,2.14285 -2.5,2.14285 -1.38071,0 -2.5,-0.95939 -2.5,-2.14285 0,-1.18347 1.11929,-2.14286 2.5,-2.14286 1.38071,0 2.5,0.95939 2.5,2.14286 z"
-         sodipodi:ry="2.1428571"
-         sodipodi:rx="2.5"
-         sodipodi:cy="597.00507"
-         sodipodi:cx="416.07144"
-         id="path2882-8-6-7-8-9"
-         style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-         sodipodi:type="arc" />
-      <path
-         id="path4894-5-8"
-         d="m 150,207.36218 35,0"
-         style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
-      <path
-         id="path4898-3-8"
-         d="m 185,237.8979 10.53571,-25.71429"
-         style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
-      <path
-         id="path4900-79-8"
-         d="M 150.35714,237.71932 160,212.36218"
-         style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
-    </g>
-    <path
-       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 117.43023,382.12597 130,382.36218 l 0,-70"
-       id="path5066" />
-    <path
-       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 129.8046,332.37596 95,332.36218 l 0,-20"
-       id="path5068" />
-    <path
-       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 205,382.36218 -10,0 0,-45 5,0 0,-25"
-       id="path5070" />
-    <path
-       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 200.26274,337.42672 235,337.36218 l 0,-25"
-       id="path5072" />
-    <path
-       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 130.81475,277.0701 130,257.36218 l 25,0 0,220"
-       id="path5074" />
-    <path
-       style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 200.71429,277.71932 200,257.36218 l -25,0 0,220"
-       id="path5076" />
-    <text
-       xml:space="preserve"
-       style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="244.92885"
-       y="244.50504"
-       id="text2991-7-2"><tspan
-         sodipodi:role="line"
-         id="tspan2993-9-4"
-         x="244.92885"
-         y="244.50504">Rotary</tspan><tspan
-         sodipodi:role="line"
-         x="244.92885"
-         y="257.00504"
-         id="tspan2995-8-3">Power Switch</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
@@ -1307,34 +1214,46 @@
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="261.12445"
-       y="356.87216"
+       x="281.32257"
+       y="365.33429"
        id="text5147"><tspan
          sodipodi:role="line"
          id="tspan5149"
-         x="261.12445"
-         y="356.87216"
+         x="281.32257"
+         y="365.33429"
          style="font-size:9px;font-style:italic;-inkscape-font-specification:Bitstream Charter Italic">Computer</tspan><tspan
          sodipodi:role="line"
-         x="261.12445"
-         y="368.12216"
+         x="281.32257"
+         y="376.58429"
          id="tspan5151"
          style="font-size:9px;font-style:italic;-inkscape-font-specification:Bitstream Charter Italic">Battery</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="59.828197"
-       y="355.31335"
+       x="79.984375"
+       y="367.36218"
        id="text5147-3"><tspan
          sodipodi:role="line"
          id="tspan5149-9"
-         x="59.828197"
-         y="355.31335"
+         x="79.984375"
+         y="367.36218"
          style="font-size:9px;font-style:italic;-inkscape-font-specification:Bitstream Charter Italic">Pyro</tspan><tspan
          sodipodi:role="line"
-         x="59.828197"
-         y="366.56335"
+         x="79.984375"
+         y="378.61218"
          id="tspan5151-9"
          style="font-size:9px;font-style:italic;-inkscape-font-specification:Bitstream Charter Italic">Battery</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 115.71429,312.36218 -0.71429,20 35,0 0,-20"
+       id="path3039" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 150,332.36218 25,0 0,145"
+       id="path3041" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 185.71429,478.07647 185,257.36218 l -35,0 0,20"
+       id="path3043" />
   </g>
 </svg>
