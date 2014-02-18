@@ -182,9 +182,7 @@ I found it difficult to create a contour on the middle chunk of epoxy, so I made
 
 
 
-Motor Tube
-
-The recovery harness was epoxied to the outside diamater of the motor tube, then buried in epoxy to provide additional mechanical support.
+The recovery harness was epoxied to the outside diameter of the motor tube and buried in epoxy to provide additional mechanical support. This much epoxy is probably a bit excessive, but meh, I had the epoxy and I don't care about weight... 
 
 [![Parts](images/tiny/IMG_20140216_093651.jpg)]
 (images/IMG_20140216_093651.jpg)
