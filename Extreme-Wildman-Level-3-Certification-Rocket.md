@@ -166,6 +166,8 @@ The 5/16" 1515 rail buttons will be affixed via 10-24 steel machine screws. The 
 
 I buried the T-Nuts for the rail buttons in epoxy on the inside diameter of the fin tube. I tightened up the screws from the outside to hold the t-nut in place, let the epoxy cure, then unscrewed the screws and cleaned up the hole a bit by hand. For the upper T-Nut, I went ahead and drilled the vent hole directly opposite the T-Nuts, thus allowing me to use the injection method to gravity-drop the epoxy into the backside of the upper t-nuts. Again, I used masking tape to make a dam on either side of the t-nuts to hold the epoxy in place. This will will be sanded such that there is a contour going into the inside wall of the fin tube, as I don't want cords or the parachute to snag on anything. 
 
+I found it difficult to create a contour on the middle chunk of epoxy, so I made up some thick 15 minute hobby epoxy, and put a blob on the edge and set the tube at a 30 degree angle such that the blob would flatten out and create a contour. Let that set and flipped it over to do the other side. The technique worked great and there is a nice smooth finish for it.
+
 [![Parts](images/tiny/IMG_20140214_195219.jpg)]
 (images/IMG_20140214_195219.jpg)
 [![Parts](images/tiny/IMG_20140214_195237.jpg)]
