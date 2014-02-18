@@ -164,26 +164,23 @@ The 5/16" 1515 rail buttons will be affixed via 10-24 steel machine screws. The 
 [![Parts](images/tiny/IMG_20140211_232431.jpg)]
 (images/IMG_20140211_232431.jpg)
 
-I buried the T-Nuts for the rail buttons in epoxy on the inside diameter of the fin tube. I tightened up the screws from the outside to hold the t-nut in place, let the epoxy cure, then unscrewed the screws and cleaned up the hole a bit by hand. For the upper T-Nut, I went ahead and drilled the vent hole directly opposite the T-Nuts, thus allowing me to use the injection method to gravity-drop the epoxy into the backside of the upper t-nuts. Again, I used masking tape to make a dam on either side of the t-nuts to hold the epoxy in place. This will will be sanded such that there is a contour going into the inside wall of the fin tube, as I don't want cords or the parachute to snag on anything. 
+I buried the T-Nuts for the rail buttons in epoxy on the inside diameter of the fin tube. I tightened up the screws from the outside to hold the t-nut in place, let the epoxy cure, then unscrewed the screws and cleaned up the hole a bit by hand. For the upper T-Nut, I went ahead and drilled the vent hole directly opposite the T-Nuts, thus allowing me to use the injection method to gravity-drop the epoxy into the backside of the upper t-nuts. Again, I used masking tape to make a dam on either side of the t-nuts to hold the epoxy in place. This will will be sanded such that there is a contour going into the inside wall of the fin tube, as I don't want cords or the parachute to snag on anything. Make sure to epoxy the tail t-nuts in place after putting the motor tube in, otherwise the epoxy will interfere with the motor tube centering rings.
 
 I found it difficult to create a contour on the middle chunk of epoxy, so I made up some thick 15 minute hobby epoxy, and put a blob on the edge and set the tube at a 30 degree angle such that the blob would flatten out and create a contour. Let that set and flipped it over to do the other side. The technique worked great and there is a nice smooth finish for it.
 
-[![Parts](images/tiny/IMG_20140214_195219.jpg)]
-(images/IMG_20140214_195219.jpg)
-[![Parts](images/tiny/IMG_20140214_195237.jpg)]
-(images/IMG_20140214_195237.jpg)
-[![Parts](images/tiny/IMG_20140215_114753.jpg)]
-(images/IMG_20140215_114753.jpg)
+
 [![Parts](images/tiny/IMG_20140215_124049.jpg)]
 (images/IMG_20140215_124049.jpg)
-[![Parts](images/tiny/IMG_20140216_100159.jpg)]
-(images/IMG_20140216_100159.jpg)
 [![Parts](images/tiny/IMG_20140216_100207.jpg)]
 (images/IMG_20140216_100207.jpg)
-[![Parts](images/tiny/IMG_20140216_100234.jpg)]
-(images/IMG_20140216_100234.jpg)
 [![Parts](images/tiny/IMG_20140216_103553.jpg)]
 (images/IMG_20140216_103553.jpg)
+[![Parts](images/tiny/IMG_20140217_205406.jpg)]
+(images/IMG_20140217_205406.jpg)
+[![Parts](images/tiny/IMG_20140217_211916.jpg)]
+(images/IMG_20140217_211916.jpg)
+
+
 
 Motor Tube
 
@@ -197,6 +194,28 @@ The recovery harness was epoxied to the outside diamater of the motor tube, then
 (images/IMG_20140216_100610.jpg)
 [![Parts](images/tiny/IMG_20140216_103635.jpg)]
 (images/IMG_20140216_103635.jpg)
+[![Parts](images/tiny/IMG_20140216_110401.jpg)]
+(images/IMG_20140216_110401.jpg)
+[![Parts](images/tiny/IMG_20140217_104322.jpg)]
+(images/IMG_20140217_104322.jpg)
+[![Parts](images/tiny/IMG_20140217_104929.jpg)]
+(images/IMG_20140217_104929.jpg)
+[![Parts](images/tiny/IMG_20140217_104940.jpg)]
+(images/IMG_20140217_104940.jpg)
+[![Parts](images/tiny/IMG_20140217_105503.jpg)]
+(images/IMG_20140217_105503.jpg)
+[![Parts](images/tiny/IMG_20140217_105529.jpg)]
+(images/IMG_20140217_105529.jpg)
+[![Parts](images/tiny/IMG_20140217_205541.jpg)]
+(images/IMG_20140217_205541.jpg)
+[![Parts](images/tiny/IMG_20140217_205553.jpg)]
+(images/IMG_20140217_205553.jpg)
+[![Parts](images/tiny/IMG_20140217_205609.jpg)]
+(images/IMG_20140217_205609.jpg)
+[![Parts](images/tiny/IMG_20140217_210144.jpg)]
+(images/IMG_20140217_210144.jpg)
+[![Parts](images/tiny/IMG_20140217_210201.jpg)]
+(images/IMG_20140217_210201.jpg)
 
 
 
@@ -217,6 +236,10 @@ For fin alignment during epoxying, I generated a paper alignment guide from http
 [![Parts](images/tiny/IMG_20140209_130311.jpg)]
 (images/IMG_20140209_130311.jpg)
 [![Parts](images/tiny/IMG_20140209_130321.jpg)]
+(images/IMG_20140209_130321.jpg)
+[![Parts](images/tiny/IMG_20140217_210347.jpg)]
+(images/IMG_20140217_210347.jpg)
+
 
 75mm and 54mm Motor Casings. An Areopac 74mm to 54mm adapter will be used for an initial test flight of the airframe on the K motor.
 
