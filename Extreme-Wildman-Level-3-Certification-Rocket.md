@@ -239,6 +239,39 @@ For fin alignment during epoxying, I generated a paper alignment guide from http
 (images/IMG_20140217_210347.jpg)
 
 
+
+To tack the fins in place, a bead of epoxy was run along the motor tube and the root of the fins, the fins were inserted into the tube, rear centering ring put in placed, the fins were clamped such that they were pushed up against the motor tube on the jig and let cure. To confirm, fin tip-to-tip measurements were taken and all of them came out to about 1/32" of an inch of each other, indicating that they were indexed almost exactly 120 degrees from each other as we want. A small amount of epoxy was used on the rear CR to make sure it was sealed up. This was then sanded in preparation for the wood centering ring.
+
+[![Parts](images/tiny/IMG_20140219_212343.jpg)]
+(images/IMG_20140219_212343.jpg)
+[![Parts](images/tiny/IMG_20140219_212840.jpg)]
+(images/IMG_20140219_212840.jpg)
+[![Parts](images/tiny/IMG_20140219_215133.jpg)]
+(images/IMG_20140219_215133.jpg)
+[![Parts](images/tiny/IMG_20140219_215140.jpg)]
+(images/IMG_20140219_215140.jpg)
+[![Parts](images/tiny/IMG_20140219_215147.jpg)]
+(images/IMG_20140219_215147.jpg)
+[![Parts](images/tiny/IMG_20140222_165841.jpg)]
+(images/IMG_20140222_165841.jpg)
+[![Parts](images/tiny/IMG_20140222_170327.jpg)]
+(images/IMG_20140222_170327.jpg)
+
+A mixture of epoxy and chopped carbon was injected into the cavity between the fin tube and the motor tube. It was held at alternate 45 degree angles to get the epoxy to flow up and down the length, then leveled in both planes and let to cure.
+
+[![Parts](images/tiny/IMG_20140222_172903.jpg)]
+(images/IMG_20140222_172903.jpg)
+[![Parts](images/tiny/IMG_20140222_173256.jpg)]
+(images/IMG_20140222_173256.jpg)
+[![Parts](images/tiny/IMG_20140222_175846.jpg)]
+(images/IMG_20140222_175846.jpg)
+
+
+
+
+
+
+
 75mm and 54mm Motor Casings. An Areopac 74mm to 54mm adapter will be used for an initial test flight of the airframe on the K motor.
 
 [![Parts](images/tiny/IMG_20140208_232828.jpg)]
