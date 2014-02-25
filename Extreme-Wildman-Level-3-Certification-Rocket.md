@@ -257,7 +257,7 @@ To tack the fins in place, a bead of epoxy was run along the motor tube and the 
 [![Parts](images/tiny/IMG_20140222_170327.jpg)]
 (images/IMG_20140222_170327.jpg)
 
-A mixture of epoxy and chopped carbon was injected into the cavity between the fin tube and the motor tube. It was held at alternate 45 degree angles to get the epoxy to flow up and down the length, then leveled in both planes and let to cure.
+A mixture of epoxy and chopped carbon was injected into the cavity between the fin tube and the motor tube. It was held at alternate 45 degree angles to get the epoxy to flow up and down the length, then leveled in both planes and let to cure. The epoxy wanted to slowly ooz out of the injection holes (which also indicated that it was full internally), so tape was placed over the holes to slow the rate of oozing.
 
 [![Parts](images/tiny/IMG_20140222_172903.jpg)]
 (images/IMG_20140222_172903.jpg)
@@ -265,6 +265,25 @@ A mixture of epoxy and chopped carbon was injected into the cavity between the f
 (images/IMG_20140222_173256.jpg)
 [![Parts](images/tiny/IMG_20140222_175846.jpg)]
 (images/IMG_20140222_175846.jpg)
+[![Parts](images/tiny/IMG_20140223_220842.jpg)]
+(images/IMG_20140223_220842.jpg)
+[![Parts](images/tiny/IMG_20140224_185039.jpg)]
+(images/IMG_20140224_185039.jpg)
+
+The rear wood centering ring was drilled, and the screw inserts screwed in. The outside of the wood ring and inside pocket at the end of the rocket was coated and shallow filled with epoxy, thus forming a small bath of epoxy. The entire ring was placed in place. The motor was put in and clamped down to ensure that the edge of the motor was in plane with the slimline retainer so that forces would be evenly distributed over the face of the retainer.
+
+[![Parts](images/tiny/IMG_20140224_190941.jpg)]
+(images/IMG_20140224_190941.jpg)
+[![Parts](images/tiny/IMG_20140224_193122.jpg)]
+(images/IMG_20140224_193122.jpg)
+[![Parts](images/tiny/IMG_20140224_193813.jpg)]
+(images/IMG_20140224_193813.jpg)
+[![Parts](images/tiny/IMG_20140224_194500.jpg)]
+(images/IMG_20140224_194500.jpg)
+[![Parts](images/tiny/IMG_20140224_194929.jpg)]
+(images/IMG_20140224_194929.jpg)
+[![Parts](images/tiny/IMG_20140224_201618.jpg)]
+(images/IMG_20140224_201618.jpg)
 
 
 
