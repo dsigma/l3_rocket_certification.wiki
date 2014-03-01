@@ -106,14 +106,24 @@ Below are CAD models of roughly what the electronics sled will look like.
 
 [![Sled 1](images/small/ebay1.png)]
 (images/ebay1.png)
-[![Sled 1](images/small/ebay2.png)]
+[![Sled 2](images/small/ebay2.png)]
 (images/ebay2.png)
-[![Sled 1](images/small/ebay3.png)]
+[![Sled 3](images/small/ebay3.png)]
 (images/ebay3.png)
-[![Sled 1](images/small/ebay4.png)]
+[![Sled 4](images/small/ebay4.png)]
 (images/ebay4.png)
-[![Sled 1](images/small/ebay5.png)]
+[![Sled 5](images/small/ebay5.png)]
 (images/ebay5.png)
+
+I printed out a drawing of the sled plates at a 1:1 scale, then taped them to the fiberglass, traced the edges, then used a spring-punch to transfer the hole centers to the underlying fiberglass. I cut the fiberglass using a diamond blade on a table saw, and drill the holes where the punch had left location marks.
+
+[![Sled 6](images/tiny/IMG_20140228_202027.jpg)]
+(images/IMG_20140228_202027.jpg)
+[![Sled 7](images/tiny/IMG_20140228_202854.jpg)]
+(images/IMG_20140228_202854.jpg)
+[![Sled 8](images/tiny/IMG_20140228_205022.jpg)]
+(images/IMG_20140228_205022.jpg)
+
 
 ### Schematic
 
@@ -287,7 +297,20 @@ The rear wood centering ring was drilled, and the screw inserts screwed in. The 
 
 
 
+External Fin Fillets
 
+[![Parts](images/tiny/IMG_20140226_184600.jpg)]
+(images/IMG_20140226_184600.jpg)
+[![Parts](images/tiny/IMG_20140226_184608.jpg)]
+(images/IMG_20140226_184608.jpg)
+[![Parts](images/tiny/IMG_20140226_190200.jpg)]
+(images/IMG_20140226_190200.jpg)
+[![Parts](images/tiny/IMG_20140226_195049.jpg)]
+(images/IMG_20140226_195049.jpg)
+[![Parts](images/tiny/IMG_20140228_101111.jpg)]
+(images/IMG_20140228_101111.jpg)
+[![Parts](images/tiny/IMG_20140228_101128.jpg)]
+(images/IMG_20140228_101128.jpg)
 
 
 
