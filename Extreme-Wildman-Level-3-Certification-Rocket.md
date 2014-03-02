@@ -117,12 +117,23 @@ Below are CAD models of roughly what the electronics sled will look like.
 
 I printed out a drawing of the sled plates at a 1:1 scale, then taped them to the fiberglass, traced the edges, then used a spring-punch to transfer the hole centers to the underlying fiberglass. I cut the fiberglass using a diamond blade on a table saw, and drill the holes where the punch had left location marks.
 
+I took some aluminum and milled it down to the dimensions that I wanted, then drilled holes for the rotary switches and 4-40 mounting screws. I milled down some aluminum flat bar to make the 4 corner blocks that slide over the 1/4-20 threaded rod.
+
 [![Sled 6](images/tiny/IMG_20140228_202027.jpg)]
 (images/IMG_20140228_202027.jpg)
 [![Sled 7](images/tiny/IMG_20140228_202854.jpg)]
 (images/IMG_20140228_202854.jpg)
 [![Sled 8](images/tiny/IMG_20140228_205022.jpg)]
 (images/IMG_20140228_205022.jpg)
+[![Sled 9](images/tiny/IMG_20140301_141015.jpg)]
+(images/IMG_20140301_141015.jpg)
+[![Sled 10](images/tiny/IMG_20140301_143148.jpg)]
+(images/IMG_20140301_143148.jpg)
+[![Sled 11](images/tiny/IMG_20140301_152035.jpg)]
+(images/IMG_20140301_152035.jpg)
+[![Sled 12](images/tiny/IMG_20140301_152817.jpg)]
+(images/IMG_20140301_152817.jpg)
+
 
 
 ### Schematic
