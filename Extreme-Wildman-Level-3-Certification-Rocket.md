@@ -115,12 +115,7 @@ Below are CAD models of roughly what the electronics sled will look like.
 [![Sled 5](images/small/ebay5.png)]
 (images/ebay5.png)
 
-[![Sled ](images/tiny/IMG_20140305_174151.jpg)]
-(images/IMG_20140305_174151.jpg)
-[![Sled ](images/tiny/IMG_20140305_174208.jpg)]
-(images/IMG_20140305_174208.jpg)
-[![Sled ](images/tiny/IMG_20140305_174303.jpg)]
-(images/IMG_20140305_174303.jpg)
+
 
 
 
@@ -142,7 +137,12 @@ I took some aluminum and milled it down to the dimensions that I wanted, then dr
 (images/IMG_20140301_152035.jpg)
 [![Sled 12](images/tiny/IMG_20140301_152817.jpg)]
 (images/IMG_20140301_152817.jpg)
-
+[![Sled 13](images/tiny/IMG_20140305_174151.jpg)]
+(images/IMG_20140305_174151.jpg)
+[![Sled 14](images/tiny/IMG_20140305_174208.jpg)]
+(images/IMG_20140305_174208.jpg)
+[![Sled 15](images/tiny/IMG_20140305_174303.jpg)]
+(images/IMG_20140305_174303.jpg)
 
 
 ### Schematic
