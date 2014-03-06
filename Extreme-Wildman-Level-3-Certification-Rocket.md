@@ -115,6 +115,15 @@ Below are CAD models of roughly what the electronics sled will look like.
 [![Sled 5](images/small/ebay5.png)]
 (images/ebay5.png)
 
+[![Sled ](images/tiny/IMG_20140305_174151.jpg)]
+(images/IMG_20140305_174151.jpg)
+[![Sled ](images/tiny/IMG_20140305_174208.jpg)]
+(images/IMG_20140305_174208.jpg)
+[![Sled ](images/tiny/IMG_20140305_174303.jpg)]
+(images/IMG_20140305_174303.jpg)
+
+
+
 I printed out a drawing of the sled plates at a 1:1 scale, then taped them to the fiberglass, traced the edges, then used a spring-punch to transfer the hole centers to the underlying fiberglass. I cut the fiberglass using a diamond blade on a table saw, and drill the holes where the punch had left location marks.
 
 I took some aluminum and milled it down to the dimensions that I wanted, then drilled holes for the rotary switches and 4-40 mounting screws. I milled down some aluminum flat bar to make the 4 corner blocks that slide over the 1/4-20 threaded rod.
@@ -166,6 +175,12 @@ Locating lines were drawn along the length of tubes in various places, including
 (images/IMG_20140209_132134.jpg)
 [![Parts](images/tiny/IMG_20140209_133721.jpg)]
 (images/IMG_20140209_133721.jpg)
+
+
+The tube ends were not quite square, which was causing alignment issues when butting the ends to each other on the E-Bay and for the motor-to-slimline face and the e-bay bulk plates. I used a square to figure out which side was "high", and put a piece of 80-grit sand paper on a flat surface and sanded the end, pushing harder on the high side then the low side. I did this over a few iterations, sanding then re-checking until it was pretty much square.
+
+[![Parts](images/tiny/IMG_20140302_150239.jpg)]
+(images/IMG_20140302_150239.jpg)
 
 
 A slimline motor retainer will be used to retain the motor. An additional plywood centering ring was made to sit just below the lowest centering ring on the motor tube. That plywood will be drilled and machine threaded inserts screwed in, allowing for the slimline screws to be threaded into those and securely mount the slimline to the bottom of the rocket.
@@ -322,7 +337,8 @@ External Fin Fillets
 (images/IMG_20140228_101111.jpg)
 [![Parts](images/tiny/IMG_20140228_101128.jpg)]
 (images/IMG_20140228_101128.jpg)
-
+[![Parts](images/tiny/IMG_20140301_111554.jpg)]
+(images/IMG_20140301_111554.jpg)
 
 
 75mm and 54mm Motor Casings. An Areopac 74mm to 54mm adapter will be used for an initial test flight of the airframe on the K motor.
