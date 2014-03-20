@@ -143,6 +143,14 @@ I took some aluminum and milled it down to the dimensions that I wanted, then dr
 (images/IMG_20140305_174208.jpg)
 [![Sled 15](images/tiny/IMG_20140305_174303.jpg)]
 (images/IMG_20140305_174303.jpg)
+[![Sled 16](images/tiny/IMG_20140316_210533.jpg)]
+(images/IMG_20140316_210533.jpg)
+[![Sled 17](images/tiny/IMG_20140316_210544.jpg)]
+(images/IMG_20140316_210544.jpg)
+[![Sled 18](images/tiny/IMG_20140316_210621.jpg)]
+(images/IMG_20140316_210621.jpg)
+
+
 
 I fit and located the upper tube onto the e-bay tube, then taped it in place. Drilled the first hole then installed the screw to make sure it didn't rotate while I was drilling the other 2 holes. I epoxied the T-Nuts in place on the inside, then set the whole assembly on top of the lower tube, made sure to align it properly with the mid-fin, such that when the telemetrum is installed it will be facing forwards, taped it, and drilled holes for the shear pins. I found that it was easiest if I just mashed the shear pins into the holes. Trying to screw them into place didn't really work. To manually remove them, I ended up clipping the head off and pushing them through the hole with a punch.
 
