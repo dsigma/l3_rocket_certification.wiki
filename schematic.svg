@@ -327,8 +327,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.979899"
-     inkscape:cx="405.65588"
-     inkscape:cy="261.68765"
+     inkscape:cx="277.81694"
+     inkscape:cy="906.10963"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -636,10 +636,10 @@
          sodipodi:role="line"
          x="257.42676"
          y="1019.9598"
-         id="tspan3113-9-8">Main Primary</tspan><tspan
+         id="tspan3113-9-8">Drogue Primary</tspan><tspan
          sodipodi:role="line"
          x="257.42676"
-         y="1032.4598"
+         y="1032.4597"
          id="tspan3391">BP Charge</tspan></text>
     <text
        xml:space="preserve"
@@ -650,10 +650,10 @@
          sodipodi:role="line"
          x="498.67188"
          y="1019.9598"
-         id="tspan3113-9-8-0">Main Backup</tspan><tspan
+         id="tspan3113-9-8-0">Drogue Backup</tspan><tspan
          sodipodi:role="line"
          x="498.67188"
-         y="1032.4598"
+         y="1032.4597"
          id="tspan3391-6">BP Charge</tspan></text>
     <path
        style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -796,7 +796,7 @@
          sodipodi:role="line"
          x="441.875"
          y="32.362183"
-         id="tspan3113-9-8-0-7">Drogue Backup</tspan><tspan
+         id="tspan3113-9-8-0-7">Main Backup</tspan><tspan
          sodipodi:role="line"
          x="441.875"
          y="44.862183"
@@ -810,7 +810,7 @@
          sodipodi:role="line"
          x="232.37181"
          y="34.414646"
-         id="tspan3113-9-8-0-7-8">Drogue Primary</tspan><tspan
+         id="tspan3113-9-8-0-7-8">Main Primary</tspan><tspan
          sodipodi:role="line"
          x="232.37181"
          y="46.914646"
