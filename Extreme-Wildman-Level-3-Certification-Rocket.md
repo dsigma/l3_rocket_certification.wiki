@@ -406,7 +406,7 @@ The 2ft drogue parachute will be deployed at apogee. This parachute will be drag
 The rocket will descend, to about 1000ft above ground level, at which point the 10ft main parachute will deploy. This will be blown-out. It's packed tighter then the drogue due to it's size, and the BP charge well will be under it (with a Kevlar cloth between them of course), and it will pressurize the tube, shear the 2-56 shear pins, and blow the whole parachute out. 
 
 [![Parachutes](images/medium/parachutes.png)]
-(images/parachutes.pnj)
+(images/parachutes.png)
 
 
 
