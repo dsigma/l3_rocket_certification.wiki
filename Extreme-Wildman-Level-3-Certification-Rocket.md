@@ -380,6 +380,30 @@ External Fin Fillets
 (images/IMG_20140301_111554.jpg)
 [![Parts](images/tiny/IMG_20140308_160214.jpg)]
 (images/IMG_20140308_160214.jpg)
+[![Parts](images/tiny/IMG_20140323_121554.jpg)]
+(images/IMG_20140323_121554.jpg)
+
+
+The nose cone was built to allow some extra space above the parachute for the shock cord. I epoxied the two bulk plates together, then let the epoxy squish out the edges of the plates and affixed it to the top of the coupler. Let that cure, and epoxied it into the nosecone itself. I drilled a small vent hole in the bulk plate to allow for air transfer while I inserted the coupler into the nosecone itself. After that cured, I added additional re-enforcing epoxy to the interior of the coupler.
+
+[![Parts](images/tiny/IMG_20140330_110123.jpg)]
+(images/IMG_20140330_110123.jpg)
+[![Parts](images/tiny/IMG_20140330_112444.jpg)]
+(images/IMG_20140330_112444.jpg)
+[![Parts](images/tiny/IMG_20140330_210314.jpg)]
+(images/IMG_20140330_210314.jpg)
+[![Parts](images/tiny/IMG_20140330_210403.jpg)]
+(images/IMG_20140330_210403.jpg)
+[![Parts](images/tiny/IMG_20140330_210816.jpg)]
+(images/IMG_20140330_210816.jpg)
+[![Parts](images/tiny/IMG_20140330_213017.jpg)]
+(images/IMG_20140330_213017.jpg)
+[![Parts](images/tiny/IMG_20140330_213104.jpg)]
+(images/IMG_20140330_213104.jpg)
+[![Parts](images/tiny/IMG_20140331_211950.jpg)]
+(images/IMG_20140331_211950.jpg)
+[![Parts](images/tiny/IMG_20140402_210352.jpg)]
+(images/IMG_20140402_210352.jpg)
 
 
 75mm and 54mm Motor Casings. An Areopac 74mm to 54mm adapter will be used for an initial test flight of the airframe on the K motor.
