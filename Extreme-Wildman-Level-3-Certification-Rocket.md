@@ -476,14 +476,14 @@ Drogue Testing went as planned. Of particular note, in the slow motion video, yo
 [![Recovery Testing](images/tiny/IMG_20140413_150627.jpg)](images/IMG_20140413_150627.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_153503.jpg)](images/IMG_20140413_153503.jpg)
 
-Normal speed video of drogue test 3
+Normal speed video of drogue test 3, [Normal Speed Video](images/video/20140413_Recovery_Test3_short.avi)
 
 [![Recovery Testing](images/small/20140413_Recovery_Test3_00274.jpg)](images/20140413_Recovery_Test3_00274.jpg)
 [![Recovery Testing](images/small/20140413_Recovery_Test3_00275.jpg)](images/20140413_Recovery_Test3_00275.jpg)
 [![Recovery Testing](images/small/20140413_Recovery_Test3_00276.jpg)](images/20140413_Recovery_Test3_00276.jpg)
 [![Recovery Testing](images/small/20140413_Recovery_Test3_00277.jpg)](images/20140413_Recovery_Test3_00277.jpg)
 
-Slow Motion video of drogue test 3
+Slow Motion video of drogue test 3, [Slow Motion Video](images/video/20140413_Recovery_Test3_Slow_short.avi)
 
 [![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02145.jpg)](images/20140413_Recovery_Test3__Slow02145.jpg)
 [![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02146.jpg)](images/20140413_Recovery_Test3__Slow02146.jpg)
