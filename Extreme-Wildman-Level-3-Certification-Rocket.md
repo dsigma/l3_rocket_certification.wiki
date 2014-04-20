@@ -433,6 +433,56 @@ The rocket will descend, to about 1000ft above ground level, at which point the 
 (images/parachutes.png)
 
 
+### Recovery Testing
+
+To fire the pyros remotely, I connected a pair of wires inside the E-Bay to where the flight computer would normally connect to the charge-well wires. I then fished the wire out the switch holes on the side of the E-Bay. I chopped the end of a power cord and stripped two of the wires, then clipped alligator clips on to it, then took my 100ft extension cord and plugged it into the hacked cord. The prongs on the other end of the extension cord were perfectly aligned to simply touch a 9V battery to the prongs and provide current to the e-match in the charge well. In order to maintain pressure in the drogue cavity, I had to custom cut a 2x4 and put it in the motor casing and tighten it up. I also had to put screws in the holes for the launch lugs, otherwise it would vent pressure to the outside when they fired.
+
+[![Recovery Testing](images/tiny/IMG_20140413_122104.jpg)](images/IMG_20140413_122104.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_145021.jpg)](images/IMG_20140413_145021.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_145033.jpg)](images/IMG_20140413_145033.jpg)
+
+
+I measured out the exact weight of BP that was called for on each test using a jewelers scale. I happened to have some old chemistry tools from my childhood chemistry kit, which came in handy for this. 
+
+[![Recovery Testing](images/tiny/IMG_20140413_144947.jpg)](images/IMG_20140413_144947.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_134606.jpg)](images/IMG_20140413_134606.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_145239.jpg)](images/IMG_20140413_145239.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_134815.jpg)](images/IMG_20140413_134815.jpg)
+
+
+Drogue Testing went as planned. Of particular note, in the slow motion video, you can see the light from the BP charge going off through the tube just before the tubes separate. Super cool!
+
+Test 1: 2.1g BP, worked as expected
+Test 2: 2.8g BP, worked as expected
+Test 3: 3.02g BP, worked as expected
+
+
+[![Recovery Testing](images/tiny/IMG_20140413_122034.jpg)](images/IMG_20140413_122034.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_122042.jpg)](images/IMG_20140413_122042.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_122621.jpg)](images/IMG_20140413_122621.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_122625.jpg)](images/IMG_20140413_122625.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_122631.jpg)](images/IMG_20140413_122631.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_122636.jpg)](images/IMG_20140413_122636.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_150549.jpg)](images/IMG_20140413_150549.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_150559.jpg)](images/IMG_20140413_150559.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_150606.jpg)](images/IMG_20140413_150606.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_150611.jpg)](images/IMG_20140413_150611.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_150627.jpg)](images/IMG_20140413_150627.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_153503.jpg)](images/IMG_20140413_153503.jpg)
+
+Main Testing
+
+Test 4:, 1.4g BP, failed to fully pull chute bag from tube
+Test 5:, 1.97g BP, failed to fully pull chute bag from tube
+
+[![Recovery Testing](images/tiny/IMG_20140413_153513.jpg)](images/IMG_20140413_153513.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_163815.jpg)](images/IMG_20140413_163815.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_163838.jpg)](images/IMG_20140413_163838.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_163848.jpg)](images/IMG_20140413_163848.jpg)
+[![Recovery Testing](images/tiny/IMG_20140413_165836.jpg)](images/IMG_20140413_165836.jpg)
+
+
+
 
 
 # Calculations and Simulations
