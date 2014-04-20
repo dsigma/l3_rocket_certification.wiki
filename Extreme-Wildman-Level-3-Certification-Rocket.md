@@ -452,10 +452,15 @@ I measured out the exact weight of BP that was called for on each test using a j
 
 Drogue Testing went as planned. Of particular note, in the slow motion video, you can see the light from the BP charge going off through the tube just before the tubes separate. Super cool!
 
-Test 1: 2.1g BP, worked as expected
-Test 2: 2.8g BP, worked as expected
-Test 3: 3.02g BP, worked as expected
-
+  * Test 1: 2.1g BP, worked as expected
+    * [Normal Speed Video](images/video/20140413_Recovery_Test1_short.avi)
+    * [Slow Motion Video](images/video/20140413_Recovery_Test1_Slow_short.avi)
+  * Test 2: 2.8g BP, worked as expected
+    * [Normal Speed Video](images/video/20140413_Recovery_Test2_short.avi)
+    * [Slow Motion Video](images/video/20140413_Recovery_Test2_Slow_short.avi)
+  * Test 3: 3.02g BP, worked as expected
+    * [Normal Speed Video](images/video/20140413_Recovery_Test3_short.avi)
+    * [Slow Motion Video](images/video/20140413_Recovery_Test3_Slow_short.avi)
 
 [![Recovery Testing](images/tiny/IMG_20140413_122034.jpg)](images/IMG_20140413_122034.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_122042.jpg)](images/IMG_20140413_122042.jpg)
@@ -472,8 +477,13 @@ Test 3: 3.02g BP, worked as expected
 
 Main Testing
 
-Test 4:, 1.4g BP, failed to fully pull chute bag from tube
-Test 5:, 1.97g BP, failed to fully pull chute bag from tube
+  * Test 4:, 1.4g BP, failed to fully pull chute bag from tube
+    * [Normal Speed Video](images/video/20140413_Recovery_Test4_short.avi)
+    * [Slow Motion Video](images/video/20140413_Recovery_Test4_Slow_short.avi)
+  * Test 5:, 1.97g BP, failed to fully pull chute bag from tube
+    * [Normal Speed Video](images/video/20140413_Recovery_Test5_short.avi)
+    * [Slow Motion Video](images/video/20140413_Recovery_Test5_Slow_short.avi)
+
 
 [![Recovery Testing](images/tiny/IMG_20140413_153513.jpg)](images/IMG_20140413_153513.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_163815.jpg)](images/IMG_20140413_163815.jpg)
