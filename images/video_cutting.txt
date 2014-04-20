@@ -20,4 +20,6 @@ ffmpeg -i 20140413_Recovery_Test3_Slow.MOV  -ss 00:01:11 -t 00:00:02 -an -f imag
 convert -loop 0 output*.gif 20140413_Recovery_Test3_Slow.gif
 
 
+rm output*.gif; ffmpeg -i 20140413_Recovery_Test5_short.avi  -ss 00:00:00.5 -t 00:00:03 -an -f image2 -r 15 -s cga output_%05d.gif
+convert -loop 0 output*.gif  20140413_Recovery_Test5_short.gif
 
