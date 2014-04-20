@@ -485,6 +485,8 @@ Normal speed video of drogue test 3, Normal Speed Video: [https://github.com/dsi
 
 Slow Motion video of drogue test 3, Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test3_Slow_short.avi](images/video/20140413_Recovery_Test3_Slow_short.avi)
 
+[![Recovery Testing](images/video/20140413_Recovery_Test3_Slow.gif)](images/video/20140413_Recovery_Test3_Slow.gif)
+
 [![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02145.jpg)](images/20140413_Recovery_Test3__Slow02145.jpg)
 [![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02146.jpg)](images/20140413_Recovery_Test3__Slow02146.jpg)
 [![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02147.jpg)](images/20140413_Recovery_Test3__Slow02147.jpg)
