@@ -477,6 +477,8 @@ Drogue Testing went as planned. Of particular note, in the slow motion video, yo
 
 Main Testing
 
+The main parachute ended up being packed too tightly in the upper tube. After putting the e-bay in, the tube simply doesn't have the necessary cubic volume to hold the chute and bag loosely. This requires a minor design modification. The standard 24" tube will be replaced with a 36" tube to allow for packing the parachute loosely, and make it easier for the main parachute to come out and avoid getting stuck. 
+
   * Test 4:, 1.4g BP, failed to fully pull chute bag from tube
     * [Normal Speed Video](images/video/20140413_Recovery_Test4_short.avi)
     * [Slow Motion Video](images/video/20140413_Recovery_Test4_Slow_short.avi)
