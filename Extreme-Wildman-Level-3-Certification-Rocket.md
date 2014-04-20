@@ -556,6 +556,8 @@ The main parachute ended up being packed too tightly in the upper tube. After pu
 
 Main Test 5 slow motion images, Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test5_Slow_short.avi)
 
+[![Recovery Testing](images/video/20140413_Recovery_Test5_Slow.gif)](images/video/20140413_Recovery_Test5_Slow.gif)
+
 [![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01435.jpg)](images/20140413_Recovery_Test5_Slow01435.jpg)
 [![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01436.jpg)](images/20140413_Recovery_Test5_Slow01436.jpg)
 [![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01437.jpg)](images/20140413_Recovery_Test5_Slow01437.jpg)
