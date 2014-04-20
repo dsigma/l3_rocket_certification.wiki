@@ -462,6 +462,7 @@ Drogue Testing went as planned. Of particular note, in the slow motion video, yo
     * [Normal Speed Video](images/video/20140413_Recovery_Test3_short.avi)
     * [Slow Motion Video](images/video/20140413_Recovery_Test3_Slow_short.avi)
 
+
 [![Recovery Testing](images/tiny/IMG_20140413_122034.jpg)](images/IMG_20140413_122034.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_122042.jpg)](images/IMG_20140413_122042.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_122621.jpg)](images/IMG_20140413_122621.jpg)
@@ -474,6 +475,64 @@ Drogue Testing went as planned. Of particular note, in the slow motion video, yo
 [![Recovery Testing](images/tiny/IMG_20140413_150611.jpg)](images/IMG_20140413_150611.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_150627.jpg)](images/IMG_20140413_150627.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_153503.jpg)](images/IMG_20140413_153503.jpg)
+
+Normal speed video of drogue test 3
+
+[![Recovery Testing](images/small/20140413_Recovery_Test3_00274.jpg)](images/20140413_Recovery_Test3_00274.jpg)
+[![Recovery Testing](images/small/20140413_Recovery_Test3_00275.jpg)](images/20140413_Recovery_Test3_00275.jpg)
+[![Recovery Testing](images/small/20140413_Recovery_Test3_00276.jpg)](images/20140413_Recovery_Test3_00276.jpg)
+[![Recovery Testing](images/small/20140413_Recovery_Test3_00277.jpg)](images/20140413_Recovery_Test3_00277.jpg)
+
+Slow Motion video of drogue test 3
+
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02145.jpg)](images/20140413_Recovery_Test3__Slow02145.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02146.jpg)](images/20140413_Recovery_Test3__Slow02146.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02147.jpg)](images/20140413_Recovery_Test3__Slow02147.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02148.jpg)](images/20140413_Recovery_Test3__Slow02148.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02149.jpg)](images/20140413_Recovery_Test3__Slow02149.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02150.jpg)](images/20140413_Recovery_Test3__Slow02150.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02151.jpg)](images/20140413_Recovery_Test3__Slow02151.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02152.jpg)](images/20140413_Recovery_Test3__Slow02152.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02153.jpg)](images/20140413_Recovery_Test3__Slow02153.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02154.jpg)](images/20140413_Recovery_Test3__Slow02154.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02155.jpg)](images/20140413_Recovery_Test3__Slow02155.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02156.jpg)](images/20140413_Recovery_Test3__Slow02156.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02157.jpg)](images/20140413_Recovery_Test3__Slow02157.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02158.jpg)](images/20140413_Recovery_Test3__Slow02158.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02159.jpg)](images/20140413_Recovery_Test3__Slow02159.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02160.jpg)](images/20140413_Recovery_Test3__Slow02160.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02161.jpg)](images/20140413_Recovery_Test3__Slow02161.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02162.jpg)](images/20140413_Recovery_Test3__Slow02162.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02163.jpg)](images/20140413_Recovery_Test3__Slow02163.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02164.jpg)](images/20140413_Recovery_Test3__Slow02164.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02165.jpg)](images/20140413_Recovery_Test3__Slow02165.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02166.jpg)](images/20140413_Recovery_Test3__Slow02166.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02167.jpg)](images/20140413_Recovery_Test3__Slow02167.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02168.jpg)](images/20140413_Recovery_Test3__Slow02168.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02169.jpg)](images/20140413_Recovery_Test3__Slow02169.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02170.jpg)](images/20140413_Recovery_Test3__Slow02170.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02171.jpg)](images/20140413_Recovery_Test3__Slow02171.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02172.jpg)](images/20140413_Recovery_Test3__Slow02172.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02173.jpg)](images/20140413_Recovery_Test3__Slow02173.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02174.jpg)](images/20140413_Recovery_Test3__Slow02174.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02175.jpg)](images/20140413_Recovery_Test3__Slow02175.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02176.jpg)](images/20140413_Recovery_Test3__Slow02176.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02177.jpg)](images/20140413_Recovery_Test3__Slow02177.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02178.jpg)](images/20140413_Recovery_Test3__Slow02178.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02179.jpg)](images/20140413_Recovery_Test3__Slow02179.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02180.jpg)](images/20140413_Recovery_Test3__Slow02180.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02181.jpg)](images/20140413_Recovery_Test3__Slow02181.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02182.jpg)](images/20140413_Recovery_Test3__Slow02182.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02183.jpg)](images/20140413_Recovery_Test3__Slow02183.jpg)
+[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02184.jpg)](images/20140413_Recovery_Test3__Slow02184.jpg)
+
+
+
+
+
+
+
+
 
 Main Testing
 
