@@ -1,5 +1,7 @@
 #!/bin/bash -x
 
+
+
 for i in *.jpg *.png
 do
   OUTFILE=small/$i
@@ -20,3 +22,8 @@ do
     convert -resize 50% $i $OUTFILE
   fi
 done
+
+
+echo Run this if you need to put stuff into the wiki
+echo 'for i in *20140413*.jpg; do echo "[![Parts](images/tiny/$i)](images/$i)"; done'
+
