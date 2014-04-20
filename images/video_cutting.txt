@@ -14,3 +14,10 @@ To convert a video to an image sequence
 
 ffmpeg -i 20140413_Recovery_Test3.mp4 -an -f image2 "20140413_Recovery_Test3_%05d.jpg"
 
+
+To make an anminated gif
+ffmpeg -i 20140413_Recovery_Test3_Slow.MOV  -ss 00:01:11 -t 00:00:02 -an -f image2 -r 15 output_%05d.gif
+convert -loop 0 output*.gif 20140413_Recovery_Test3_Slow.gif
+
+
+
