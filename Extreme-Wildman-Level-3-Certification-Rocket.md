@@ -453,14 +453,14 @@ I measured out the exact weight of BP that was called for on each test using a j
 Drogue Testing went as planned. Of particular note, in the slow motion video, you can see the light from the BP charge going off through the tube just before the tubes separate. Super cool!
 
   * Test 1: 2.1g BP, worked as expected
-    * [Normal Speed Video](images/video/20140413_Recovery_Test1_short.avi)
-    * [Slow Motion Video](images/video/20140413_Recovery_Test1_Slow_short.avi)
+    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test1_short.avi](images/video/20140413_Recovery_Test1_short.avi)
+    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test1_Slow_short.avi](images/video/20140413_Recovery_Test1_Slow_short.avi)
   * Test 2: 2.8g BP, worked as expected
-    * [Normal Speed Video](images/video/20140413_Recovery_Test2_short.avi)
-    * [Slow Motion Video](images/video/20140413_Recovery_Test2_Slow_short.avi)
+    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test2_short.avi](images/video/20140413_Recovery_Test2_short.avi)
+    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test2_Slow_short.avi](images/video/20140413_Recovery_Test2_Slow_short.avi)
   * Test 3: 3.02g BP, worked as expected
-    * [Normal Speed Video](images/video/20140413_Recovery_Test3_short.avi)
-    * [Slow Motion Video](images/video/20140413_Recovery_Test3_Slow_short.avi)
+    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test3_short.avi](images/video/20140413_Recovery_Test3_short.avi)
+    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test3_Slow_short.avi](images/video/20140413_Recovery_Test3_Slow_short.avi)
 
 
 [![Recovery Testing](images/tiny/IMG_20140413_122034.jpg)](images/IMG_20140413_122034.jpg)
@@ -476,14 +476,14 @@ Drogue Testing went as planned. Of particular note, in the slow motion video, yo
 [![Recovery Testing](images/tiny/IMG_20140413_150627.jpg)](images/IMG_20140413_150627.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_153503.jpg)](images/IMG_20140413_153503.jpg)
 
-Normal speed video of drogue test 3, [Normal Speed Video](images/video/20140413_Recovery_Test3_short.avi)
+Normal speed video of drogue test 3, Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test3_short.avi](images/video/20140413_Recovery_Test3_short.avi)
 
 [![Recovery Testing](images/small/20140413_Recovery_Test3_00274.jpg)](images/20140413_Recovery_Test3_00274.jpg)
 [![Recovery Testing](images/small/20140413_Recovery_Test3_00275.jpg)](images/20140413_Recovery_Test3_00275.jpg)
 [![Recovery Testing](images/small/20140413_Recovery_Test3_00276.jpg)](images/20140413_Recovery_Test3_00276.jpg)
 [![Recovery Testing](images/small/20140413_Recovery_Test3_00277.jpg)](images/20140413_Recovery_Test3_00277.jpg)
 
-Slow Motion video of drogue test 3, [Slow Motion Video](images/video/20140413_Recovery_Test3_Slow_short.avi)
+Slow Motion video of drogue test 3, Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test3_Slow_short.avi](images/video/20140413_Recovery_Test3_Slow_short.avi)
 
 [![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02145.jpg)](images/20140413_Recovery_Test3__Slow02145.jpg)
 [![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02146.jpg)](images/20140413_Recovery_Test3__Slow02146.jpg)
@@ -539,11 +539,11 @@ Main Testing
 The main parachute ended up being packed too tightly in the upper tube. After putting the e-bay in, the tube simply doesn't have the necessary cubic volume to hold the chute and bag loosely. This requires a minor design modification. The standard 24" tube will be replaced with a 36" tube to allow for packing the parachute loosely, and make it easier for the main parachute to come out and avoid getting stuck. 
 
   * Test 4:, 1.4g BP, failed to fully pull chute bag from tube
-    * [Normal Speed Video](images/video/20140413_Recovery_Test4_short.avi)
-    * [Slow Motion Video](images/video/20140413_Recovery_Test4_Slow_short.avi)
+    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test4_short.avi)
+    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test4_Slow_short.avi)
   * Test 5:, 1.97g BP, failed to fully pull chute bag from tube
-    * [Normal Speed Video](images/video/20140413_Recovery_Test5_short.avi)
-    * [Slow Motion Video](images/video/20140413_Recovery_Test5_Slow_short.avi)
+    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test5_short.avi)
+    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test5_Slow_short.avi)
 
 
 [![Recovery Testing](images/tiny/IMG_20140413_153513.jpg)](images/IMG_20140413_153513.jpg)
@@ -552,7 +552,7 @@ The main parachute ended up being packed too tightly in the upper tube. After pu
 [![Recovery Testing](images/tiny/IMG_20140413_163848.jpg)](images/IMG_20140413_163848.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_165836.jpg)](images/IMG_20140413_165836.jpg)
 
-Main Test 5 slow motion images, [Slow Motion Video](images/video/20140413_Recovery_Test5_Slow_short.avi)
+Main Test 5 slow motion images, Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test5_Slow_short.avi)
 
 [![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01435.jpg)](images/20140413_Recovery_Test5_Slow01435.jpg)
 [![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01436.jpg)](images/20140413_Recovery_Test5_Slow01436.jpg)
