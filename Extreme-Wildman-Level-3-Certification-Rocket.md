@@ -592,7 +592,7 @@ shear_force_per_shear_pin = 35  % approx 35 pounds to shear a 2-56 nylon screw
 charge_psi = 17;
 C = 0.0065;  %from table above
 D = airframe_diameter;    %inches
-Lmain = 24.0 - 5.0;   % inches, compensate for the E-bay
+Lmain = 36.125 - 5.0 + 5.5;   % inches, compensate for the E-bay and nosecone
 Ldrogue = 52.0 - 7.0 - 18.0; %inches, compensate for E-Bay and Motor
 
 
@@ -609,25 +609,17 @@ charge_pressure_factor_of_safety = charge_force / ejection_force_necessary
 Output of code
 
 ~~~
-airframe_diameter =
-     4
-number_of_shear_pins =
-     3
-shear_force_per_shear_pin =
-    35
-main_grams_of_bp =
-    1.9760
-drogue_grams_of_bp =
-    2.8080
-ejection_force_necessary =
-   105
-charge_force =
-  213.6283
-charge_pressure_factor_of_safety =
-    2.0346
+airframe_diameter = 4
+number_of_shear_pins = 3
+shear_force_per_shear_pin = 35
+main_grams_of_bp = 3.8090
+drogue_grams_of_bp = 2.8080
+ejection_force_necessary = 105
+charge_force = 213.6283
+charge_pressure_factor_of_safety = 2.0346
 ~~~
 
-Based on the calculations above, I'll need 1.97g of BP for the main charges, and 2.8g of BP for the drogue. 
+Based on the calculations above, I'll need 3.8g of BP for the main charges, and 2.8g of BP for the drogue. This are purely theoretical numbers. This will have to be backed up by empirical testing and adjusted based on real-world test results.
 
 
 _Note: I double-checked these calculations using the web-based calculator at [http://www.info-central.org/?article=303](http://www.info-central.org/?article=303) ._
