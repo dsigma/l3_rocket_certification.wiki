@@ -546,8 +546,8 @@ Recovery Testing with 36" Upper tube, tests 6-8. I stopped using the deployment 
 **Final BP Charge Selections**
  * Drogue Primary: 2.8g
  * Drogue Backup: 3.0g
- * Main Primary: 2.4g
- * Main Backup: 3.2g
+ * Main Primary: 3.4g
+ * Main Backup: 3.6g
 
 
 
