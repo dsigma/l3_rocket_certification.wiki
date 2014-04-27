@@ -555,9 +555,6 @@ Recovery Testing with 36" Upper tube, tests 6-8. I stopped using the deployment 
 
 Open Rocket simulations can be download from [https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork](https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork)
 
-
-_ADD: Update screenshots when parts are in hand and final masses are known_
-
 [![OpenRocket Screenshot 1](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)]
 (images/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)
 
