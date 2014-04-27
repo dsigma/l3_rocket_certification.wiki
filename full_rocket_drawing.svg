@@ -10,7 +10,7 @@
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="990"
+   width="1100"
    height="450"
    id="svg2"
    version="1.1"
@@ -102,6 +102,20 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2918"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2936"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
   </defs>
   <sodipodi:namedview
      id="base"
@@ -110,9 +124,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.4"
-     inkscape:cx="557.66777"
-     inkscape:cy="207.29788"
+     inkscape:zoom="0.98994949"
+     inkscape:cx="459.46225"
+     inkscape:cy="160.9704"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -140,371 +154,351 @@
      id="layer1"
      transform="translate(0,-602.362)">
     <image
-       y="751.35968"
-       x="12.047453"
-       id="image3147"
-       height="126.78554"
-       width="922.45624"
-       xlink:href="file:///home/paradox/psas/l3_rocket_certification.wiki/images/whole_rocket_openrocket.png" />
+       y="747.56818"
+       x="15.307962"
+       id="image2920"
+       height="127.15688"
+       width="1038.8367"
+       xlink:href="file:///home/paradox/psas/l3_rocket_certification.wiki/images/inkscape_pasted_image_20140427_125748.png" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="716.56604"
-       y="749.18671"
+       x="828.69299"
+       y="746.15625"
        id="text2986"><tspan
          sodipodi:role="line"
-         x="716.56604"
-         y="749.18671"
+         x="828.69299"
+         y="746.15625"
          id="tspan2990">Motor</tspan><tspan
          sodipodi:role="line"
-         x="716.56604"
-         y="761.68671"
+         x="828.69299"
+         y="758.65625"
          id="tspan3321">Casing</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="576.65881"
-       y="755.47168"
+       x="688.78577"
+       y="752.44122"
        id="text2994"><tspan
          sodipodi:role="line"
          id="tspan2996"
-         x="576.65881"
-         y="755.47168">Drogue</tspan><tspan
+         x="688.78577"
+         y="752.44122">Drogue</tspan><tspan
          sodipodi:role="line"
-         x="576.65881"
-         y="767.97168"
+         x="688.78577"
+         y="764.94122"
          id="tspan3000">Chute</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.86637568px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 429.63732,815.06927 0.8479,-50.13362"
+       d="m 541.76425,812.03881 0.8479,-50.13362"
        id="path3008" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 507.56127,820.71675 504.70413,701.43103"
+       d="M 619.6882,817.68629 616.83106,698.40057"
        id="path3010" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 408.27556,812.14532 0.71428,-112.14286 45.71429,-47.85714 49.28571,50"
+       d="m 520.40249,809.11486 0.71428,-112.14286 45.71429,-47.85714 49.28571,50"
        id="path3012" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="428.98987"
-       y="637.14532"
+       x="541.11682"
+       y="634.11487"
        id="text3014"><tspan
          sodipodi:role="line"
-         x="428.98987"
-         y="637.14532"
+         x="541.11682"
+         y="634.11487"
          id="tspan3018">Bulk Plates</tspan><tspan
          sodipodi:role="line"
-         x="428.98987"
-         y="649.64532"
+         x="541.11682"
+         y="646.61487"
          id="tspan3022">&amp; Eyebolts</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="421.13269"
-       y="757.85962"
+       x="533.25964"
+       y="754.82916"
        id="text3024"><tspan
          sodipodi:role="line"
-         x="421.13269"
-         y="757.85962"
+         x="533.25964"
+         y="754.82916"
          id="tspan3028">E-Bay</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="363.27557"
-       y="758.93103"
-       id="text3032"><tspan
-         sodipodi:role="line"
-         id="tspan3034"
-         x="363.27557"
-         y="758.93103">Shock</tspan><tspan
-         sodipodi:role="line"
-         x="363.27557"
-         y="771.43103"
-         id="tspan3038">Cord</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="277.20413"
-       y="757.85962"
+       x="389.33105"
+       y="754.82916"
        id="text3042"><tspan
          sodipodi:role="line"
          id="tspan3044"
-         x="277.20413"
-         y="757.85962">Main</tspan><tspan
+         x="389.33105"
+         y="754.82916">Main</tspan><tspan
          sodipodi:role="line"
-         x="277.20413"
-         y="770.35962"
+         x="389.33105"
+         y="767.32916"
          id="tspan3046">Chute</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="520.45581"
-       y="756.05194"
+       x="632.58276"
+       y="753.02148"
        id="text3032-3"><tspan
          sodipodi:role="line"
          id="tspan3034-3"
-         x="520.45581"
-         y="756.05194">Shock</tspan><tspan
+         x="632.58276"
+         y="753.02148">Shock</tspan><tspan
          sodipodi:role="line"
-         x="520.45581"
-         y="768.55194"
+         x="632.58276"
+         y="765.52148"
          id="tspan3038-7">Cord</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 678.45413,828.21675 1.42857,40.71429"
-       id="path3078" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 775.59699,828.57389 -1.42858,44.28571"
+       d="m 869.54117,825.54343 -1.42858,44.28571"
        id="path3080" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="666.31128"
-       y="875.35962"
+       x="715.80878"
+       y="870.30884"
        id="text3082"><tspan
          sodipodi:role="line"
          id="tspan3084"
-         x="666.31128"
-         y="875.35962">Center of</tspan><tspan
+         x="715.80878"
+         y="870.30884">Center of</tspan><tspan
          sodipodi:role="line"
-         x="666.31128"
-         y="887.85962"
+         x="715.80878"
+         y="882.80884"
          id="tspan3088">Mass</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="754.16846"
-       y="882.14532"
+       x="848.11267"
+       y="879.11487"
        id="text3092"><tspan
          sodipodi:role="line"
          id="tspan3094"
-         x="754.16846"
-         y="882.14532">Center of</tspan><tspan
+         x="848.11267"
+         y="879.11487">Center of</tspan><tspan
          sodipodi:role="line"
-         x="754.16846"
-         y="894.64532"
+         x="848.11267"
+         y="891.61487"
          id="tspan3096">Pressure</tspan></text>
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 266.36337,818.75908 -2.0203,-115.66246 189.90868,-50.50763"
-       id="path3151" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="378.83365"
-       y="916.75977"
+       x="490.96057"
+       y="913.72931"
        id="text3024-3"><tspan
          sodipodi:role="line"
-         x="378.83365"
-         y="916.75977"
+         x="490.96057"
+         y="913.72931"
          id="tspan3028-1">(3) 8-32 Screws to</tspan><tspan
          sodipodi:role="line"
-         x="378.83365"
-         y="929.25977"
+         x="490.96057"
+         y="926.22931"
          id="tspan3181">Connect EBay</tspan><tspan
          sodipodi:role="line"
-         x="378.83365"
-         y="941.75977"
+         x="490.96057"
+         y="938.72931"
          id="tspan3183">To Body Tube</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="482.37436"
-       y="903.26361"
+       x="594.50128"
+       y="900.23315"
        id="text3024-3-9"><tspan
          sodipodi:role="line"
-         x="482.37436"
-         y="903.26361"
+         x="594.50128"
+         y="900.23315"
          id="tspan3183-8">(3) 2-56 Nylon</tspan><tspan
          sodipodi:role="line"
-         x="482.37436"
-         y="915.76361"
+         x="594.50128"
+         y="912.73315"
          id="tspan2917">Shear Pins</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 290.77556,816.78818 -1.07143,-41.78572"
+       d="M 402.90249,813.75772 401.83106,771.972"
        id="path3227" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 382.56127,816.43103 -7.5,-40.71428"
-       id="path3229" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 531.84699,814.28818 531.1327,773.21675"
+       d="m 643.97392,811.25772 -0.71429,-41.07143"
        id="path3231" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 595.77556,818.21675 591.1327,774.28818"
+       d="m 707.90249,815.18629 -4.64286,-43.92857"
        id="path3233" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 730.41841,821.78818 0.35715,-55.35715"
+       d="m 842.54534,818.75772 0.35715,-55.35715"
        id="path3235" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="504.21451"
-       y="934.61407"
+       x="616.34143"
+       y="931.58362"
        id="text3024-3-9-6"><tspan
          sodipodi:role="line"
-         x="504.21451"
-         y="934.61407"
+         x="616.34143"
+         y="931.58362"
          id="tspan3183-8-9">Charges</tspan><tspan
          sodipodi:role="line"
-         x="504.21451"
-         y="947.11407"
+         x="616.34143"
+         y="944.08362"
          id="tspan3262">(Redundant)</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="291.32288"
-       y="881.90039"
+       x="403.4498"
+       y="878.86993"
        id="text3024-3-9-6-4"><tspan
          sodipodi:role="line"
-         x="291.32288"
-         y="881.90039"
+         x="403.4498"
+         y="878.86993"
          id="tspan3183-8-9-9">Charges</tspan><tspan
          sodipodi:role="line"
-         x="291.32288"
-         y="894.40039"
+         x="403.4498"
+         y="891.36993"
          id="tspan3262-6">(Redundant)</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 339.09436,884.419 67.68022,-41.92133"
+       d="m 451.22129,881.38854 67.68022,-41.92133"
        id="path3292" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 510.31521,841.99259 21.71828,82.83254"
+       d="m 622.44214,838.96213 21.71828,82.83254"
        id="path3294" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="675.672"
-       y="748.74359"
+       x="762.08466"
+       y="747.49884"
        id="text2986-2"><tspan
          sodipodi:role="line"
-         x="675.672"
-         y="748.74359"
+         x="762.08466"
+         y="747.49884"
          id="tspan2990-1">Rail</tspan><tspan
          sodipodi:role="line"
-         x="675.672"
-         y="761.24359"
+         x="762.08466"
+         y="759.99884"
          id="tspan3323">Buttons</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="943.04266"
-       y="753.1026"
+       x="1055.1696"
+       y="750.07214"
        id="text2986-2-7"><tspan
          sodipodi:role="line"
-         x="943.04266"
-         y="753.1026"
+         x="1055.1696"
+         y="750.07214"
          id="tspan2990-1-3">Rail</tspan><tspan
          sodipodi:role="line"
-         x="943.04266"
-         y="765.6026"
+         x="1055.1696"
+         y="762.57214"
          id="tspan3323-2">Buttons</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 677.49546,764.46338 4.29315,52.2754"
+       d="m 763.9081,763.21863 4.29315,52.2754"
        id="path3353" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 918.66938,818.50655 27.52666,-49.49748"
+       d="m 1030.7963,815.47609 27.5267,-49.49748"
        id="path3355" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="924.08087"
-       y="891.24097"
+       x="1036.2078"
+       y="888.21051"
        id="text3092-1"><tspan
          sodipodi:role="line"
-         x="924.08087"
-         y="891.24097"
+         x="1036.2078"
+         y="888.21051"
          id="tspan3096-3">Slimline</tspan><tspan
          sodipodi:role="line"
-         x="924.08087"
-         y="903.74097"
+         x="1036.2078"
+         y="900.71051"
          id="tspan3387">Retainer</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 931.80136,839.21467 11.8693,41.92133"
+       d="m 1043.9283,836.18421 11.8693,41.92133"
        id="path3389" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 311.55112,828.29016 -38.57143,57.14286 0,31.42857 150.71429,97.85711"
-       id="path2889" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 452.97969,831.86159 424.40826,1014.7187"
+       d="M 565.10662,828.83113 536.53519,1011.6882"
        id="path2891" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 600.83683,830.43302 -7.85714,141.42857 -167.14286,42.85711"
-       id="path2893" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="410.74213"
-       y="1025.606"
+       x="522.86908"
+       y="1022.5755"
        id="text2895"><tspan
          sodipodi:role="line"
-         x="410.74213"
-         y="1025.606"
+         x="522.86908"
+         y="1022.5755"
          id="tspan2899">Vents</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 242.14286,828.07628 -10,42.85715"
+       d="m 240.62763,827.31866 -10,42.85715"
        id="path2905" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="222.14285"
-       y="880.93341"
+       x="197.10442"
+       y="877.65039"
        id="text2907"><tspan
          sodipodi:role="line"
          id="tspan2909"
-         x="222.14285"
-         y="880.93341">(3) 2-56 Nylon</tspan><tspan
+         x="197.10442"
+         y="877.65039">(3) 2-56 Nylon</tspan><tspan
          sodipodi:role="line"
-         x="222.14285"
-         y="893.43341"
+         x="197.10442"
+         y="890.15039"
          id="tspan2913">Shear Pins</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 480,829.50486 -0.71429,64.99999"
+       d="m 592.12693,826.4744 -0.71429,64.99999"
        id="path2919" />
-    <text
-       xml:space="preserve"
-       style="font-size:10px;font-style:normal;font-weight:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
-       x="202.85715"
-       y="747.362"
-       id="text2899"><tspan
-         sodipodi:role="line"
-         x="204.44894"
-         y="747.362"
-         id="tspan2903">(3) 8-32 Screws to </tspan><tspan
-         sodipodi:role="line"
-         x="202.85715"
-         y="759.862"
-         id="tspan2910">Fasten Nosecone</tspan><tspan
-         sodipodi:role="line"
-         x="202.85715"
-         y="772.362"
-         id="tspan2905">to coupler</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 217.14286,175.71429 1.42857,43.57142"
-       id="path2912"
+       d="m 537.12693,832.90297 -30.71429,65"
+       id="path2914" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 536.89608,408.07867 255.06352,273.2233 249.0026,226.25121"
+       id="path2924"
        transform="translate(0,602.362)" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 425,233.57143 -30.71429,65"
-       id="path2914"
+       d="M 565.68543,46.444058 224.25386,154.0253 l -3.03045,67.17515"
+       id="path2926"
+       transform="translate(0,602.362)" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+       x="266.51276"
+       y="767.18347"
+       id="text3032-3-5"><tspan
+         sodipodi:role="line"
+         id="tspan3034-3-0"
+         x="266.51276"
+         y="767.18347">Shock</tspan><tspan
+         sodipodi:role="line"
+         x="266.51276"
+         y="779.68347"
+         id="tspan3038-7-8">Cord</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 277.90389,825.41974 277.1896,784.34831"
+       id="path3231-0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 763.17025,222.71568 -17.1726,32.82996"
+       id="path2959"
+       transform="translate(0,602.362)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 536.89608,408.07867 252.03306,-70.2056 16.16244,-110.61171"
+       id="path2961"
        transform="translate(0,602.362)" />
   </g>
 </svg>
