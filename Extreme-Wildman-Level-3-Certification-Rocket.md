@@ -449,6 +449,7 @@ I measured out the exact weight of BP that was called for on each test using a j
 [![Recovery Testing](images/tiny/IMG_20140413_145239.jpg)](images/IMG_20140413_145239.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_134815.jpg)](images/IMG_20140413_134815.jpg)
 
+**Drogue Testing**
 
 Drogue Testing went as planned. Of particular note, in the slow motion video, you can see the light from the BP charge going off through the tube just before the tubes separate. Super cool!
 
@@ -465,7 +466,13 @@ Drogue Testing went as planned. Of particular note, in the slow motion video, yo
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test3_Slow_short.avi](images/video/20140413_Recovery_Test3_Slow_short.avi)
     * [![Recovery Testing](images/video/20140413_Recovery_Test3_short.gif)](images/video/20140413_Recovery_Test3_short.gif)
     * [![Recovery Testing](images/video/20140413_Recovery_Test3_Slow.gif)](images/video/20140413_Recovery_Test3_Slow.gif)
+    * [![Recovery Testing](images/small/20140413_Recovery_Test3_00274.jpg)](images/20140413_Recovery_Test3_00274.jpg)
+[![Recovery Testing](images/small/20140413_Recovery_Test3_00275.jpg)](images/20140413_Recovery_Test3_00275.jpg)[![Recovery Testing](images/small/20140413_Recovery_Test3_00276.jpg)](images/20140413_Recovery_Test3_00276.jpg)
+[![Recovery Testing](images/small/20140413_Recovery_Test3_00277.jpg)](images/20140413_Recovery_Test3_00277.jpg)
 
+
+
+Drogue testing photos:
 
 [![Recovery Testing](images/tiny/IMG_20140413_122034.jpg)](images/IMG_20140413_122034.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_122042.jpg)](images/IMG_20140413_122042.jpg)
@@ -480,89 +487,30 @@ Drogue Testing went as planned. Of particular note, in the slow motion video, yo
 [![Recovery Testing](images/tiny/IMG_20140413_150627.jpg)](images/IMG_20140413_150627.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_153503.jpg)](images/IMG_20140413_153503.jpg)
 
-Normal speed video of drogue test 3, Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test3_short.avi](images/video/20140413_Recovery_Test3_short.avi)
 
-[![Recovery Testing](images/small/20140413_Recovery_Test3_00274.jpg)](images/20140413_Recovery_Test3_00274.jpg)
-[![Recovery Testing](images/small/20140413_Recovery_Test3_00275.jpg)](images/20140413_Recovery_Test3_00275.jpg)
-[![Recovery Testing](images/small/20140413_Recovery_Test3_00276.jpg)](images/20140413_Recovery_Test3_00276.jpg)
-[![Recovery Testing](images/small/20140413_Recovery_Test3_00277.jpg)](images/20140413_Recovery_Test3_00277.jpg)
-
-Slow Motion video of drogue test 3, Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test3_Slow_short.avi](images/video/20140413_Recovery_Test3_Slow_short.avi)
-
-[![Recovery Testing](images/video/20140413_Recovery_Test3_Slow.gif)](images/video/20140413_Recovery_Test3_Slow.gif)
-
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02145.jpg)](images/20140413_Recovery_Test3__Slow02145.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02146.jpg)](images/20140413_Recovery_Test3__Slow02146.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02147.jpg)](images/20140413_Recovery_Test3__Slow02147.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02148.jpg)](images/20140413_Recovery_Test3__Slow02148.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02149.jpg)](images/20140413_Recovery_Test3__Slow02149.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02150.jpg)](images/20140413_Recovery_Test3__Slow02150.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02151.jpg)](images/20140413_Recovery_Test3__Slow02151.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02152.jpg)](images/20140413_Recovery_Test3__Slow02152.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02153.jpg)](images/20140413_Recovery_Test3__Slow02153.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02154.jpg)](images/20140413_Recovery_Test3__Slow02154.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02155.jpg)](images/20140413_Recovery_Test3__Slow02155.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02156.jpg)](images/20140413_Recovery_Test3__Slow02156.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02157.jpg)](images/20140413_Recovery_Test3__Slow02157.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02158.jpg)](images/20140413_Recovery_Test3__Slow02158.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02159.jpg)](images/20140413_Recovery_Test3__Slow02159.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02160.jpg)](images/20140413_Recovery_Test3__Slow02160.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02161.jpg)](images/20140413_Recovery_Test3__Slow02161.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02162.jpg)](images/20140413_Recovery_Test3__Slow02162.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02163.jpg)](images/20140413_Recovery_Test3__Slow02163.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02164.jpg)](images/20140413_Recovery_Test3__Slow02164.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02165.jpg)](images/20140413_Recovery_Test3__Slow02165.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02166.jpg)](images/20140413_Recovery_Test3__Slow02166.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02167.jpg)](images/20140413_Recovery_Test3__Slow02167.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02168.jpg)](images/20140413_Recovery_Test3__Slow02168.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02169.jpg)](images/20140413_Recovery_Test3__Slow02169.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02170.jpg)](images/20140413_Recovery_Test3__Slow02170.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02171.jpg)](images/20140413_Recovery_Test3__Slow02171.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02172.jpg)](images/20140413_Recovery_Test3__Slow02172.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02173.jpg)](images/20140413_Recovery_Test3__Slow02173.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02174.jpg)](images/20140413_Recovery_Test3__Slow02174.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02175.jpg)](images/20140413_Recovery_Test3__Slow02175.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02176.jpg)](images/20140413_Recovery_Test3__Slow02176.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02177.jpg)](images/20140413_Recovery_Test3__Slow02177.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02178.jpg)](images/20140413_Recovery_Test3__Slow02178.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02179.jpg)](images/20140413_Recovery_Test3__Slow02179.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02180.jpg)](images/20140413_Recovery_Test3__Slow02180.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02181.jpg)](images/20140413_Recovery_Test3__Slow02181.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02182.jpg)](images/20140413_Recovery_Test3__Slow02182.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02183.jpg)](images/20140413_Recovery_Test3__Slow02183.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test3__Slow02184.jpg)](images/20140413_Recovery_Test3__Slow02184.jpg)
-
-
-
-
-
-
-
-
-
-Main Testing
+**Main Testing**
 
 The main parachute ended up being packed too tightly in the upper tube. After putting the e-bay in, the tube simply doesn't have the necessary cubic volume to hold the chute and bag loosely. This requires a minor design modification. The standard 24" tube will be replaced with a 36" tube to allow for packing the parachute loosely, and make it easier for the main parachute to come out and avoid getting stuck. 
 
-  * Test 4:, 1.4g BP, failed to fully pull chute bag from tube
+  * Test 4:, 1.4g BP, 24" tube, failed to fully pull chute bag from tube
     * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test4_short.avi)
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test4_Slow_short.avi)
     * [![Recovery Testing](images/video/20140413_Recovery_Test4_short.gif)](images/video/20140413_Recovery_Test4_short.gif)
-  * Test 5:, 1.97g BP, failed to fully pull chute bag from tube
+  * Test 5:, 1.97g BP, 24" tube, failed to fully pull chute bag from tube
     * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test5_short.avi](images/video/20140413_Recovery_Test5_short.avi)
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test5_Slow_short.avi](images/video/20140413_Recovery_Test5_Slow_short.avi)
     * [![Recovery Testing](images/video/20140413_Recovery_Test5_short.gif)](images/video/20140413_Recovery_Test5_short.gif)
-  * Test 6:, 2.92 BP, 
+  * Test 6: 2.92g BP, 36" tube
     * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test6_short.avi](images/video/20140426_Recovery_Test6_short.avi)
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test6_Slow_short.avi](images/video/20140426_Recovery_Test6_Slow_short.avi)
     * [![Recovery Testing](images/video/20140426_Recovery_Test6.gif)](images/video/20140426_Recovery_Test6.gif)
     * [![Recovery Testing](images/video/20140426_Recovery_Test6_Slow.gif)](images/video/20140426_Recovery_Test6_Slow.gif)
-  * Test 7:, 3.89 BP, 
+  * Test 7: 3.89g BP, 36" tube
     * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test7_short.avi](images/video/20140426_Recovery_Test7_short.avi)
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test7_Slow_short.avi](images/video/20140426_Recovery_Test7_Slow_short.avi)
     * [![Recovery Testing](images/video/20140426_Recovery_Test7.gif)](images/video/20140426_Recovery_Test7.gif)
     * [![Recovery Testing](images/video/20140426_Recovery_Test7_Slow.gif)](images/video/20140426_Recovery_Test7_Slow.gif)
-  * Test 8:, 3.4 BP, 
+  * Test 8: 3.4g BP, 36" tube 
     * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test8_short.avi](images/video/20140426_Recovery_Test8_short.avi)
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test8_Slow_short.avi](images/video/20140426_Recovery_Test8_Slow_short.avi)
     * [![Recovery Testing](images/video/20140426_Recovery_Test8.gif)](images/video/20140426_Recovery_Test8.gif)
@@ -571,7 +519,7 @@ The main parachute ended up being packed too tightly in the upper tube. After pu
 
 
 
-
+Failed deployment on tests 4 and 5 using the 24" tube and the parachute bag. I believe that the deployment bag would be more suitable in a larger diameter airframe. Trying to cram it into a 4" tube is just not a reliable way to deploy a 10' parachute. 
 
 [![Recovery Testing](images/tiny/IMG_20140413_153513.jpg)](images/IMG_20140413_153513.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_163815.jpg)](images/IMG_20140413_163815.jpg)
@@ -579,7 +527,7 @@ The main parachute ended up being packed too tightly in the upper tube. After pu
 [![Recovery Testing](images/tiny/IMG_20140413_163848.jpg)](images/IMG_20140413_163848.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_165836.jpg)](images/IMG_20140413_165836.jpg)
 
-Recovery Testing with 36" Upper tube:
+Recovery Testing with 36" Upper tube, tests 6-8. I stopped using the deployment bag as it just did not seem reliable. For the test, I used an old shop rag in place of what will be a large piece of nomex or Kevlar cloth, but was suitable for testing purposes. 
 
 [![Recovery Testing](images/tiny/IMG_20140426_122918.jpg)](images/IMG_20140426_122918.jpg)
 [![Recovery Testing](images/tiny/IMG_20140426_122936.jpg)](images/IMG_20140426_122936.jpg)
@@ -595,52 +543,11 @@ Recovery Testing with 36" Upper tube:
 [![Recovery Testing](images/tiny/IMG_20140426_135524.jpg)](images/IMG_20140426_135524.jpg)
 
 
-
-
-
-
-
-Main Test 5 slow motion images, Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test5_Slow_short.avi)
-
-[![Recovery Testing](images/video/20140413_Recovery_Test5_Slow.gif)](images/video/20140413_Recovery_Test5_Slow.gif)
-
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01435.jpg)](images/20140413_Recovery_Test5_Slow01435.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01436.jpg)](images/20140413_Recovery_Test5_Slow01436.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01437.jpg)](images/20140413_Recovery_Test5_Slow01437.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01438.jpg)](images/20140413_Recovery_Test5_Slow01438.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01439.jpg)](images/20140413_Recovery_Test5_Slow01439.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01440.jpg)](images/20140413_Recovery_Test5_Slow01440.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01441.jpg)](images/20140413_Recovery_Test5_Slow01441.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01442.jpg)](images/20140413_Recovery_Test5_Slow01442.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01443.jpg)](images/20140413_Recovery_Test5_Slow01443.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01444.jpg)](images/20140413_Recovery_Test5_Slow01444.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01445.jpg)](images/20140413_Recovery_Test5_Slow01445.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01446.jpg)](images/20140413_Recovery_Test5_Slow01446.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01447.jpg)](images/20140413_Recovery_Test5_Slow01447.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01448.jpg)](images/20140413_Recovery_Test5_Slow01448.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01449.jpg)](images/20140413_Recovery_Test5_Slow01449.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01450.jpg)](images/20140413_Recovery_Test5_Slow01450.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01451.jpg)](images/20140413_Recovery_Test5_Slow01451.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01452.jpg)](images/20140413_Recovery_Test5_Slow01452.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01453.jpg)](images/20140413_Recovery_Test5_Slow01453.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01454.jpg)](images/20140413_Recovery_Test5_Slow01454.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01455.jpg)](images/20140413_Recovery_Test5_Slow01455.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01456.jpg)](images/20140413_Recovery_Test5_Slow01456.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01457.jpg)](images/20140413_Recovery_Test5_Slow01457.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01458.jpg)](images/20140413_Recovery_Test5_Slow01458.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01459.jpg)](images/20140413_Recovery_Test5_Slow01459.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01460.jpg)](images/20140413_Recovery_Test5_Slow01460.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01461.jpg)](images/20140413_Recovery_Test5_Slow01461.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01462.jpg)](images/20140413_Recovery_Test5_Slow01462.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01463.jpg)](images/20140413_Recovery_Test5_Slow01463.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01464.jpg)](images/20140413_Recovery_Test5_Slow01464.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01465.jpg)](images/20140413_Recovery_Test5_Slow01465.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01466.jpg)](images/20140413_Recovery_Test5_Slow01466.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01467.jpg)](images/20140413_Recovery_Test5_Slow01467.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01468.jpg)](images/20140413_Recovery_Test5_Slow01468.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01469.jpg)](images/20140413_Recovery_Test5_Slow01469.jpg)
-[![Recovery Testing](images/medium/20140413_Recovery_Test5_Slow01470.jpg)](images/20140413_Recovery_Test5_Slow01470.jpg)
-
+**Final BP Charge Selections**
+ * Drogue Primary: 2.8g
+ * Drogue Backup: 3.0g
+ * Main Primary: 2.4g
+ * Main Backup: 3.2g
 
 
 
