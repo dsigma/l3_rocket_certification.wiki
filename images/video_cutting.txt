@@ -1,7 +1,7 @@
 
 To take a time section of a video
 
-ffmpeg -i VID_20140413_122502_short.mp4 -ss 00:00:15 -t 00:00:05 -r 29.97 VID_20140413_122502_short2.avi
+ffmpeg -i VID_20140413_122502_short.mp4 -ss 00:00:15 -t 00:00:05 -r 29.97 -sameq VID_20140413_122502_short2.avi
 
 export FN=VID_20140413_170010
 ffmpeg -i ${FN}.mp4 -ss 00:00:4 -t 00:00:02 -r 29.97 ${FN}_short.avi
@@ -12,12 +12,12 @@ ffmpeg -i ${FN}.MOV -ss 00:01:48 -t 00:00:28 -r 29.97 ${FN}_short.avi
 
 To convert a video to an image sequence
 
-ffmpeg -i 20140413_Recovery_Test3.mp4 -an -f image2 "20140413_Recovery_Test3_%05d.jpg"
+ffmpeg -i 20140426_Recovery_Test6.mp4 -an -f image2 "20140426_Recovery_Test6_%05d.jpg"
 
 
 To make an anminated gif
-ffmpeg -i 20140413_Recovery_Test3_Slow.MOV  -ss 00:01:11 -t 00:00:02 -an -f image2 -r 15 output_%05d.gif
-convert -loop 0 output*.gif 20140413_Recovery_Test3_Slow.gif
+ffmpeg -i 20140413_Recovery_Test3_Slow.MOV  -ss 00:01:11 -t 00:00:02 -an -f image2 -r 30 output_%05d.gif
+convert -loop 0 output*.gif 20140426_Recovery_Test6.gif
 
 
 rm output*.gif; ffmpeg -i 20140413_Recovery_Test5_short.avi  -ss 00:00:00.5 -t 00:00:03 -an -f image2 -r 15 -s cga output_%05d.gif
