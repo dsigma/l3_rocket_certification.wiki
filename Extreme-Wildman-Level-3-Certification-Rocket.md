@@ -555,18 +555,18 @@ The main parachute ended up being packed too tightly in the upper tube. After pu
   * Test 6:, 2.92 BP, 
     * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test6_short.avi](images/video/20140426_Recovery_Test6_short.avi)
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test6_Slow_short.avi](images/video/20140426_Recovery_Test6_Slow_short.avi)
-    * [![Recovery Testing](images/video/20140413_Recovery_Test6.gif)](images/video/20140426_Recovery_Test6.gif)
-    * [![Recovery Testing](images/video/20140413_Recovery_Test6_Slow.gif)](images/video/20140426_Recovery_Test6_Slow.gif)
+    * [![Recovery Testing](images/video/20140426_Recovery_Test6.gif)](images/video/20140426_Recovery_Test6.gif)
+    * [![Recovery Testing](images/video/20140426_Recovery_Test6_Slow.gif)](images/video/20140426_Recovery_Test6_Slow.gif)
   * Test 7:, 3.89 BP, 
     * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test7_short.avi](images/video/20140426_Recovery_Test7_short.avi)
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test7_Slow_short.avi](images/video/20140426_Recovery_Test7_Slow_short.avi)
-    * [![Recovery Testing](images/video/20140413_Recovery_Test7.gif)](images/video/20140426_Recovery_Test7.gif)
-    * [![Recovery Testing](images/video/20140413_Recovery_Test7_Slow.gif)](images/video/20140426_Recovery_Test7_Slow.gif)
+    * [![Recovery Testing](images/video/20140426_Recovery_Test7.gif)](images/video/20140426_Recovery_Test7.gif)
+    * [![Recovery Testing](images/video/20140426_Recovery_Test7_Slow.gif)](images/video/20140426_Recovery_Test7_Slow.gif)
   * Test 8:, 3.4 BP, 
     * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test8_short.avi](images/video/20140426_Recovery_Test8_short.avi)
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test8_Slow_short.avi](images/video/20140426_Recovery_Test8_Slow_short.avi)
-    * [![Recovery Testing](images/video/20140413_Recovery_Test8.gif)](images/video/20140426_Recovery_Test8.gif)
-    * [![Recovery Testing](images/video/20140413_Recovery_Test8_Slow.gif)](images/video/20140426_Recovery_Test8_Slow.gif)
+    * [![Recovery Testing](images/video/20140426_Recovery_Test8.gif)](images/video/20140426_Recovery_Test8.gif)
+    * [![Recovery Testing](images/video/20140426_Recovery_Test8_Slow.gif)](images/video/20140426_Recovery_Test8_Slow.gif)
 
 
 
