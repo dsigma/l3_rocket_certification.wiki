@@ -549,9 +549,28 @@ The main parachute ended up being packed too tightly in the upper tube. After pu
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test4_Slow_short.avi)
     * [![Recovery Testing](images/video/20140413_Recovery_Test4_short.gif)](images/video/20140413_Recovery_Test4_short.gif)
   * Test 5:, 1.97g BP, failed to fully pull chute bag from tube
-    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test5_short.avi)
-    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test5_Slow_short.avi)
+    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test5_short.avi](images/video/20140413_Recovery_Test5_short.avi)
+    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test5_Slow_short.avi](images/video/20140413_Recovery_Test5_Slow_short.avi)
     * [![Recovery Testing](images/video/20140413_Recovery_Test5_short.gif)](images/video/20140413_Recovery_Test5_short.gif)
+  * Test 6:, 2.92 BP, 
+    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test6_short.avi](images/video/20140426_Recovery_Test6_short.avi)
+    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test6_Slow_short.avi](images/video/20140426_Recovery_Test6_Slow_short.avi)
+    * [![Recovery Testing](images/video/20140413_Recovery_Test6.gif)](images/video/20140426_Recovery_Test6.gif)
+    * [![Recovery Testing](images/video/20140413_Recovery_Test6_Slow.gif)](images/video/20140426_Recovery_Test6_Slow.gif)
+  * Test 7:, 3.89 BP, 
+    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test7_short.avi](images/video/20140426_Recovery_Test7_short.avi)
+    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test7_Slow_short.avi](images/video/20140426_Recovery_Test7_Slow_short.avi)
+    * [![Recovery Testing](images/video/20140413_Recovery_Test7.gif)](images/video/20140426_Recovery_Test7.gif)
+    * [![Recovery Testing](images/video/20140413_Recovery_Test7_Slow.gif)](images/video/20140426_Recovery_Test7_Slow.gif)
+  * Test 8:, 3.4 BP, 
+    * Normal Speed Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test8_short.avi](images/video/20140426_Recovery_Test8_short.avi)
+    * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140426_Recovery_Test8_Slow_short.avi](images/video/20140426_Recovery_Test8_Slow_short.avi)
+    * [![Recovery Testing](images/video/20140413_Recovery_Test8.gif)](images/video/20140426_Recovery_Test8.gif)
+    * [![Recovery Testing](images/video/20140413_Recovery_Test8_Slow.gif)](images/video/20140426_Recovery_Test8_Slow.gif)
+
+
+
+
 
 
 [![Recovery Testing](images/tiny/IMG_20140413_153513.jpg)](images/IMG_20140413_153513.jpg)
@@ -559,6 +578,27 @@ The main parachute ended up being packed too tightly in the upper tube. After pu
 [![Recovery Testing](images/tiny/IMG_20140413_163838.jpg)](images/IMG_20140413_163838.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_163848.jpg)](images/IMG_20140413_163848.jpg)
 [![Recovery Testing](images/tiny/IMG_20140413_165836.jpg)](images/IMG_20140413_165836.jpg)
+
+Recovery Testing with 36" Upper tube:
+
+[![Recovery Testing](images/tiny/IMG_20140426_122918.jpg)](images/IMG_20140426_122918.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_122936.jpg)](images/IMG_20140426_122936.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_123511.jpg)](images/IMG_20140426_123511.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_123526.jpg)](images/IMG_20140426_123526.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_131154.jpg)](images/IMG_20140426_131154.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_132327.jpg)](images/IMG_20140426_132327.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_132335.jpg)](images/IMG_20140426_132335.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_132414.jpg)](images/IMG_20140426_132414.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_135441.jpg)](images/IMG_20140426_135441.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_135455.jpg)](images/IMG_20140426_135455.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_135512.jpg)](images/IMG_20140426_135512.jpg)
+[![Recovery Testing](images/tiny/IMG_20140426_135524.jpg)](images/IMG_20140426_135524.jpg)
+
+
+
+
+
+
 
 Main Test 5 slow motion images, Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/](images/video/20140413_Recovery_Test5_Slow_short.avi)
 
