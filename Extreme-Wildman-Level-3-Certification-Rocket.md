@@ -636,13 +636,6 @@ _Note: I double-checked these calculations using the web-based calculator at [ht
 _ADD: location of CG and CP, thrust to weight ratio, max velocity, max altitude_
 
 
-# Testing
-
-_ADD: Yard test of pyros deploying chutes_
-
-_NOTE: Confirm that there is not so much BP to actually stretch the nylon cord_
-
-
 # Checklists
 
 _ADD: list of parts/materials, paperwork to be done and people to contact, altimiter programming, pyro setup and checking, drogue and main parachute inspection and packing, motor assembly and installation, spec misfire procedure, recovery checklist_
