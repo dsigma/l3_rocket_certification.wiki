@@ -6,13 +6,18 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 * Length: 113in (modified to use 36" upper tube instead of 24" tube)
 * Diameter: 4in
 * Motor 1: [CTI 1635K445-17A](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_54_Reload_Kits), 54mm with a 75mm to 54mm adapter
-  * Total Rocket Weight: 253oz??? _(confirm exact weight)_
+  * Total Rocket Weight (with motor): 347oz
   * Average Thrust: 445.0N
-  * Thrust to Weight Ratio: (100 pounds)/(15.81 pounds) = 6.32
+  * Thrust to Weight Ratio: (100 pounds)/(21.68 pounds) = 4.62 
+    * Note: initial thrust of this motor is 135lbs, which yields 6.22 thrust to weight ratio at liftoff.
+  * Simulated Apogee: 3230ft
+  * Simulated Max velocity: 428ft/s = 292 miles per hour
 * Motor 2: [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm
-  * Total Rocket Weight: 375oz??? _(confirm exact weight)_
+  * Total Rocket Weight: 469oz
   * Average Thrust: 1229.6N
-  * Thrust to Weight Ratio: (276.4 pounds)/(23.4 pounds) = 11.8
+  * Thrust to Weight Ratio: (276.4 pounds)/(29.31 pounds) = 9.42
+  * Simulated Apogee: 12536ft
+  * Simulated Max velocity: 1171ft/s = 798 miles per hour (a little faster then Mach 1)
 * Altimeter 1: ARTS-2 (main)
 * Altimeter 2: TeleMetrum (backup)
 * Parachute: [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
