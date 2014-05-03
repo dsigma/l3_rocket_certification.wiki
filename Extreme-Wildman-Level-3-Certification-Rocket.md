@@ -12,12 +12,18 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
     * Note: initial thrust of this motor is 135lbs, which yields 6.22 thrust to weight ratio at liftoff.
   * Simulated Apogee: 3230ft
   * Simulated Max velocity: 428ft/s = 292 miles per hour
+  * CG: 71.455in
+  * CP: 93.911in
+  * 5.54 Calibers
 * Motor 2: [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm
   * Total Rocket Weight: 469oz
   * Average Thrust: 1229.6N
   * Thrust to Weight Ratio: (276.4 pounds)/(29.31 pounds) = 9.42
   * Simulated Apogee: 12536ft
   * Simulated Max velocity: 1171ft/s = 798 miles per hour (a little faster then Mach 1)
+  * CG: 78.642in
+  * CP: 93.911in
+  * 3.77 Calibers
 * Altimeter 1: ARTS-2 (main)
 * Altimeter 2: TeleMetrum (backup)
 * Parachute: [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
@@ -634,11 +640,6 @@ Based on the calculations above, I'll need 3.8g of BP for the main charges, and 
 
 
 _Note: I double-checked these calculations using the web-based calculator at [http://www.info-central.org/?article=303](http://www.info-central.org/?article=303) ._
-
-
-### Stability Calculations
-
-_ADD: location of CG and CP, thrust to weight ratio, max velocity, max altitude_
 
 
 # Checklists
