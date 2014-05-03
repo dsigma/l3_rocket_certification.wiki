@@ -3,14 +3,20 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 # Specifications
 
 * Kit: [Extreme Wildman](http://www.wildmanrocketry.com/ProductDetail.aspx?product=2889)
-* Length: 113in
+* Length: 113in (modified to use 36" upper tube instead of 24" tube)
 * Diameter: 4in
-* Weight: 364oz??? _(confirm exact weight)_
 * Motor 1: [CTI 1635K445-17A](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_54_Reload_Kits), 54mm with a 75mm to 54mm adapter
+  * Total Rocket Weight: 253oz??? _(confirm exact weight)_
+  * Average Thrust: 445.0N
+  * Thrust to Weight Ratio: (100 pounds)/(15.81 pounds) = 6.32
 * Motor 2: [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm
+  * Total Rocket Weight: 375oz??? _(confirm exact weight)_
+  * Average Thrust: 1229.6N
+  * Thrust to Weight Ratio: (276.4 pounds)/(23.4 pounds) = 11.8
 * Altimeter 1: ARTS-2 (main)
 * Altimeter 2: TeleMetrum (backup)
 * Parachute: [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
+
 
 
 ### Materials: 
@@ -546,8 +552,8 @@ Recovery Testing with 36" Upper tube, tests 6-8. I stopped using the deployment 
 **Final BP Charge Selections**
  * Drogue Primary: 2.8g
  * Drogue Backup: 3.0g
- * Main Primary: 2.4g
- * Main Backup: 3.2g
+ * Main Primary: 3.4g
+ * Main Backup: 3.6g
 
 
 
@@ -628,13 +634,6 @@ _Note: I double-checked these calculations using the web-based calculator at [ht
 ### Stability Calculations
 
 _ADD: location of CG and CP, thrust to weight ratio, max velocity, max altitude_
-
-
-# Testing
-
-_ADD: Yard test of pyros deploying chutes_
-
-_NOTE: Confirm that there is not so much BP to actually stretch the nylon cord_
 
 
 # Checklists
