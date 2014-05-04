@@ -644,4 +644,11 @@ _Note: I double-checked these calculations using the web-based calculator at [ht
 
 # Checklists
 
+I figured it would be easier to pre measure my charges at home and put them in small containers before heading out. Given that things will be busy in the field, and messing with scales and powders and cross winds, this seems much more practical and less prone to error. I found some 1/4oz plastic containers on e-bay that worked perfectly for this!
+
+[![Pre Measure](images/tiny/IMG_20140503_165921.jpg)](images/IMG_20140503_165921.jpg)
+[![Pre Measure](images/tiny/IMG_20140503_170040.jpg)](images/IMG_20140503_170040.jpg)
+
+
+
 _ADD: list of parts/materials, paperwork to be done and people to contact, altimiter programming, pyro setup and checking, drogue and main parachute inspection and packing, motor assembly and installation, spec misfire procedure, recovery checklist_
