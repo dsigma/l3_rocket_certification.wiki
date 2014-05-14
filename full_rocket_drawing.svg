@@ -116,6 +116,20 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2969"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3043"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
   </defs>
   <sodipodi:namedview
      id="base"
@@ -124,16 +138,16 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.98994949"
-     inkscape:cx="459.46225"
-     inkscape:cy="160.9704"
+     inkscape:zoom="1.4"
+     inkscape:cx="458.68726"
+     inkscape:cy="202.29298"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
      inkscape:window-width="1920"
-     inkscape:window-height="1005"
+     inkscape:window-height="986"
      inkscape:window-x="0"
-     inkscape:window-y="25"
+     inkscape:window-y="31"
      inkscape:window-maximized="1"
      units="in" />
   <metadata
@@ -154,12 +168,12 @@
      id="layer1"
      transform="translate(0,-602.362)">
     <image
-       y="747.56818"
-       x="15.307962"
-       id="image2920"
-       height="127.15688"
-       width="1038.8367"
-       xlink:href="file:///home/paradox/psas/l3_rocket_certification.wiki/images/inkscape_pasted_image_20140427_125748.png" />
+       y="747.29089"
+       x="3.3407376"
+       id="image3045"
+       height="118.96561"
+       width="1042.4512"
+       xlink:href="file:///home/paradox/psas/l3_rocket_certification.wiki/full_rocket_image.png" />
     <text
        xml:space="preserve"
        style="font-size:10px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
