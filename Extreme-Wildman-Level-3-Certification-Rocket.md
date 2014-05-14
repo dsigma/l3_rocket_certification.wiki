@@ -32,7 +32,7 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 
 ### Materials: 
 
-The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubing, 3/16 G10 fiberglass fins, fiberglass nosecone with aluminum tip. A 2ft diameter drogue parachute will be used, with a 10ft diameter main parachute. I'm targeting a decent rate under the main of 15FPS, and a decent rate under drogue of somewhere between 65FPS and 100FPS. 
+The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubing, 3/16 G10 fiberglass fins, fiberglass nosecone with aluminum tip. A 2ft diameter drogue parachute will be used, with a 10ft diameter main parachute. I'm targeting a decent rate under the main of 20FPS, and a decent rate under drogue of somewhere between 65FPS and 100FPS. 
 
 [Full Bill of Materials](https://docs.google.com/spreadsheet/ccc?key=0ApozAAmjpp5kdFV4QXVXeVdXSGdfeVA0QlVMQ05SLXc&usp=sharing)
 
@@ -643,5 +643,12 @@ _Note: I double-checked these calculations using the web-based calculator at [ht
 
 
 # Checklists
+
+I figured it would be easier to pre measure my charges at home and put them in small containers before heading out. Given that things will be busy in the field, and messing with scales and powders and cross winds, this seems much more practical and less prone to error. I found some 1/4oz plastic containers on e-bay that worked perfectly for this!
+
+[![Pre Measure](images/tiny/IMG_20140503_165921.jpg)](images/IMG_20140503_165921.jpg)
+[![Pre Measure](images/tiny/IMG_20140503_170040.jpg)](images/IMG_20140503_170040.jpg)
+
+
 
 _ADD: list of parts/materials, paperwork to be done and people to contact, altimiter programming, pyro setup and checking, drogue and main parachute inspection and packing, motor assembly and installation, spec misfire procedure, recovery checklist_
