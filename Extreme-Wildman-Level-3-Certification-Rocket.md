@@ -572,12 +572,12 @@ Recovery Testing with 36" Upper tube, tests 6-8. I stopped using the deployment 
 
 Open Rocket simulations can be download from [https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork](https://github.com/dsigma/l3_rocket_certification/blob/master/Wildman_Extreme_openrocket.ork)
 
-[![OpenRocket Screenshot 1](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)]
+[![OpenRocket Screenshot 1](images/small/L3_OpenRocket_Simulation_Screenshot_1.png)]
 (images/L3_OpenRocket_Preliminary_Sim_Screenshot_1.png)
 
-[![OpenRocket Screenshot 2](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)](images/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)
+[![OpenRocket Screenshot 2](images/small/L3_OpenRocket_Simulation_Screenshot_2.png)](images/L3_OpenRocket_Preliminary_Sim_Screenshot_2.png)
 
-[![OpenRocket Screenshot 3](images/small/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)]
+[![OpenRocket Screenshot 3](images/small/L3_OpenRocket_Simulation_Screenshot_3.png)]
 (images/L3_OpenRocket_Preliminary_Sim_Screenshot_3.png)
 
 ## Ejection Charge Calculations
