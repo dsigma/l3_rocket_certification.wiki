@@ -48,7 +48,7 @@ The rocket will be based of the "Extreme Wildman" kit, which has fiberglass tubi
 
 The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, and a RocketMan 10ft diameter standard parachute for the main. You can see a table of decent rates on the rocketman web site: [Parachute Decent Rates](http://www.the-rocketman.com/decent-rate.html)
 
-The main altimeter will be configured to deploy the drogue 1 second after apogee, and the main at 1000ft AGL. The backup altimeter will be configured to deploy the drogue 2 seconds after apogee, and the main at 750ft AGL. 
+The main altimeter will be configured to deploy the drogue 0.5 second after apogee, and the main at 1000ft AGL. The backup altimeter will be configured to deploy the drogue 1.5 seconds after apogee, and the main at 800ft AGL. 
 
 
 # Fabrication
@@ -642,5 +642,3 @@ I figured it would be easier to pre measure my charges at home and put them in s
 [![Pre Measure](images/tiny/IMG_20140503_170040.jpg)](images/IMG_20140503_170040.jpg)
 
 
-
-_ADD: list of parts/materials, paperwork to be done and people to contact, altimiter programming, pyro setup and checking, drogue and main parachute inspection and packing, motor assembly and installation, spec misfire procedure, recovery checklist_
