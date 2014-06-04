@@ -1,5 +1,7 @@
 This wiki is to document the fabrication, testing and calculations for a Tripoli Level 3 Certification rocket based on the Extreme Wildman rocket kit.
 
+[![Paint](images/medium/IMG_20140601_175356.jpg)](images/IMG_20140601_175356.jpg)
+
 # Specifications
 
 * Kit: [Extreme Wildman](http://www.wildmanrocketry.com/ProductDetail.aspx?product=2889)
