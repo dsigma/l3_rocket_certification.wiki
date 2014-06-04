@@ -563,6 +563,8 @@ Recovery Testing with 36" Upper tube, tests 6-8. I stopped using the deployment 
 
 # Painting
 
+I did a light sanding on the whole airframe, and filed off any minor epoxy protrusions, then primed and painted with gloss paint. Note: Make sure to cover the sleeve surfaces with tape/paper as the additional thickness of the paint will cause problems with the recovery system deployment and general assembly
+
 [![Paint](images/tiny/IMG_20140511_135411.jpg)](images/IMG_20140511_135411.jpg)
 [![Paint](images/tiny/IMG_20140511_135453.jpg)](images/IMG_20140511_135453.jpg)
 [![Paint](images/tiny/IMG_20140514_132734.jpg)](images/IMG_20140514_132734.jpg)
