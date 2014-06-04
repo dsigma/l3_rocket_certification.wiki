@@ -559,6 +559,15 @@ Recovery Testing with 36" Upper tube, tests 6-8. I stopped using the deployment 
  * Main Backup: 3.6g
 
 
+# Painting
+
+[![Paint](images/tiny/IMG_20140511_135411.jpg)](images/IMG_20140511_135411.jpg)
+[![Paint](images/tiny/IMG_20140511_135453.jpg)](images/IMG_20140511_135453.jpg)
+[![Paint](images/tiny/IMG_20140514_132734.jpg)](images/IMG_20140514_132734.jpg)
+[![Paint](images/tiny/IMG_20140514_132757.jpg)](images/IMG_20140514_132757.jpg)
+[![Paint](images/tiny/IMG_20140601_175356.jpg)](images/IMG_20140601_175356.jpg)
+[![Paint](images/tiny/IMG_20140601_175408.jpg)](images/IMG_20140601_175408.jpg)
+[![Paint](images/tiny/IMG_20140601_175442.jpg)](images/IMG_20140601_175442.jpg)
 
 # Calculations and Simulations
 
