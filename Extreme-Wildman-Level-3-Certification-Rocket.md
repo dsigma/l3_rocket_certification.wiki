@@ -50,10 +50,6 @@ The rocket will use a RocketMan 2ft diameter standard parachute for the drogue, 
 
 The main altimeter will be configured to deploy the drogue 1 second after apogee, and the main at 1000ft AGL. The backup altimeter will be configured to deploy the drogue 2 seconds after apogee, and the main at 750ft AGL. 
 
-_TODO: Confirm that 1 second and 2 second thresholds are appropriate???_
-
-_ADD: mathematical calculations for decent velocity for both drogue and main, power switch types, schematic of all electronics, calculations for chamber PSI for pyro charges_
-
 
 # Fabrication
 
@@ -483,10 +479,6 @@ Drogue Testing went as planned. Of particular note, in the slow motion video, yo
     * Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140413_Recovery_Test3_Slow_short.avi](images/video/20140413_Recovery_Test3_Slow_short.avi)
     * [![Recovery Testing](images/video/20140413_Recovery_Test3_short.gif)](images/video/20140413_Recovery_Test3_short.gif)
     * [![Recovery Testing](images/video/20140413_Recovery_Test3_Slow.gif)](images/video/20140413_Recovery_Test3_Slow.gif)
-    * [![Recovery Testing](images/small/20140413_Recovery_Test3_00274.jpg)](images/20140413_Recovery_Test3_00274.jpg)
-[![Recovery Testing](images/small/20140413_Recovery_Test3_00275.jpg)](images/20140413_Recovery_Test3_00275.jpg)[![Recovery Testing](images/small/20140413_Recovery_Test3_00276.jpg)](images/20140413_Recovery_Test3_00276.jpg)
-[![Recovery Testing](images/small/20140413_Recovery_Test3_00277.jpg)](images/20140413_Recovery_Test3_00277.jpg)
-
 
 
 Drogue testing photos:
