@@ -14,6 +14,7 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
     * Note: initial thrust of this motor is 135lbs, which yields 6.22 thrust to weight ratio at liftoff.
   * Simulated Apogee: 3230ft
   * Simulated Max velocity: 428ft/s = 292 miles per hour
+  * Velocity off 6' Rail: 46.2ft/s
   * CG: 71.455in
   * CP: 93.911in
   * 5.54 Calibers
@@ -23,6 +24,7 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
   * Thrust to Weight Ratio: (276.4 pounds)/(29.31 pounds) = 9.42
   * Simulated Apogee: 12536ft
   * Simulated Max velocity: 1171ft/s = 798 miles per hour (a little faster then Mach 1)
+  * Velocity off 6' Rail: 62.4ft/s
   * CG: 78.642in
   * CP: 93.911in
   * 3.77 Calibers
