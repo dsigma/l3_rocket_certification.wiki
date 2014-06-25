@@ -4,11 +4,11 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 
 # Specifications
 
-* Rocket Name: Sigma 3
-* Kit: [Extreme Wildman](http://www.wildmanrocketry.com/ProductDetail.aspx?product=2889)
-* Length: 113in (modified to use 36" upper tube instead of 24" tube)
-* Diameter: 4in
-* Motor 1: [CTI 1635K445-17A](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_54_Reload_Kits), 54mm with a 75mm to 54mm adapter
+* **Rocket Name:** Sigma 3
+* **Kit:** [Extreme Wildman](http://www.wildmanrocketry.com/ProductDetail.aspx?product=2889)
+* **Length:** 113in (modified to use 36" upper tube instead of 24" tube)
+* **Diameter:** 4in
+* **Motor 1:** [CTI 1635K445-17A](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_54_Reload_Kits), 54mm with a 75mm to 54mm adapter
   * Total Rocket Weight (with motor): 347oz
   * Average Thrust: 445.0N
   * Thrust to Weight Ratio: (100 pounds)/(21.68 pounds) = 4.62 
@@ -19,7 +19,7 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
   * CG: 71.455in
   * CP: 93.911in
   * 5.54 Calibers
-* Motor 2: [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm
+* **Motor 2:** [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm
   * Total Rocket Weight: 469oz
   * Average Thrust: 1229.6N
   * Thrust to Weight Ratio: (276.4 pounds)/(29.31 pounds) = 9.42
@@ -29,9 +29,9 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
   * CG: 78.642in
   * CP: 93.911in
   * 3.77 Calibers
-* Altimeter 1: ARTS-2 (main)
-* Altimeter 2: TeleMetrum (backup)
-* Parachute: [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
+* **Altimeter 1:** ARTS-2 (main)
+* **Altimeter 2:** TeleMetrum (backup)
+* **Parachute:** [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
 
 
 
