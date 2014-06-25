@@ -4,6 +4,7 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 
 # Specifications
 
+* Rocket Name: Sigma 3
 * Kit: [Extreme Wildman](http://www.wildmanrocketry.com/ProductDetail.aspx?product=2889)
 * Length: 113in (modified to use 36" upper tube instead of 24" tube)
 * Diameter: 4in
