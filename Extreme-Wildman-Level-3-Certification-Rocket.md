@@ -688,11 +688,38 @@ CATO!
 [![NXRS 2014](images/tiny/IMG_20140630_090231.jpg)](images/IMG_20140630_090231.jpg)
 [![NXRS 2014](images/tiny/IMG_20140630_090304.jpg)](images/IMG_20140630_090304.jpg)
 
+Normal Speed Video Snapshots
+
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid2_00076.jpg)](images/2014-06-28_Launch_Vid2_00076.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00040.jpg)](images/2014-06-28_Launch_Vid_00040.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00055.jpg)](images/2014-06-28_Launch_Vid_00055.jpg)
+
+[https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short1.avi](images/video/VID_20140628_121843_short1.avi)
+[https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short2.avi](images/video/VID_20140628_121843_short2.avi)
+
+High Speed Video Snapshots
+
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00077.jpg)](images/2014-06-28_Launch_Vid_00077.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00078.jpg)](images/2014-06-28_Launch_Vid_00078.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00079.jpg)](images/2014-06-28_Launch_Vid_00079.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00080.jpg)](images/2014-06-28_Launch_Vid_00080.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00081.jpg)](images/2014-06-28_Launch_Vid_00081.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00082.jpg)](images/2014-06-28_Launch_Vid_00082.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00083.jpg)](images/2014-06-28_Launch_Vid_00083.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00084.jpg)](images/2014-06-28_Launch_Vid_00084.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00085.jpg)](images/2014-06-28_Launch_Vid_00085.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00086.jpg)](images/2014-06-28_Launch_Vid_00086.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00087.jpg)](images/2014-06-28_Launch_Vid_00087.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00088.jpg)](images/2014-06-28_Launch_Vid_00088.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00089.jpg)](images/2014-06-28_Launch_Vid_00089.jpg)
+
+
+
 
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure_Vertical.avi](images/video/20140628_K940WT_Failure_Vertical.avi)
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure.avi](images/video/20140628_K940WT_Failure.avi)
-[https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short1.avi](images/video/VID_20140628_121843_short1.avi)
-[https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short2.avi](images/video/VID_20140628_121843_short2.avi)
+
+
 
 
 
