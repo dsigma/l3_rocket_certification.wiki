@@ -690,12 +690,14 @@ CATO!
 
 Normal Speed Video Snapshots
 
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00055.jpg)](images/2014-06-28_Launch_Vid_00055.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid2_00076.jpg)](images/2014-06-28_Launch_Vid2_00076.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00040.jpg)](images/2014-06-28_Launch_Vid_00040.jpg)
-[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00055.jpg)](images/2014-06-28_Launch_Vid_00055.jpg)
 
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short1.avi](images/video/VID_20140628_121843_short1.avi)
+
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short2.avi](images/video/VID_20140628_121843_short2.avi)
+
 
 High Speed Video Snapshots
 
@@ -713,10 +715,10 @@ High Speed Video Snapshots
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00088.jpg)](images/2014-06-28_Launch_Vid_00088.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00089.jpg)](images/2014-06-28_Launch_Vid_00089.jpg)
 
-
-
+Video AVI's
 
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure_Vertical.avi](images/video/20140628_K940WT_Failure_Vertical.avi)
+
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure.avi](images/video/20140628_K940WT_Failure.avi)
 
 
