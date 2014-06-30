@@ -661,15 +661,24 @@ I figured it would be easier to pre measure my charges at home and put them in s
 # NXRS 2014
 
 
-## Images
+### Images
+
+M1230 Motor Assembly
+
 [![NXRS 2014](images/tiny/IMG_20140627_103337.jpg)](images/IMG_20140627_103337.jpg)
 [![NXRS 2014](images/tiny/IMG_20140627_103940.jpg)](images/IMG_20140627_103940.jpg)
 [![NXRS 2014](images/tiny/IMG_20140627_105311.jpg)](images/IMG_20140627_105311.jpg)
 [![NXRS 2014](images/tiny/IMG_20140627_110514.jpg)](images/IMG_20140627_110514.jpg)
+
+Prep
+
 [![NXRS 2014](images/tiny/IMG_20140628_111454.jpg)](images/IMG_20140628_111454.jpg)
 [![NXRS 2014](images/tiny/IMG_20140628_111502.jpg)](images/IMG_20140628_111502.jpg)
 [![NXRS 2014](images/tiny/IMG_20140628_111515.jpg)](images/IMG_20140628_111515.jpg)
 [![NXRS 2014](images/tiny/IMG_20140628_115755.jpg)](images/IMG_20140628_115755.jpg)
+
+CATO!
+
 [![NXRS 2014](images/tiny/IMG_20140630_090027.jpg)](images/IMG_20140630_090027.jpg)
 [![NXRS 2014](images/tiny/IMG_20140630_090043.jpg)](images/IMG_20140630_090043.jpg)
 [![NXRS 2014](images/tiny/IMG_20140630_090047.jpg)](images/IMG_20140630_090047.jpg)
@@ -679,7 +688,7 @@ I figured it would be easier to pre measure my charges at home and put them in s
 [![NXRS 2014](images/tiny/IMG_20140630_090231.jpg)](images/IMG_20140630_090231.jpg)
 [![NXRS 2014](images/tiny/IMG_20140630_090304.jpg)](images/IMG_20140630_090304.jpg)
 
-## Videos
+
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure_Vertical.avi](images/video/20140628_K940WT_Failure_Vertical.avi)
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure.avi](images/video/20140628_K940WT_Failure.avi)
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short1.avi](images/video/VID_20140628_121843_short1.avi)
