@@ -695,6 +695,7 @@ CATO!
 [![NXRS 2014](images/tiny/IMG_20140630_090304.jpg)](images/IMG_20140630_090304.jpg)
 
 Normal Speed Video Snapshots
+
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00040.jpg)](images/2014-06-28_Launch_Vid_00040.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00055.jpg)](images/2014-06-28_Launch_Vid_00055.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid2_00076.jpg)](images/2014-06-28_Launch_Vid2_00076.jpg)
