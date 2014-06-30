@@ -712,10 +712,7 @@ High Speed Video Snapshots
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00085.jpg)](images/2014-06-28_Launch_Vid_00085.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00086.jpg)](images/2014-06-28_Launch_Vid_00086.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00087.jpg)](images/2014-06-28_Launch_Vid_00087.jpg)
-[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00088.jpg)](images/2014-06-28_Launch_Vid_00088.jpg)
-[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00089.jpg)](images/2014-06-28_Launch_Vid_00089.jpg)
 
-Video AVI's
 
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure_Vertical.avi](images/video/20140628_K940WT_Failure_Vertical.avi)
 
