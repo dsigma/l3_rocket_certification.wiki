@@ -659,7 +659,7 @@ I figured it would be easier to pre measure my charges at home and put them in s
 
 # NXRS 2014
 
-Unfortunately, shortly after liftoff the CTI K940WT motor CATO'ed. The top end of the motor casing failed, causing the cavity to pressurize, there separating the lower end of the rocket from the E-bay. The drogue chute came out, and the lower portion was something of a rocket torch for a short period of time. This was enough to cook the interior of the rocket, burn through the Kevlar strapping that was epoxied to the motor tube. On the tube, you can see next to where the casing came apart, that the paint is cooked on the outside of the rocket body. The sticker on the top end of it is also cooked. 
+Unfortunately, shortly after liftoff the CTI K940WT motor CATO'ed. The top end of the motor casing failed, causing the cavity to pressurize, there separating the lower end of the rocket from the E-bay and sending the lower section flying past the upper section. The drogue chute came out, and the lower portion was something of a rocket torch for a short period of time. This was enough to cook the interior of the rocket, burn through the Kevlar strapping that was epoxied to the motor tube. On the tube, you can see next to where the casing came apart, that the paint is cooked on the outside of the rocket body. The sticker on the top end of it is also cooked. 
 
 The lower section of the rocket came down sideways, an while it was coming down developed a high speed axial spin. When it hit the ground, due to the spin, the red fin hit hard enough to completely bust it apart and out of the tail end. During the spin, the shock cord wrapped around the tube of the rocket, and somewhere in that time was tight enough to damage the side wall of the tube and cause a significant structural comprise. The damaged part where the shock cord wrapped was kinda soft to the touch. This was also strong enough to break the shock cord (which actually may have been compromised anyways by the jet of motor flame going across it from the top of the motor. 
 
@@ -695,10 +695,9 @@ CATO!
 [![NXRS 2014](images/tiny/IMG_20140630_090304.jpg)](images/IMG_20140630_090304.jpg)
 
 Normal Speed Video Snapshots
-
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00040.jpg)](images/2014-06-28_Launch_Vid_00040.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00055.jpg)](images/2014-06-28_Launch_Vid_00055.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid2_00076.jpg)](images/2014-06-28_Launch_Vid2_00076.jpg)
-[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00040.jpg)](images/2014-06-28_Launch_Vid_00040.jpg)
 
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short1.avi](images/video/VID_20140628_121843_short1.avi)
 
