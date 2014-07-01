@@ -738,7 +738,7 @@ Telemetrum Data
 
 ARTS2 Data
 
-[![NXRS 2014](images/medium/Arts2_Screenshot.jpg)](images/Arts2_Screenshot.jpg)
+[![NXRS 2014](images/Arts2_Screenshot.jpg)](images/Arts2_Screenshot.jpg)
 
 
 
