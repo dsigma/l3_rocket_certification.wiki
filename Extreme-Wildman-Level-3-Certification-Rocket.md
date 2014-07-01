@@ -733,8 +733,9 @@ High Speed Video Snapshots
 
 Data
 
-[![NXRS 2014](images/medium/Telemetrum_2014-06-28_Stats.png)](images/Telemetrum_2014-06-28_Stats.png)
 [![NXRS 2014](images/medium/Telemetrum_2014-06-28_Graph.png)](images/Telemetrum_2014-06-28_Graph.png)
+[![NXRS 2014](images/medium/Telemetrum_2014-06-28_Stats.png)](images/Telemetrum_2014-06-28_Stats.png)
+
 
 
 
