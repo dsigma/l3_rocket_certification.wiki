@@ -733,10 +733,20 @@ High Speed Video Snapshots
 
 Telemetrum Data
 
+[CSV Data](Telemetrum-2014-06-28-serial-0221-flight-0006.csv)
+
+[EEPROM Data](Telemetrum-2014-06-28-serial-0221-flight-0006.eeprom)
+
 [![NXRS 2014](images/medium/Telemetrum_2014-06-28_Graph.png)](images/Telemetrum_2014-06-28_Graph.png)
 [![NXRS 2014](images/medium/Telemetrum_2014-06-28_Stats.png)](images/Telemetrum_2014-06-28_Stats.png)
 
 ARTS2 Data
+
+[CSV Raw Data](Arts_2014-06-28_raw_data.csv)
+
+[CSV Interpreted Data](Arts_2014-06-28_interpereted_data.csv)
+
+[Arts2 ODF File](Arts2_2015-06-28.odf)
 
 [![NXRS 2014](images/Arts2_Screenshot.jpg)](images/Arts2_Screenshot.jpg)
 
