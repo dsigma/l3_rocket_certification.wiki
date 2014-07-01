@@ -8,17 +8,16 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 * **Kit:** [Extreme Wildman](http://www.wildmanrocketry.com/ProductDetail.aspx?product=2889)
 * **Length:** 113in (modified to use 36" upper tube instead of 24" tube)
 * **Diameter:** 4in
-* **Motor 1:** [CTI 1635K445-17A](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_54_Reload_Kits), 54mm with a 75mm to 54mm adapter
-  * Total Rocket Weight (with motor): 347oz
-  * Average Thrust: 445.0N
-  * Thrust to Weight Ratio: (100 pounds)/(21.68 pounds) = 4.62 
-    * Note: initial thrust of this motor is 135lbs, which yields 6.22 thrust to weight ratio at liftoff.
-  * Simulated Apogee: 3230ft
-  * Simulated Max velocity: 428ft/s = 292 miles per hour
-  * Velocity off 6' Rail: 46.2ft/s
-  * CG: 71.455in
+* **Motor 1:** [CTI K???](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_54_Reload_Kits), 54mm with a 75mm to 54mm adapter
+  * Total Rocket Weight (with motor): TBD
+  * Average Thrust: TBD
+  * Thrust to Weight Ratio: TBD
+  * Simulated Apogee: TBD
+  * Simulated Max velocity: TBD
+  * Velocity off 6' Rail: TBD
+  * CG: TBD
   * CP: 93.911in
-  * 5.54 Calibers
+  * TBD Calibers
 * **Motor 2:** [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm
   * Total Rocket Weight: 469oz
   * Average Thrust: 1229.6N
@@ -660,6 +659,13 @@ I figured it would be easier to pre measure my charges at home and put them in s
 
 # NXRS 2014
 
+Unfortunately, shortly after liftoff the CTI K940WT motor CATO'ed. The top end of the motor casing failed, causing the cavity to pressurize, there separating the lower end of the rocket from the E-bay and sending the lower section flying past the upper section. The drogue chute came out, and the lower portion was something of a rocket torch for a short period of time. This was enough to cook the interior of the rocket, burn through the Kevlar strapping that was epoxied to the motor tube. On the tube, you can see next to where the casing came apart, that the paint is cooked on the outside of the rocket body. The sticker on the top end of it is also cooked. 
+
+The lower section of the rocket came down sideways, an while it was coming down developed a high speed axial spin. When it hit the ground, due to the spin, the red fin hit hard enough to completely bust it apart and out of the tail end. During the spin, the shock cord wrapped around the tube of the rocket, and somewhere in that time was tight enough to damage the side wall of the tube and cause a significant structural comprise. The damaged part where the shock cord wrapped was kinda soft to the touch. This was also strong enough to break the shock cord (which actually may have been compromised anyways by the jet of motor flame going across it from the top of the motor. 
+
+On the plus side, the rest of the rocket worked as expected! The upper half of the rocket reached apogee (maybe 100 feet?), fired the pyros for the drogue, then fired the pyros for the main chute, which cleanly deployed and brought the top half of the rocket down softly... 
+
+
 
 ### Images
 
@@ -677,6 +683,12 @@ Prep
 [![NXRS 2014](images/tiny/IMG_20140628_111515.jpg)](images/IMG_20140628_111515.jpg)
 [![NXRS 2014](images/tiny/IMG_20140628_115755.jpg)](images/IMG_20140628_115755.jpg)
 
+Pad
+[![NXRS 2014](images/tiny/IMG_2014-06-28_4720.jpg)](images/IMG_2014-06-28_4720.jpg)
+[![NXRS 2014](images/tiny/IMG_2014-06-28_4722.jpg)](images/IMG_2014-06-28_4722.jpg)
+[![NXRS 2014](images/tiny/IMG_2014-06-28_4723.jpg)](images/IMG_2014-06-28_4723.jpg)
+[![NXRS 2014](images/tiny/IMG_2014-06-28_4724.jpg)](images/IMG_2014-06-28_4724.jpg)
+
 CATO!
 
 [![NXRS 2014](images/tiny/IMG_20140630_090027.jpg)](images/IMG_20140630_090027.jpg)
@@ -688,11 +700,37 @@ CATO!
 [![NXRS 2014](images/tiny/IMG_20140630_090231.jpg)](images/IMG_20140630_090231.jpg)
 [![NXRS 2014](images/tiny/IMG_20140630_090304.jpg)](images/IMG_20140630_090304.jpg)
 
+Normal Speed Video Snapshots
+
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00040.jpg)](images/2014-06-28_Launch_Vid_00040.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00055.jpg)](images/2014-06-28_Launch_Vid_00055.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid2_00076.jpg)](images/2014-06-28_Launch_Vid2_00076.jpg)
+
+[https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short1.avi](images/video/VID_20140628_121843_short1.avi)
+
+[https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short2.avi](images/video/VID_20140628_121843_short2.avi)
+
+
+High Speed Video Snapshots
+
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00077.jpg)](images/2014-06-28_Launch_Vid_00077.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00078.jpg)](images/2014-06-28_Launch_Vid_00078.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00079.jpg)](images/2014-06-28_Launch_Vid_00079.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00080.jpg)](images/2014-06-28_Launch_Vid_00080.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00081.jpg)](images/2014-06-28_Launch_Vid_00081.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00082.jpg)](images/2014-06-28_Launch_Vid_00082.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00083.jpg)](images/2014-06-28_Launch_Vid_00083.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00084.jpg)](images/2014-06-28_Launch_Vid_00084.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00085.jpg)](images/2014-06-28_Launch_Vid_00085.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00086.jpg)](images/2014-06-28_Launch_Vid_00086.jpg)
+[![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00087.jpg)](images/2014-06-28_Launch_Vid_00087.jpg)
+
 
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure_Vertical.avi](images/video/20140628_K940WT_Failure_Vertical.avi)
+
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure.avi](images/video/20140628_K940WT_Failure.avi)
-[https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short1.avi](images/video/VID_20140628_121843_short1.avi)
-[https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short2.avi](images/video/VID_20140628_121843_short2.avi)
+
+
 
 
 
