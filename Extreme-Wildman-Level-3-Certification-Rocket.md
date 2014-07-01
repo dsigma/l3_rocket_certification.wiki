@@ -731,6 +731,10 @@ High Speed Video Snapshots
 
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure.avi](images/video/20140628_K940WT_Failure.avi)
 
+Data
+
+[![NXRS 2014](images/medium/Telemetrum_2014-06-28_Graph.png)](images/Telemetrum_2014-06-28_Graph.png)
+[![NXRS 2014](images/medium/Telemetrum_2014-06-28_Stats.png)](images/Telemetrum_2014-06-28_Stats.png)
 
 
 
