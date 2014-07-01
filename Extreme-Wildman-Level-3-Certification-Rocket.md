@@ -669,28 +669,28 @@ On the plus side, the rest of the rocket worked as expected! The upper half of t
 
 ### Images
 
-M1230 Motor Assembly
+**M1230 Motor Assembly**
 
 [![NXRS 2014](images/tiny/IMG_20140627_103337.jpg)](images/IMG_20140627_103337.jpg)
 [![NXRS 2014](images/tiny/IMG_20140627_103940.jpg)](images/IMG_20140627_103940.jpg)
 [![NXRS 2014](images/tiny/IMG_20140627_105311.jpg)](images/IMG_20140627_105311.jpg)
 [![NXRS 2014](images/tiny/IMG_20140627_110514.jpg)](images/IMG_20140627_110514.jpg)
 
-Prep
+**Prep**
 
 [![NXRS 2014](images/tiny/IMG_20140628_111454.jpg)](images/IMG_20140628_111454.jpg)
 [![NXRS 2014](images/tiny/IMG_20140628_111502.jpg)](images/IMG_20140628_111502.jpg)
 [![NXRS 2014](images/tiny/IMG_20140628_111515.jpg)](images/IMG_20140628_111515.jpg)
 [![NXRS 2014](images/tiny/IMG_20140628_115755.jpg)](images/IMG_20140628_115755.jpg)
 
-Pad
+**Pad**
 
 [![NXRS 2014](images/tiny/IMG_2014-06-28_4720.jpg)](images/IMG_2014-06-28_4720.jpg)
 [![NXRS 2014](images/tiny/IMG_2014-06-28_4722.jpg)](images/IMG_2014-06-28_4722.jpg)
 [![NXRS 2014](images/tiny/IMG_2014-06-28_4723.jpg)](images/IMG_2014-06-28_4723.jpg)
 [![NXRS 2014](images/tiny/IMG_2014-06-28_4724.jpg)](images/IMG_2014-06-28_4724.jpg)
 
-CATO!
+**CATO!**
 
 [![NXRS 2014](images/tiny/IMG_20140630_090027.jpg)](images/IMG_20140630_090027.jpg)
 [![NXRS 2014](images/tiny/IMG_20140630_090043.jpg)](images/IMG_20140630_090043.jpg)
@@ -701,7 +701,7 @@ CATO!
 [![NXRS 2014](images/tiny/IMG_20140630_090231.jpg)](images/IMG_20140630_090231.jpg)
 [![NXRS 2014](images/tiny/IMG_20140630_090304.jpg)](images/IMG_20140630_090304.jpg)
 
-Normal Speed Video Snapshots
+**Normal Speed Video Snapshots**
 
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00040.jpg)](images/2014-06-28_Launch_Vid_00040.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00055.jpg)](images/2014-06-28_Launch_Vid_00055.jpg)
@@ -712,7 +712,7 @@ Normal Speed Video Snapshots
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/VID_20140628_121843_short2.avi](images/video/VID_20140628_121843_short2.avi)
 
 
-High Speed Video Snapshots
+**High Speed Video Snapshots**
 
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00077.jpg)](images/2014-06-28_Launch_Vid_00077.jpg)
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00078.jpg)](images/2014-06-28_Launch_Vid_00078.jpg)
@@ -731,7 +731,7 @@ High Speed Video Snapshots
 
 [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140628_K940WT_Failure.avi](images/video/20140628_K940WT_Failure.avi)
 
-Telemetrum Data
+**Telemetrum Data**
 
 [CSV Data](Telemetrum-2014-06-28-serial-0221-flight-0006.csv)
 
@@ -740,7 +740,7 @@ Telemetrum Data
 [![NXRS 2014](images/medium/Telemetrum_2014-06-28_Graph.png)](images/Telemetrum_2014-06-28_Graph.png)
 [![NXRS 2014](images/medium/Telemetrum_2014-06-28_Stats.png)](images/Telemetrum_2014-06-28_Stats.png)
 
-ARTS2 Data
+**ARTS2 Data**
 
 [CSV Raw Data](Arts_2014-06-28_raw_data.csv)
 
