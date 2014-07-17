@@ -701,6 +701,20 @@ On the plus side, the rest of the rocket worked as expected! The upper half of t
 [![NXRS 2014](images/tiny/IMG_20140630_090231.jpg)](images/IMG_20140630_090231.jpg)
 [![NXRS 2014](images/tiny/IMG_20140630_090304.jpg)](images/IMG_20140630_090304.jpg)
 
+
+Gary G's Photos, nice pictures Gary!
+
+[![NXRS 2014](images/tiny/NXRS_2014-30.jpg)](images/NXRS_2014-30.jpg)
+[![NXRS 2014](images/tiny/NXRS_2014-31.jpg)](images/NXRS_2014-31.jpg)
+[![NXRS 2014](images/tiny/NXRS_2014-32.jpg)](images/NXRS_2014-32.jpg)
+[![NXRS 2014](images/tiny/NXRS_2014-33.jpg)](images/NXRS_2014-33.jpg)
+[![NXRS 2014](images/tiny/NXRS_2014-34.jpg)](images/NXRS_2014-34.jpg)
+[![NXRS 2014](images/tiny/NXRS_2014-35.jpg)](images/NXRS_2014-35.jpg)
+[![NXRS 2014](images/tiny/NXRS_2014-36.jpg)](images/NXRS_2014-36.jpg)
+
+
+
+
 **Normal Speed Video Snapshots**
 
 [![NXRS 2014](images/tiny/2014-06-28_Launch_Vid_00040.jpg)](images/2014-06-28_Launch_Vid_00040.jpg)
