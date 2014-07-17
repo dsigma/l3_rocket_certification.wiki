@@ -704,13 +704,13 @@ On the plus side, the rest of the rocket worked as expected! The upper half of t
 
 Gary G's Photos, nice pictures Gary!
 
-[![NXRS 2014](images/tiny/NXRS_2014-30.jpg)](images/NXRS_2014-30.jpg)
-[![NXRS 2014](images/tiny/NXRS_2014-31.jpg)](images/NXRS_2014-31.jpg)
-[![NXRS 2014](images/tiny/NXRS_2014-32.jpg)](images/NXRS_2014-32.jpg)
-[![NXRS 2014](images/tiny/NXRS_2014-33.jpg)](images/NXRS_2014-33.jpg)
-[![NXRS 2014](images/tiny/NXRS_2014-34.jpg)](images/NXRS_2014-34.jpg)
-[![NXRS 2014](images/tiny/NXRS_2014-35.jpg)](images/NXRS_2014-35.jpg)
-[![NXRS 2014](images/tiny/NXRS_2014-36.jpg)](images/NXRS_2014-36.jpg)
+[![NXRS 2014](images/medium/NXRS_2014-30.jpg)](images/NXRS_2014-30.jpg)
+[![NXRS 2014](images/medium/NXRS_2014-31.jpg)](images/NXRS_2014-31.jpg)
+[![NXRS 2014](images/medium/NXRS_2014-32.jpg)](images/NXRS_2014-32.jpg)
+[![NXRS 2014](images/medium/NXRS_2014-33.jpg)](images/NXRS_2014-33.jpg)
+[![NXRS 2014](images/medium/NXRS_2014-34.jpg)](images/NXRS_2014-34.jpg)
+[![NXRS 2014](images/medium/NXRS_2014-35.jpg)](images/NXRS_2014-35.jpg)
+[![NXRS 2014](images/medium/NXRS_2014-36.jpg)](images/NXRS_2014-36.jpg)
 
 
 
