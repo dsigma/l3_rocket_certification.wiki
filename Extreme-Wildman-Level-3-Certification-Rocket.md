@@ -8,17 +8,17 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 * **Kit:** [Extreme Wildman](http://www.wildmanrocketry.com/ProductDetail.aspx?product=2889)
 * **Length:** 113in (modified to use 36" upper tube instead of 24" tube)
 * **Diameter:** 4in
-* **Motor 1:** [CTI K???](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_54_Reload_Kits), 54mm with a 75mm to 54mm adapter
-  * Total Rocket Weight (with motor): TBD
-  * Average Thrust: TBD
+* **Motor 1:** [CTI K1085WT](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm 2-Grain
+  * Total Rocket Weight (with motor): 384oz
+  * Average Thrust: 1085
   * Thrust to Weight Ratio: TBD
-  * Simulated Apogee: TBD
-  * Simulated Max velocity: TBD
-  * Velocity off 6' Rail: TBD
-  * CG: TBD
+  * Simulated Apogee: 5515ft
+  * Simulated Max velocity: 662ft/s
+  * Velocity off 6' Rail: 85.6ft/s
+  * CG: 74.894in
   * CP: 93.911in
-  * TBD Calibers
-* **Motor 2:** [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm
+  * 4.73 Calibers
+* **Motor 2:** [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm 4-Grain
   * Total Rocket Weight: 469oz
   * Average Thrust: 1229.6N
   * Thrust to Weight Ratio: (276.4 pounds)/(29.31 pounds) = 9.42
