@@ -665,6 +665,8 @@ The lower section of the rocket came down sideways, an while it was coming down 
 
 On the plus side, the rest of the rocket worked as expected! The upper half of the rocket reached apogee (maybe 100 feet?), fired the pyros for the drogue, then fired the pyros for the main chute, which cleanly deployed and brought the top half of the rocket down softly... 
 
+I contacted CTI about the CATO and provided pictures. They said that there was a batch of 54mm forward closures that were defective and that this looked similar to other 54mm motor failures that they had seen in the past. The issue has since been corrected on their end, and they are providing warranty replacement of the casing and reload. I found the warranty process to be easy, and the folks at CTI were very nice to work with.
+
 
 
 ### Images
