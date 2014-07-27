@@ -14,7 +14,7 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
   * Thrust to Weight Ratio: TBD
   * Simulated Apogee: 5515ft
   * Simulated Max velocity: 662ft/s
-  * Velocity off 6' Rail: 85.6ft/s
+  * Velocity off 6' Rail: 58.6ft/s
   * CG: 74.894in
   * CP: 93.911in
   * 4.73 Calibers
@@ -133,9 +133,6 @@ Below are CAD models of roughly what the electronics sled will look like.
 (images/ebay5.png)
 
 
-
-
-
 I printed out a drawing of the sled plates at a 1:1 scale, then taped them to the fiberglass, traced the edges, then used a spring-punch to transfer the hole centers to the underlying fiberglass. I cut the fiberglass using a diamond blade on a table saw, and drill the holes where the punch had left location marks.
 
 I took some aluminum and milled it down to the dimensions that I wanted, then drilled holes for the rotary switches and 4-40 mounting screws. I milled down some aluminum flat bar to make the 4 corner blocks that slide over the 1/4-20 threaded rod.
@@ -181,8 +178,6 @@ I took some aluminum and milled it down to the dimensions that I wanted, then dr
 [![Sled 25](images/tiny/IMG_20140319_223931.jpg)]
 (images/IMG_20140319_223931.jpg)
 
-
-
 I fit and located the upper tube onto the e-bay tube, then taped it in place. Drilled the first hole then installed the screw to make sure it didn't rotate while I was drilling the other 2 holes. I epoxied the T-Nuts in place on the inside, then set the whole assembly on top of the lower tube, made sure to align it properly with the mid-fin, such that when the telemetrum is installed it will be facing forwards, taped it, and drilled holes for the shear pins. I found that it was easiest if I just mashed the shear pins into the holes. Trying to screw them into place didn't really work. To manually remove them, I ended up clipping the head off and pushing them through the hole with a punch.
 
 [![Sled ](images/tiny/IMG_20140308_153458.jpg)]
@@ -213,7 +208,7 @@ Below is the schematic for the electronics bay. Rotary switches are used in a do
 
 ### Aft
 
-A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings. The interior fillets between the fin root and the motor tube will be done via the injection method. Following that, exterior fillets will be added between the fin and the main motor tube. Some fillets will also include colloidal silica as a thickener based on the wildman instruction manual.
+A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings. The interior fillets between the fin root and the motor tube will be done via the injection method. Following that, exterior fillets will be added between the fin and the main motor tube. Some fillets will also include colloidal silica as a thickener based on the Wildman instruction manual.
 
 [![Drawing 2](images/tail_asm_1.png)]
 (images/tail_asm_1.png) 
@@ -222,7 +217,6 @@ A mixture of epoxy and chopped carbon fiber will be used for structural bonding 
 (images/IMG_20140209_134218.jpg)
 [![Parts](images/tiny/IMG_20140208_232727.jpg)]
 (images/IMG_20140208_232727.jpg)
-
 
 
 Locating lines were drawn along the length of tubes in various places, including a line for the rail buttons, lines for where the shear pins will intersect, and lines for where the vents should go. 
@@ -770,6 +764,8 @@ Gary G's Photos, nice pictures Gary!
 
 
 # Rebuild
+
+I decided to do things a little differently this time around. My rocket was a bit heavy on the first build, so I decided to be more conservative with the epoxy. I still loading the epoxy where it makes structural sense, but I'm omitting the large quantity for the Kevlar straps. I'm also going with just 10/10 rail buttons this time. OROC, the group I'm launching with, has like 8-10 of these rails, and 10/10 is just fine for this rocket. Other then that, everything else will be the same.
 
 [![Rebuild](images/tiny/IMG_20140714_192701.jpg)](images/IMG_20140714_192701.jpg)
 [![Rebuild](images/tiny/IMG_20140714_192719.jpg)](images/IMG_20140714_192719.jpg)
