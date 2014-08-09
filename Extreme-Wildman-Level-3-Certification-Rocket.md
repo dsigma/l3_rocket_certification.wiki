@@ -9,25 +9,25 @@ This wiki is to document the fabrication, testing and calculations for a Tripoli
 * **Length:** 113in (modified to use 36" upper tube instead of 24" tube)
 * **Diameter:** 4in
 * **Motor 1:** [CTI K1085WT](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm 2-Grain
-  * Total Rocket Weight (with motor): 384oz
+  * Total Rocket Weight (with motor): 383oz
   * Average Thrust: 1085
-  * Thrust to Weight Ratio: TBD
-  * Simulated Apogee: 5515ft
-  * Simulated Max velocity: 662ft/s
-  * Velocity off 6' Rail: 58.6ft/s
-  * CG: 74.894in
+  * Thrust to Weight Ratio: (243.91 pounds)/(383oz/16) = 10.18
+  * Simulated Apogee: 5529ft
+  * Simulated Max velocity: 663ft/s (About Mach 0.6)
+  * Velocity off 6ft Rail: 58.7ft/s
+  * CG: 74.91in
   * CP: 93.911in
-  * 4.73 Calibers
+  * 4.72 Calibers
 * **Motor 2:** [CTI 5506M1230-P](http://giantleaprocketry.com/products/motors_cessaroni.aspx#Pro_75_Reload_Kits), 75mm 4-Grain
-  * Total Rocket Weight: 469oz
+  * Total Rocket Weight: 468oz
   * Average Thrust: 1229.6N
-  * Thrust to Weight Ratio: (276.4 pounds)/(29.31 pounds) = 9.42
-  * Simulated Apogee: 12536ft
-  * Simulated Max velocity: 1171ft/s = 798 miles per hour (a little faster then Mach 1)
-  * Velocity off 6' Rail: 62.4ft/s
-  * CG: 78.642in
+  * Thrust to Weight Ratio: (276.4 pounds)/(468oz/16) = 9.44
+  * Simulated Apogee: 13298ft
+  * Simulated Max velocity: 1191ft/s (About Mach 1)
+  * Velocity off 6ft Rail: 62.5ft/s
+  * CG: 78.662in
   * CP: 93.911in
-  * 3.77 Calibers
+  * 3.79 Calibers
 * **Altimeter 1:** ARTS-2 (main)
 * **Altimeter 2:** TeleMetrum (backup)
 * **Parachute:** [10ft Rocketman Standard Parachute](http://www.the-rocketman.com/chutes.html)
