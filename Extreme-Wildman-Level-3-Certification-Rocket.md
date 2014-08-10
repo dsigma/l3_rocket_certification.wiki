@@ -786,6 +786,7 @@ I decided to do things a little differently this time around. My rocket was a bi
 [![Rebuild](images/tiny/IMG_20140804_183703.jpg)](images/IMG_20140804_183703.jpg)
 [![Rebuild](images/tiny/IMG_20140804_183707.jpg)](images/IMG_20140804_183707.jpg)
 
+Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/images/video/20140704_Recovery_Test9_Slow_short.avi](images/video/20140704_Recovery_Test9_Slow_short.avi)
 
 
 
