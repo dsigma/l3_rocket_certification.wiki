@@ -790,18 +790,12 @@ Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/image
 
 
 
-# Certification Day
-
-Success!
-
+# Certification Day - Success!
 
 
 ### K1085 Launch
 
-[![Certification](images/tiny/IMG_20140823_114418_K1085.jpg)](images/IMG_20140823_114418_K1085.jpg)
-[![Certification](images/tiny/IMG_20140823_114407_K1085.jpg)](images/IMG_20140823_114407_K1085.jpg)
-[![Certification](images/tiny/IMG_20140823_114357_K1085.jpg)](images/IMG_20140823_114357_K1085.jpg)
-[![Certification](images/tiny/IMG_20140823_114346_K1085.jpg)](images/IMG_20140823_114346_K1085.jpg)
+
 
 [![Certification](images/tiny/2014-08-23_007.jpg)](images/2014-08-23_007.jpg)
 [![Certification](images/tiny/2014-08-23_008.jpg)](images/2014-08-23_008.jpg)
@@ -810,29 +804,39 @@ Success!
 [![Certification](images/tiny/2014-08-23_026.jpg)](images/2014-08-23_026.jpg)
 [![Certification](images/tiny/2014-08-23_027.jpg)](images/2014-08-23_027.jpg)
 
+[![Certification](images/tiny/IMG_20140823_114418_K1085.jpg)](images/IMG_20140823_114418_K1085.jpg)
+[![Certification](images/tiny/IMG_20140823_114407_K1085.jpg)](images/IMG_20140823_114407_K1085.jpg)
+[![Certification](images/tiny/IMG_20140823_114357_K1085.jpg)](images/IMG_20140823_114357_K1085.jpg)
+[![Certification](images/tiny/IMG_20140823_114346_K1085.jpg)](images/IMG_20140823_114346_K1085.jpg)
 
-[![Certification](images/tiny/2014-08-23_K1084_Map.png)](images/2014-08-23_K1085_Map.png)
-[![Certification](images/tiny/2014-08-23_K1085_Numbers.png)](images/2014-08-23_K1085_Numbers.png)
-[![Certification](images/tiny/2014-08-23_K1085_Graph.png)](images/2014-08-23_K1085_Graph.png)
+[![Certification](images/medium/2014-08-23_K1085_Map.png)](images/2014-08-23_K1085_Map.png)
+[![Certification](images/medium/2014-08-23_K1085_Numbers.png)](images/2014-08-23_K1085_Numbers.png)
+[![Certification](images/medium/2014-08-23_K1085_Graph.png)](images/2014-08-23_K1085_Graph.png)
 
 
 
 ### M1230 Launch
+
+[![Certification](images/tiny/2014-08-23_030.jpg)](images/2014-08-23_030.jpg)
+[![Certification](images/tiny/2014-08-23_032.jpg)](images/2014-08-23_032.jpg)
+[![Certification](images/tiny/2014-08-23_033.jpg)](images/2014-08-23_033.jpg)
 
 [![Certification](images/tiny/IMG_20140823_144453_M1230.jpg)](images/IMG_20140823_144453_M1230.jpg)
 [![Certification](images/tiny/IMG_20140823_144445_M1230.jpg)](images/IMG_20140823_144445_M1230.jpg)
 [![Certification](images/tiny/IMG_20140823_144442_M1230.jpg)](images/IMG_20140823_144442_M1230.jpg)
 [![Certification](images/tiny/IMG_20140823_144432_M1230.jpg)](images/IMG_20140823_144432_M1230.jpg)
 
-[![Certification](images/tiny/2014-08-23_030.jpg)](images/2014-08-23_030.jpg)
-[![Certification](images/tiny/2014-08-23_032.jpg)](images/2014-08-23_032.jpg)
-[![Certification](images/tiny/2014-08-23_033.jpg)](images/2014-08-23_033.jpg)
+ARTS2 Data
 
 [![Certification](images/medium/2014-08-23_Arts2_Data_Graph.png)](images/2014-08-23_Arts2_Data_Graph.png)
-[![Certification](images/medium/2014-08-23_Arts2_Data.png)](images/2014-08-23_Arts2_Data.png)
+[![Certification](images/large/2014-08-23_Arts2_Data.png)](images/2014-08-23_Arts2_Data.png)
+
+TeleMetrum Data
+
+[![Certification](images/medium/2014-08-23_M1230_Graph.png)](images/2014-08-23_M1230_Graph.png)
 [![Certification](images/medium/2014-08-23_M1230_Numbers.png)](images/2014-08-23_M1230_Numbers.png)
 [![Certification](images/medium/2014-08-23_M1230_Map.png)](images/2014-08-23_M1230_Map.png)
-[![Certification](images/medium/2014-08-23_M1230_Graph.png)](images/2014-08-23_M1230_Graph.png)
+
 
 
 
