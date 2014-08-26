@@ -826,16 +826,18 @@ Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/image
 [![Certification](images/tiny/IMG_20140823_144442_M1230.jpg)](images/IMG_20140823_144442_M1230.jpg)
 [![Certification](images/tiny/IMG_20140823_144432_M1230.jpg)](images/IMG_20140823_144432_M1230.jpg)
 
-ARTS2 Data
-
-[![Certification](images/medium/2014-08-23_Arts2_Data_Graph.png)](images/2014-08-23_Arts2_Data_Graph.png)
-[![Certification](images/large/2014-08-23_Arts2_Data.png)](images/2014-08-23_Arts2_Data.png)
 
 TeleMetrum Data
 
 [![Certification](images/medium/2014-08-23_M1230_Graph.png)](images/2014-08-23_M1230_Graph.png)
 [![Certification](images/medium/2014-08-23_M1230_Numbers.png)](images/2014-08-23_M1230_Numbers.png)
-[![Certification](images/medium/2014-08-23_M1230_Map.png)](images/2014-08-23_M1230_Map.png)
+[![Certification](images/large/2014-08-23_M1230_Map.png)](images/2014-08-23_M1230_Map.png)
+
+
+ARTS2 Data
+
+[![Certification](images/medium/2014-08-23_Arts2_Data_Graph.png)](images/2014-08-23_Arts2_Data_Graph.png)
+[![Certification](images/large/2014-08-23_Arts2_Data.png)](images/2014-08-23_Arts2_Data.png)
 
 
 
