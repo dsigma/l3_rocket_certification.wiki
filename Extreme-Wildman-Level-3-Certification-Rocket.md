@@ -790,12 +790,9 @@ Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/image
 
 
 
-# Certification Day - Success!
+# Certification Day - Aug 23, 2014 - Desert Heat - Success!
 
-
-### K1085 Launch
-
-
+### K1085 Shake-Down Launch
 
 [![Certification](images/tiny/2014-08-23_007.jpg)](images/2014-08-23_007.jpg)
 [![Certification](images/tiny/2014-08-23_008.jpg)](images/2014-08-23_008.jpg)
@@ -837,7 +834,7 @@ TeleMetrum Data
 ARTS2 Data
 
 [![Certification](images/medium/2014-08-23_Arts2_Data_Graph.png)](images/2014-08-23_Arts2_Data_Graph.png)
-[![Certification](images/large/2014-08-23_Arts2_Data.png)](images/2014-08-23_Arts2_Data.png)
+[![Certification](images/2014-08-23_Arts2_Data.png)](images/2014-08-23_Arts2_Data.png)
 
 
 
