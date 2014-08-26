@@ -790,9 +790,12 @@ Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/image
 
 
 
-# Certification Day - Aug 23, 2014 - Desert Heat - Success!
+# Certification: Aug 23, 2014 - Desert Heat - Success!
 
-### K1085 Shake-Down Launch
+ * Altitude: 13796 ft
+ * Max Velocity: 815MPH (Mach 1.1)
+
+### K1085 Shake-Down Flight
 
 [![Certification](images/tiny/2014-08-23_007.jpg)](images/2014-08-23_007.jpg)
 [![Certification](images/tiny/2014-08-23_008.jpg)](images/2014-08-23_008.jpg)
@@ -812,7 +815,7 @@ Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/image
 
 
 
-### M1230 Launch
+### M1230 Certification Flight
 
 [![Certification](images/tiny/2014-08-23_030.jpg)](images/2014-08-23_030.jpg)
 [![Certification](images/tiny/2014-08-23_032.jpg)](images/2014-08-23_032.jpg)
