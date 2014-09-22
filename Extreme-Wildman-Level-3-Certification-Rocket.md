@@ -1,7 +1,9 @@
 This wiki is to document the fabrication, testing and calculations for a Tripoli Level 3 Certification rocket based on the Extreme Wildman rocket kit.
 
 [![Paint](images/small/IMG_20140601_175356.jpg)](images/IMG_20140601_175356.jpg)
+
 [![Desert Heat 2014](images/medium/Desert_Heat_2014-33.jpg)](images/Desert_Heat_2014-33.jpg)
+[![Desert Heat 2014](images/medium/Desert_Heat_2014-34.jpg)](images/Desert_Heat_2014-34.jpg)
 
 # Specifications
 
