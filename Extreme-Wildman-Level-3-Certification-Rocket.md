@@ -698,7 +698,7 @@ I contacted CTI about the CATO and provided pictures. They said that there was a
 [![NXRS 2014](images/tiny/IMG_20140630_090304.jpg)](images/IMG_20140630_090304.jpg)
 
 
-Gary G's Photos, nice pictures Gary!
+Gary Gonchers' Photos, nice pictures Gary!
 
 [![NXRS 2014](images/medium/NXRS_2014-30.jpg)](images/NXRS_2014-30.jpg)
 [![NXRS 2014](images/medium/NXRS_2014-31.jpg)](images/NXRS_2014-31.jpg)
@@ -814,6 +814,10 @@ Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/image
 [![Certification](images/medium/2014-08-23_K1085_Graph.png)](images/2014-08-23_K1085_Graph.png)
 
 
+Gary Gonchers' Photos
+
+[![Desert Heat 2014](images/medium/Desert_Heat_2014-10.jpg)](images/Desert_Heat_2014-10.jpg)
+[![Desert Heat 2014](images/medium/Desert_Heat_2014-19.jpg)](images/Desert_Heat_2014-19.jpg)
 
 ### M1230 Certification Flight
 
@@ -825,6 +829,13 @@ Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/image
 [![Certification](images/tiny/IMG_20140823_144445_M1230.jpg)](images/IMG_20140823_144445_M1230.jpg)
 [![Certification](images/tiny/IMG_20140823_144442_M1230.jpg)](images/IMG_20140823_144442_M1230.jpg)
 [![Certification](images/tiny/IMG_20140823_144432_M1230.jpg)](images/IMG_20140823_144432_M1230.jpg)
+
+Gary Gonchers' Photos
+
+[![Desert Heat 2014](images/medium/Desert_Heat_2014-33.jpg)](images/Desert_Heat_2014-33.jpg)
+[![Desert Heat 2014](images/medium/Desert_Heat_2014-34.jpg)](images/Desert_Heat_2014-34.jpg)
+[![Desert Heat 2014](images/medium/Desert_Heat_2014-35.jpg)](images/Desert_Heat_2014-35.jpg)
+
 
 
 TeleMetrum Data
