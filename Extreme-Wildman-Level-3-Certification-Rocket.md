@@ -816,8 +816,8 @@ Slow Motion Video: [https://github.com/dsigma/l3_rocket_certification/wiki/image
 
 Gary Gonchers' Photos
 
-[![Desert Heat 2014](images/medium/Desert_Heat_2014-10.jpg)](images/Desert_Heat_2014-10.jpg)
-[![Desert Heat 2014](images/medium/Desert_Heat_2014-19.jpg)](images/Desert_Heat_2014-19.jpg)
+[![Desert Heat 2014](images/small/Desert_Heat_2014-10.jpg)](images/Desert_Heat_2014-10.jpg)
+[![Desert Heat 2014](images/small/Desert_Heat_2014-19.jpg)](images/Desert_Heat_2014-19.jpg)
 
 ### M1230 Certification Flight
 
