@@ -843,7 +843,7 @@ TeleMetrum Data
 
 [![Certification](images/medium/2014-08-23_M1230_Graph.png)](images/2014-08-23_M1230_Graph.png)
 [![Certification](images/medium/2014-08-23_M1230_Numbers.png)](images/2014-08-23_M1230_Numbers.png)
-[![Certification](images/large/2014-08-23_M1230_Map.png)](images/2014-08-23_M1230_Map.png)
+[![Certification](images/2014-08-23_M1230_Map.png)](images/2014-08-23_M1230_Map.png)
 
 
 ARTS2 Data
