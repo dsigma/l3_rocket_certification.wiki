@@ -91,26 +91,16 @@ Eye bolts are 1/4-20 Stainless Steel, which came with the kit, with a top hex nu
 
 The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. There should be no need to remove these lock nuts. The lower bulkhead has a pair of hex nuts in a jam-nut configuration for the interior half of the bulk head, and the upper side of the bulk will had a normal hex nut to tighten it down. It is expected that from time to time the avionics sled will need to be removed, and it's very easy to 'break' the jam-nut configuration and remove all the nuts with only fingers. The upper side of the bulk head specifically avoids wing nuts as they are critical load bearing nuts and I don't like wing-nuts for critical applications. I may also setup the upper nuts in a jam-nut configuration, or possibly use a lock washer.
 
-[![Electronics Bay 1](images/tiny/IMG_20140203_181855.jpg)]
-(images/IMG_20140203_181855.jpg)
-[![Electronics Bay 2](images/tiny/IMG_20140205_181728.jpg)]
-(images/IMG_20140205_181728.jpg)
-[![Electronics Bay 3](images/tiny/IMG_20140205_181741.jpg)]
-(images/IMG_20140205_181741.jpg)
-[![Electronics Bay 4](images/tiny/IMG_20140205_181748.jpg)]
-(images/IMG_20140205_181748.jpg)
-[![Electronics Bay 5](images/tiny/IMG_20140205_181804.jpg)]
-(images/IMG_20140205_181804.jpg)
-[![Electronics Bay 6](images/tiny/IMG_20140205_181810.jpg)]
-(images/IMG_20140205_181810.jpg)
-[![Electronics Bay 7](images/tiny/IMG_20140209_120137.jpg)]
-(images/IMG_20140209_120137.jpg)
-[![Electronics Bay 8](images/tiny/IMG_20140209_120143.jpg)]
-(images/IMG_20140209_120143.jpg)
-[![Electronics Bay 9](images/tiny/IMG_20140209_120153.jpg)]
-(images/IMG_20140209_120153.jpg)
-[![Electronics Bay 10](images/tiny/IMG_20140215_114829.jpg)]
-(images/IMG_20140215_114829.jpg)
+[![Electronics Bay 1](images/tiny/IMG_20140203_181855.jpg)](images/IMG_20140203_181855.jpg)
+[![Electronics Bay 2](images/tiny/IMG_20140205_181728.jpg)](images/IMG_20140205_181728.jpg)
+[![Electronics Bay 3](images/tiny/IMG_20140205_181741.jpg)](images/IMG_20140205_181741.jpg)
+[![Electronics Bay 4](images/tiny/IMG_20140205_181748.jpg)](images/IMG_20140205_181748.jpg)
+[![Electronics Bay 5](images/tiny/IMG_20140205_181804.jpg)](images/IMG_20140205_181804.jpg)
+[![Electronics Bay 6](images/tiny/IMG_20140205_181810.jpg)](images/IMG_20140205_181810.jpg)
+[![Electronics Bay 7](images/tiny/IMG_20140209_120137.jpg)](images/IMG_20140209_120137.jpg)
+[![Electronics Bay 8](images/tiny/IMG_20140209_120143.jpg)](images/IMG_20140209_120143.jpg)
+[![Electronics Bay 9](images/tiny/IMG_20140209_120153.jpg)](images/IMG_20140209_120153.jpg)
+[![Electronics Bay 10](images/tiny/IMG_20140215_114829.jpg)](images/IMG_20140215_114829.jpg)
 
 
 
@@ -118,79 +108,47 @@ The upper bulkhead use two semi-permanent nylon lock nuts on the all-thread. The
 
 Below are CAD models of roughly what the electronics sled will look like. 
 
-[![Sled 1](images/small/ebay1.png)]
-(images/ebay1.png)
-[![Sled 2](images/small/ebay2.png)]
-(images/ebay2.png)
-[![Sled 3](images/small/ebay3.png)]
-(images/ebay3.png)
-[![Sled 4](images/small/ebay4.png)]
-(images/ebay4.png)
-[![Sled 5](images/small/ebay5.png)]
-(images/ebay5.png)
+[![Sled 1](images/small/ebay1.png)](images/ebay1.png)
+[![Sled 2](images/small/ebay2.png)](images/ebay2.png)
+[![Sled 3](images/small/ebay3.png)](images/ebay3.png)
+[![Sled 4](images/small/ebay4.png)](images/ebay4.png)
+[![Sled 5](images/small/ebay5.png)](images/ebay5.png)
 
 
 I printed out a drawing of the sled plates at a 1:1 scale, then taped them to the fiberglass, traced the edges, then used a spring-punch to transfer the hole centers to the underlying fiberglass. I cut the fiberglass using a diamond blade on a table saw, and drill the holes where the punch had left location marks.
 
 I took some aluminum and milled it down to the dimensions that I wanted, then drilled holes for the rotary switches and 4-40 mounting screws. I milled down some aluminum flat bar to make the 4 corner blocks that slide over the 1/4-20 threaded rod.
 
-[![Sled 6](images/tiny/IMG_20140228_202027.jpg)]
-(images/IMG_20140228_202027.jpg)
-[![Sled 7](images/tiny/IMG_20140228_202854.jpg)]
-(images/IMG_20140228_202854.jpg)
-[![Sled 8](images/tiny/IMG_20140228_205022.jpg)]
-(images/IMG_20140228_205022.jpg)
-[![Sled 9](images/tiny/IMG_20140301_141015.jpg)]
-(images/IMG_20140301_141015.jpg)
-[![Sled 10](images/tiny/IMG_20140301_143148.jpg)]
-(images/IMG_20140301_143148.jpg)
-[![Sled 11](images/tiny/IMG_20140301_152035.jpg)]
-(images/IMG_20140301_152035.jpg)
-[![Sled 12](images/tiny/IMG_20140301_152817.jpg)]
-(images/IMG_20140301_152817.jpg)
-[![Sled 13](images/tiny/IMG_20140305_174151.jpg)]
-(images/IMG_20140305_174151.jpg)
-[![Sled 14](images/tiny/IMG_20140305_174208.jpg)]
-(images/IMG_20140305_174208.jpg)
-[![Sled 15](images/tiny/IMG_20140305_174303.jpg)]
-(images/IMG_20140305_174303.jpg)
-[![Sled 16](images/tiny/IMG_20140316_210533.jpg)]
-(images/IMG_20140316_210533.jpg)
-[![Sled 17](images/tiny/IMG_20140316_210544.jpg)]
-(images/IMG_20140316_210544.jpg)
-[![Sled 18](images/tiny/IMG_20140316_210621.jpg)]
-(images/IMG_20140316_210621.jpg)
-[![Sled 19](images/tiny/IMG_20140319_201233.jpg)]
-(images/IMG_20140319_201233.jpg)
-[![Sled 20](images/tiny/IMG_20140319_204045.jpg)]
-(images/IMG_20140319_204045.jpg)
-[![Sled 21](images/tiny/IMG_20140319_204058.jpg)]
-(images/IMG_20140319_204058.jpg)
-[![Sled 22](images/tiny/IMG_20140319_214633.jpg)]
-(images/IMG_20140319_214633.jpg)
-[![Sled 23](images/tiny/IMG_20140319_214642.jpg)]
-(images/IMG_20140319_214642.jpg)
-[![Sled 24](images/tiny/IMG_20140319_223915.jpg)]
-(images/IMG_20140319_223915.jpg)
-[![Sled 25](images/tiny/IMG_20140319_223931.jpg)]
-(images/IMG_20140319_223931.jpg)
+[![Sled 6](images/tiny/IMG_20140228_202027.jpg)](images/IMG_20140228_202027.jpg)
+[![Sled 7](images/tiny/IMG_20140228_202854.jpg)](images/IMG_20140228_202854.jpg)
+[![Sled 8](images/tiny/IMG_20140228_205022.jpg)](images/IMG_20140228_205022.jpg)
+[![Sled 9](images/tiny/IMG_20140301_141015.jpg)](images/IMG_20140301_141015.jpg)
+[![Sled 10](images/tiny/IMG_20140301_143148.jpg)](images/IMG_20140301_143148.jpg)
+[![Sled 11](images/tiny/IMG_20140301_152035.jpg)](images/IMG_20140301_152035.jpg)
+[![Sled 12](images/tiny/IMG_20140301_152817.jpg)](images/IMG_20140301_152817.jpg)
+[![Sled 13](images/tiny/IMG_20140305_174151.jpg)](images/IMG_20140305_174151.jpg)
+[![Sled 14](images/tiny/IMG_20140305_174208.jpg)](images/IMG_20140305_174208.jpg)
+[![Sled 15](images/tiny/IMG_20140305_174303.jpg)](images/IMG_20140305_174303.jpg)
+[![Sled 16](images/tiny/IMG_20140316_210533.jpg)](images/IMG_20140316_210533.jpg)
+[![Sled 17](images/tiny/IMG_20140316_210544.jpg)](images/IMG_20140316_210544.jpg)
+[![Sled 18](images/tiny/IMG_20140316_210621.jpg)](images/IMG_20140316_210621.jpg)
+[![Sled 19](images/tiny/IMG_20140319_201233.jpg)](images/IMG_20140319_201233.jpg)
+[![Sled 20](images/tiny/IMG_20140319_204045.jpg)](images/IMG_20140319_204045.jpg)
+[![Sled 21](images/tiny/IMG_20140319_204058.jpg)](images/IMG_20140319_204058.jpg)
+[![Sled 22](images/tiny/IMG_20140319_214633.jpg)](images/IMG_20140319_214633.jpg)
+[![Sled 23](images/tiny/IMG_20140319_214642.jpg)](images/IMG_20140319_214642.jpg)
+[![Sled 24](images/tiny/IMG_20140319_223915.jpg)](images/IMG_20140319_223915.jpg)
+[![Sled 25](images/tiny/IMG_20140319_223931.jpg)](images/IMG_20140319_223931.jpg)
 
 I fit and located the upper tube onto the e-bay tube, then taped it in place. Drilled the first hole then installed the screw to make sure it didn't rotate while I was drilling the other 2 holes. I epoxied the T-Nuts in place on the inside, then set the whole assembly on top of the lower tube, made sure to align it properly with the mid-fin, such that when the telemetrum is installed it will be facing forwards, taped it, and drilled holes for the shear pins. I found that it was easiest if I just mashed the shear pins into the holes. Trying to screw them into place didn't really work. To manually remove them, I ended up clipping the head off and pushing them through the hole with a punch.
 
-[![Sled ](images/tiny/IMG_20140308_153458.jpg)]
-(images/IMG_20140308_153458.jpg)
-[![Sled ](images/tiny/IMG_20140308_154530.jpg)]
-(images/IMG_20140308_154530.jpg)
-[![Sled ](images/tiny/IMG_20140308_154628.jpg)]
-(images/IMG_20140308_154628.jpg)
-[![Sled ](images/tiny/IMG_20140308_155919.jpg)]
-(images/IMG_20140308_155919.jpg)
-[![Sled ](images/tiny/IMG_20140309_212208.jpg)]
-(images/IMG_20140309_212208.jpg)
-[![Sled ](images/tiny/IMG_20140309_212453.jpg)]
-(images/IMG_20140309_212453.jpg)
-[![Sled ](images/tiny/IMG_20140309_212509.jpg)]
-(images/IMG_20140309_212509.jpg)
+[![Sled ](images/tiny/IMG_20140308_153458.jpg)](images/IMG_20140308_153458.jpg)
+[![Sled ](images/tiny/IMG_20140308_154530.jpg)](images/IMG_20140308_154530.jpg)
+[![Sled ](images/tiny/IMG_20140308_154628.jpg)](images/IMG_20140308_154628.jpg)
+[![Sled ](images/tiny/IMG_20140308_155919.jpg)](images/IMG_20140308_155919.jpg)
+[![Sled ](images/tiny/IMG_20140309_212208.jpg)](images/IMG_20140309_212208.jpg)
+[![Sled ](images/tiny/IMG_20140309_212453.jpg)](images/IMG_20140309_212453.jpg)
+[![Sled ](images/tiny/IMG_20140309_212509.jpg)](images/IMG_20140309_212509.jpg)
 
 
 ### Schematic
@@ -199,69 +157,52 @@ Below is the schematic for the electronics bay. Rotary switches are used in a do
 
 [Schematic SVG](schematic.svg)
 
-[![Schematic](images/schematic.png)]
-(images/schematic.png)
+[![Schematic](images/schematic.png)](images/schematic.png)
 
 
 ### Aft
 
 A mixture of epoxy and chopped carbon fiber will be used for structural bonding of fins, main tube, motor tube and centering rings. The interior fillets between the fin root and the motor tube will be done via the injection method. Following that, exterior fillets will be added between the fin and the main motor tube. Some fillets will also include colloidal silica as a thickener based on the Wildman instruction manual.
 
-[![Drawing 2](images/tail_asm_1.png)]
-(images/tail_asm_1.png) 
+[![Drawing 2](images/tail_asm_1.png)](images/tail_asm_1.png) 
 
-[![Parts](images/tiny/IMG_20140209_134218.jpg)]
-(images/IMG_20140209_134218.jpg)
-[![Parts](images/tiny/IMG_20140208_232727.jpg)]
-(images/IMG_20140208_232727.jpg)
+[![Parts](images/tiny/IMG_20140209_134218.jpg)](images/IMG_20140209_134218.jpg)
+[![Parts](images/tiny/IMG_20140208_232727.jpg)](images/IMG_20140208_232727.jpg)
 
 
 Locating lines were drawn along the length of tubes in various places, including a line for the rail buttons, lines for where the shear pins will intersect, and lines for where the vents should go. 
 
-[![Parts](images/tiny/IMG_20140209_132134.jpg)]
-(images/IMG_20140209_132134.jpg)
-[![Parts](images/tiny/IMG_20140209_133721.jpg)]
-(images/IMG_20140209_133721.jpg)
+[![Parts](images/tiny/IMG_20140209_132134.jpg)](images/IMG_20140209_132134.jpg)
+[![Parts](images/tiny/IMG_20140209_133721.jpg)](images/IMG_20140209_133721.jpg)
 
 
 The tube ends were not quite square, which was causing alignment issues when butting the ends to each other on the E-Bay and for the motor-to-slimline face and the e-bay bulk plates. I used a square to figure out which side was "high", and put a piece of 80-grit sand paper on a flat surface and sanded the end, pushing harder on the high side then the low side. I did this over a few iterations, sanding then re-checking until it was pretty much square.
 
-[![Parts](images/tiny/IMG_20140302_150239.jpg)]
-(images/IMG_20140302_150239.jpg)
+[![Parts](images/tiny/IMG_20140302_150239.jpg)](images/IMG_20140302_150239.jpg)
 
 
 A slimline motor retainer will be used to retain the motor. An additional plywood centering ring was made to sit just below the lowest centering ring on the motor tube. That plywood will be drilled and machine threaded inserts screwed in, allowing for the slimline screws to be threaded into those and securely mount the slimline to the bottom of the rocket.
 
-[![Parts](images/tiny/IMG_20140208_231322.jpg)]
-(images/IMG_20140208_231322.jpg)
-[![Parts](images/tiny/IMG_20140208_231607.jpg)]
-(images/IMG_20140208_231607.jpg)
+[![Parts](images/tiny/IMG_20140208_231322.jpg)](images/IMG_20140208_231322.jpg)
+[![Parts](images/tiny/IMG_20140208_231607.jpg)](images/IMG_20140208_231607.jpg)
 
 
 The 5/16" 1515 rail buttons will be affixed via 10-24 steel machine screws. The 1/4" 1010 rail buttons will be affixed using 8-32 steel machine screws. T-Nuts will be epoxied in place on the inside wall of the tube. Two different thread pitches will be used in each location to accommodate rail buttons for both 10/10 and 15/15 rails.
 
-[![Parts](images/tiny/IMG_20140208_231033.jpg)]
-(images/IMG_20140208_231033.jpg)
-[![Parts](images/tiny/IMG_20140211_232344.jpg)]
-(images/IMG_20140211_232344.jpg)
-[![Parts](images/tiny/IMG_20140211_232431.jpg)]
-(images/IMG_20140211_232431.jpg)
+[![Parts](images/tiny/IMG_20140208_231033.jpg)](images/IMG_20140208_231033.jpg)
+[![Parts](images/tiny/IMG_20140211_232344.jpg)](images/IMG_20140211_232344.jpg)
+[![Parts](images/tiny/IMG_20140211_232431.jpg)](images/IMG_20140211_232431.jpg)
 
 I buried the T-Nuts for the rail buttons in epoxy on the inside diameter of the fin tube. I tightened up the screws from the outside to hold the t-nut in place, let the epoxy cure, then unscrewed the screws and cleaned up the hole a bit by hand. For the upper T-Nut, I went ahead and drilled the vent hole directly opposite the T-Nuts, thus allowing me to use the injection method to gravity-drop the epoxy into the backside of the upper t-nuts. Again, I used masking tape to make a dam on either side of the t-nuts to hold the epoxy in place. This will will be sanded such that there is a contour going into the inside wall of the fin tube, as I don't want cords or the parachute to snag on anything. Make sure to epoxy the tail t-nuts in place after putting the motor tube in, otherwise the epoxy will interfere with the motor tube centering rings.
 
 I found it difficult to create a contour on the middle chunk of epoxy, so I made up some thick 15 minute hobby epoxy, and put a blob on the edge and set the tube at a 30 degree angle such that the blob would flatten out and create a contour. Let that set and flipped it over to do the other side. The technique worked great and there is a nice smooth finish for it.
 
 
-[![Parts](images/tiny/IMG_20140215_124049.jpg)]
-(images/IMG_20140215_124049.jpg)
-[![Parts](images/tiny/IMG_20140216_100207.jpg)]
-(images/IMG_20140216_100207.jpg)
-[![Parts](images/tiny/IMG_20140216_103553.jpg)]
-(images/IMG_20140216_103553.jpg)
-[![Parts](images/tiny/IMG_20140217_205406.jpg)]
-(images/IMG_20140217_205406.jpg)
-[![Parts](images/tiny/IMG_20140217_211916.jpg)]
-(images/IMG_20140217_211916.jpg)
+[![Parts](images/tiny/IMG_20140215_124049.jpg)](images/IMG_20140215_124049.jpg)
+[![Parts](images/tiny/IMG_20140216_100207.jpg)](images/IMG_20140216_100207.jpg)
+[![Parts](images/tiny/IMG_20140216_103553.jpg)](images/IMG_20140216_103553.jpg)
+[![Parts](images/tiny/IMG_20140217_205406.jpg)](images/IMG_20140217_205406.jpg)
+[![Parts](images/tiny/IMG_20140217_211916.jpg)](images/IMG_20140217_211916.jpg)
 
 
 
