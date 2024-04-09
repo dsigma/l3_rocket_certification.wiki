@@ -71,14 +71,19 @@ These photos show the layout of the various components, before actual assembly.
 
 [![Pre Assembly 1](images/tiny/20140108_215533_Pre_Assembly.jpg)]
 (images/20140108_215533_Pre_Assembly.jpg)
+
 [![Pre Assembly 1a](images/tiny/20140108_215533_Pre_Assembly_annotated.jpg)]
 (images/20140108_215533_Pre_Assembly_annotated.jpg)
+
 [![Pre Assembly 2](images/tiny/20140108_215601_Pre_Assembly.jpg)]
 (images/20140108_215601_Pre_Assembly.jpg)
+
 [![Pre Assembly 3](images/tiny/20140108_215610_Pre_Assembly.jpg)]
 (images/20140108_215610_Pre_Assembly.jpg)
+
 [![Pre Assembly 4](images/tiny/20140108_215616_Pre_Assembly.jpg)]
 (images/20140108_215616_Pre_Assembly.jpg)
+
 [![Pre Assembly 5](images/tiny/20140108_215648_Pre_Assembly.jpg)]
 (images/20140108_215648_Pre_Assembly.jpg)
 
