@@ -62,8 +62,7 @@ The main altimeter will be configured to deploy the drogue 0.5 second after apog
 
 Assembly procedures will largely follow the instructions from Wildman Rocketry, [Extreme Wildman Instructions](https://github.com/dsigma/l3_rocket_certification/blob/master/Extreme_Wildman_Instructions.pdf) . These procedures are tested and proven and known to work well. 
 
-[![Drawing 1](images/full_rocket_drawing.png)]
-(images/full_rocket_drawing.png)
+[![Drawing 1](images/full_rocket_drawing.png)](images/full_rocket_drawing.png)
 
 ### Pre-Assembly Photos
 
@@ -80,10 +79,8 @@ These photos show the layout of the various components, before actual assembly.
 
 Fiberglass parts were soaked in water for 24 hours to dissolve any remaining mold release agent on the fiberglass. 
 
-[![Soaking 1](images/tiny/IMG_20140205_155118.jpg)]
-(images/IMG_20140205_155118.jpg)
-[![Soaking 2](images/tiny/IMG_20140205_155127.jpg)]
-(images/IMG_20140205_155127.jpg)
+[![Soaking 1](images/tiny/IMG_20140205_155118.jpg)](images/IMG_20140205_155118.jpg)
+[![Soaking 2](images/tiny/IMG_20140205_155127.jpg)](images/IMG_20140205_155127.jpg)
 
 ### Electronics Bay
 
@@ -208,167 +205,101 @@ I found it difficult to create a contour on the middle chunk of epoxy, so I made
 
 The recovery harness was epoxied to the outside diameter of the motor tube and buried in epoxy to provide additional mechanical support. This much epoxy is probably a bit excessive, but meh, I had the epoxy and I don't care about weight... 
 
-[![Parts](images/tiny/IMG_20140216_093651.jpg)]
-(images/IMG_20140216_093651.jpg)
-[![Parts](images/tiny/IMG_20140216_093704.jpg)]
-(images/IMG_20140216_093704.jpg)
-[![Parts](images/tiny/IMG_20140216_100610.jpg)]
-(images/IMG_20140216_100610.jpg)
-[![Parts](images/tiny/IMG_20140216_103635.jpg)]
-(images/IMG_20140216_103635.jpg)
-[![Parts](images/tiny/IMG_20140216_110401.jpg)]
-(images/IMG_20140216_110401.jpg)
-[![Parts](images/tiny/IMG_20140217_104322.jpg)]
-(images/IMG_20140217_104322.jpg)
-[![Parts](images/tiny/IMG_20140217_104929.jpg)]
-(images/IMG_20140217_104929.jpg)
-[![Parts](images/tiny/IMG_20140217_104940.jpg)]
-(images/IMG_20140217_104940.jpg)
-[![Parts](images/tiny/IMG_20140217_105503.jpg)]
-(images/IMG_20140217_105503.jpg)
-[![Parts](images/tiny/IMG_20140217_105529.jpg)]
-(images/IMG_20140217_105529.jpg)
-[![Parts](images/tiny/IMG_20140217_205541.jpg)]
-(images/IMG_20140217_205541.jpg)
-[![Parts](images/tiny/IMG_20140217_205553.jpg)]
-(images/IMG_20140217_205553.jpg)
-[![Parts](images/tiny/IMG_20140217_205609.jpg)]
-(images/IMG_20140217_205609.jpg)
-[![Parts](images/tiny/IMG_20140217_210144.jpg)]
-(images/IMG_20140217_210144.jpg)
-[![Parts](images/tiny/IMG_20140217_210201.jpg)]
-(images/IMG_20140217_210201.jpg)
+[![Parts](images/tiny/IMG_20140216_093651.jpg)](images/IMG_20140216_093651.jpg)
+[![Parts](images/tiny/IMG_20140216_093704.jpg)](images/IMG_20140216_093704.jpg)
+[![Parts](images/tiny/IMG_20140216_100610.jpg)](images/IMG_20140216_100610.jpg)
+[![Parts](images/tiny/IMG_20140216_103635.jpg)](images/IMG_20140216_103635.jpg)
+[![Parts](images/tiny/IMG_20140216_110401.jpg)](images/IMG_20140216_110401.jpg)
+[![Parts](images/tiny/IMG_20140217_104322.jpg)](images/IMG_20140217_104322.jpg)
+[![Parts](images/tiny/IMG_20140217_104929.jpg)](images/IMG_20140217_104929.jpg)
+[![Parts](images/tiny/IMG_20140217_104940.jpg)](images/IMG_20140217_104940.jpg)
+[![Parts](images/tiny/IMG_20140217_105503.jpg)](images/IMG_20140217_105503.jpg)
+[![Parts](images/tiny/IMG_20140217_105529.jpg)](images/IMG_20140217_105529.jpg)
+[![Parts](images/tiny/IMG_20140217_205541.jpg)](images/IMG_20140217_205541.jpg)
+[![Parts](images/tiny/IMG_20140217_205553.jpg)](images/IMG_20140217_205553.jpg)
+[![Parts](images/tiny/IMG_20140217_205609.jpg)](images/IMG_20140217_205609.jpg)
+[![Parts](images/tiny/IMG_20140217_210144.jpg)](images/IMG_20140217_210144.jpg)
+[![Parts](images/tiny/IMG_20140217_210201.jpg)](images/IMG_20140217_210201.jpg)
 
 
 
 For fin alignment during epoxying, I generated a paper alignment guide from http://www.payloadbay.com/index.php and used spray adhesive to affix it to a piece of plywood. I then used a table router to route out the center, and screwed in 2x4's from the bottom. 
 
-[![Parts](images/tiny/IMG_20140209_121457.jpg)]
-(images/IMG_20140209_121457.jpg)
-[![Parts](images/tiny/IMG_20140209_122029.jpg)]
-(images/IMG_20140209_122029.jpg)
-[![Parts](images/tiny/IMG_20140209_123818.jpg)]
-(images/IMG_20140209_123818.jpg)
-[![Parts](images/tiny/IMG_20140209_125146.jpg)]
-(images/IMG_20140209_125146.jpg)
-[![Parts](images/tiny/IMG_20140209_125227.jpg)]
-(images/IMG_20140209_125227.jpg)
-[![Parts](images/tiny/IMG_20140209_130258.jpg)]
-(images/IMG_20140209_130258.jpg)
-[![Parts](images/tiny/IMG_20140209_130311.jpg)]
-(images/IMG_20140209_130311.jpg)
-[![Parts](images/tiny/IMG_20140209_130321.jpg)]
-(images/IMG_20140209_130321.jpg)
-[![Parts](images/tiny/IMG_20140217_210347.jpg)]
-(images/IMG_20140217_210347.jpg)
+[![Parts](images/tiny/IMG_20140209_121457.jpg)](images/IMG_20140209_121457.jpg)
+[![Parts](images/tiny/IMG_20140209_122029.jpg)](images/IMG_20140209_122029.jpg)
+[![Parts](images/tiny/IMG_20140209_123818.jpg)](images/IMG_20140209_123818.jpg)
+[![Parts](images/tiny/IMG_20140209_125146.jpg)](images/IMG_20140209_125146.jpg)
+[![Parts](images/tiny/IMG_20140209_125227.jpg)](images/IMG_20140209_125227.jpg)
+[![Parts](images/tiny/IMG_20140209_130258.jpg)](images/IMG_20140209_130258.jpg)
+[![Parts](images/tiny/IMG_20140209_130311.jpg)](images/IMG_20140209_130311.jpg)
+[![Parts](images/tiny/IMG_20140209_130321.jpg)](images/IMG_20140209_130321.jpg)
+[![Parts](images/tiny/IMG_20140217_210347.jpg)](images/IMG_20140217_210347.jpg)
 
 
 
 To tack the fins in place, a bead of epoxy was run along the motor tube and the root of the fins, the fins were inserted into the tube, rear centering ring put in placed, the fins were clamped such that they were pushed up against the motor tube on the jig and let cure. To confirm, fin tip-to-tip measurements were taken and all of them came out to about 1/32" of an inch of each other, indicating that they were indexed almost exactly 120 degrees from each other as we want. A small amount of epoxy was used on the rear CR to make sure it was sealed up. This was then sanded in preparation for the wood centering ring.
 
-[![Parts](images/tiny/IMG_20140219_212343.jpg)]
-(images/IMG_20140219_212343.jpg)
-[![Parts](images/tiny/IMG_20140219_212840.jpg)]
-(images/IMG_20140219_212840.jpg)
-[![Parts](images/tiny/IMG_20140219_215133.jpg)]
-(images/IMG_20140219_215133.jpg)
-[![Parts](images/tiny/IMG_20140219_215140.jpg)]
-(images/IMG_20140219_215140.jpg)
-[![Parts](images/tiny/IMG_20140219_215147.jpg)]
-(images/IMG_20140219_215147.jpg)
-[![Parts](images/tiny/IMG_20140222_165841.jpg)]
-(images/IMG_20140222_165841.jpg)
-[![Parts](images/tiny/IMG_20140222_170327.jpg)]
-(images/IMG_20140222_170327.jpg)
+[![Parts](images/tiny/IMG_20140219_212343.jpg)](images/IMG_20140219_212343.jpg)
+[![Parts](images/tiny/IMG_20140219_212840.jpg)](images/IMG_20140219_212840.jpg)
+[![Parts](images/tiny/IMG_20140219_215133.jpg)](images/IMG_20140219_215133.jpg)
+[![Parts](images/tiny/IMG_20140219_215140.jpg)](images/IMG_20140219_215140.jpg)
+[![Parts](images/tiny/IMG_20140219_215147.jpg)](images/IMG_20140219_215147.jpg)
+[![Parts](images/tiny/IMG_20140222_165841.jpg)](images/IMG_20140222_165841.jpg)
+[![Parts](images/tiny/IMG_20140222_170327.jpg)](images/IMG_20140222_170327.jpg)
 
 A mixture of epoxy and chopped carbon was injected into the cavity between the fin tube and the motor tube. It was held at alternate 45 degree angles to get the epoxy to flow up and down the length, then leveled in both planes and let to cure. The epoxy wanted to slowly ooz out of the injection holes (which also indicated that it was full internally), so tape was placed over the holes to slow the rate of oozing.
 
-[![Parts](images/tiny/IMG_20140222_172903.jpg)]
-(images/IMG_20140222_172903.jpg)
-[![Parts](images/tiny/IMG_20140222_173256.jpg)]
-(images/IMG_20140222_173256.jpg)
-[![Parts](images/tiny/IMG_20140222_175846.jpg)]
-(images/IMG_20140222_175846.jpg)
-[![Parts](images/tiny/IMG_20140223_220842.jpg)]
-(images/IMG_20140223_220842.jpg)
-[![Parts](images/tiny/IMG_20140224_185039.jpg)]
-(images/IMG_20140224_185039.jpg)
+[![Parts](images/tiny/IMG_20140222_172903.jpg)](images/IMG_20140222_172903.jpg)
+[![Parts](images/tiny/IMG_20140222_173256.jpg)](images/IMG_20140222_173256.jpg)
+[![Parts](images/tiny/IMG_20140222_175846.jpg)](images/IMG_20140222_175846.jpg)
+[![Parts](images/tiny/IMG_20140223_220842.jpg)](images/IMG_20140223_220842.jpg)
+[![Parts](images/tiny/IMG_20140224_185039.jpg)](images/IMG_20140224_185039.jpg)
 
 The rear wood centering ring was drilled, and the screw inserts screwed in. The outside of the wood ring and inside pocket at the end of the rocket was coated and shallow filled with epoxy, thus forming a small bath of epoxy. The entire ring was placed in place. The motor was put in and clamped down to ensure that the edge of the motor was in plane with the slimline retainer so that forces would be evenly distributed over the face of the retainer.
 
-[![Parts](images/tiny/IMG_20140224_190941.jpg)]
-(images/IMG_20140224_190941.jpg)
-[![Parts](images/tiny/IMG_20140224_193122.jpg)]
-(images/IMG_20140224_193122.jpg)
-[![Parts](images/tiny/IMG_20140224_193813.jpg)]
-(images/IMG_20140224_193813.jpg)
-[![Parts](images/tiny/IMG_20140224_194500.jpg)]
-(images/IMG_20140224_194500.jpg)
-[![Parts](images/tiny/IMG_20140224_194929.jpg)]
-(images/IMG_20140224_194929.jpg)
-[![Parts](images/tiny/IMG_20140224_201618.jpg)]
-(images/IMG_20140224_201618.jpg)
+[![Parts](images/tiny/IMG_20140224_190941.jpg)](images/IMG_20140224_190941.jpg)
+[![Parts](images/tiny/IMG_20140224_193122.jpg)](images/IMG_20140224_193122.jpg)
+[![Parts](images/tiny/IMG_20140224_193813.jpg)](images/IMG_20140224_193813.jpg)
+[![Parts](images/tiny/IMG_20140224_194500.jpg)](images/IMG_20140224_194500.jpg)
+[![Parts](images/tiny/IMG_20140224_194929.jpg)](images/IMG_20140224_194929.jpg)
+[![Parts](images/tiny/IMG_20140224_201618.jpg)](images/IMG_20140224_201618.jpg)
 
 
 
 External Fin Fillets
 
-[![Parts](images/tiny/IMG_20140226_184600.jpg)]
-(images/IMG_20140226_184600.jpg)
-[![Parts](images/tiny/IMG_20140226_184608.jpg)]
-(images/IMG_20140226_184608.jpg)
-[![Parts](images/tiny/IMG_20140226_190200.jpg)]
-(images/IMG_20140226_190200.jpg)
-[![Parts](images/tiny/IMG_20140226_195049.jpg)]
-(images/IMG_20140226_195049.jpg)
-[![Parts](images/tiny/IMG_20140228_101111.jpg)]
-(images/IMG_20140228_101111.jpg)
-[![Parts](images/tiny/IMG_20140228_101128.jpg)]
-(images/IMG_20140228_101128.jpg)
-[![Parts](images/tiny/IMG_20140301_111554.jpg)]
-(images/IMG_20140301_111554.jpg)
-[![Parts](images/tiny/IMG_20140308_160214.jpg)]
-(images/IMG_20140308_160214.jpg)
-[![Parts](images/tiny/IMG_20140323_121554.jpg)]
-(images/IMG_20140323_121554.jpg)
+[![Parts](images/tiny/IMG_20140226_184600.jpg)](images/IMG_20140226_184600.jpg)
+[![Parts](images/tiny/IMG_20140226_184608.jpg)](images/IMG_20140226_184608.jpg)
+[![Parts](images/tiny/IMG_20140226_190200.jpg)](images/IMG_20140226_190200.jpg)
+[![Parts](images/tiny/IMG_20140226_195049.jpg)](images/IMG_20140226_195049.jpg)
+[![Parts](images/tiny/IMG_20140228_101111.jpg)](images/IMG_20140228_101111.jpg)
+[![Parts](images/tiny/IMG_20140228_101128.jpg)](images/IMG_20140228_101128.jpg)
+[![Parts](images/tiny/IMG_20140301_111554.jpg)](images/IMG_20140301_111554.jpg)
+[![Parts](images/tiny/IMG_20140308_160214.jpg)](images/IMG_20140308_160214.jpg)
+[![Parts](images/tiny/IMG_20140323_121554.jpg)](images/IMG_20140323_121554.jpg)
 
 
 The nose cone was built to allow some extra space above the parachute for the shock cord. I epoxied the two bulk plates together, then let the epoxy squish out the edges of the plates and affixed it to the top of the coupler. Let that cure, and epoxied it into the nosecone itself. I drilled a small vent hole in the bulk plate to allow for air transfer while I inserted the coupler into the nosecone itself. After that cured, I added additional re-enforcing epoxy to the interior of the coupler.
 
-[![Parts](images/tiny/IMG_20140330_110123.jpg)]
-(images/IMG_20140330_110123.jpg)
-[![Parts](images/tiny/IMG_20140330_112444.jpg)]
-(images/IMG_20140330_112444.jpg)
-[![Parts](images/tiny/IMG_20140330_210314.jpg)]
-(images/IMG_20140330_210314.jpg)
-[![Parts](images/tiny/IMG_20140330_210403.jpg)]
-(images/IMG_20140330_210403.jpg)
-[![Parts](images/tiny/IMG_20140330_210816.jpg)]
-(images/IMG_20140330_210816.jpg)
-[![Parts](images/tiny/IMG_20140330_213017.jpg)]
-(images/IMG_20140330_213017.jpg)
-[![Parts](images/tiny/IMG_20140330_213104.jpg)]
-(images/IMG_20140330_213104.jpg)
-[![Parts](images/tiny/IMG_20140331_211950.jpg)]
-(images/IMG_20140331_211950.jpg)
-[![Parts](images/tiny/IMG_20140402_210352.jpg)]
-(images/IMG_20140402_210352.jpg)
+[![Parts](images/tiny/IMG_20140330_110123.jpg)](images/IMG_20140330_110123.jpg)
+[![Parts](images/tiny/IMG_20140330_112444.jpg)](images/IMG_20140330_112444.jpg)
+[![Parts](images/tiny/IMG_20140330_210314.jpg)](images/IMG_20140330_210314.jpg)
+[![Parts](images/tiny/IMG_20140330_210403.jpg)](images/IMG_20140330_210403.jpg)
+[![Parts](images/tiny/IMG_20140330_210816.jpg)](images/IMG_20140330_210816.jpg)
+[![Parts](images/tiny/IMG_20140330_213017.jpg)](images/IMG_20140330_213017.jpg)
+[![Parts](images/tiny/IMG_20140330_213104.jpg)](images/IMG_20140330_213104.jpg)
+[![Parts](images/tiny/IMG_20140331_211950.jpg)](images/IMG_20140331_211950.jpg)
+[![Parts](images/tiny/IMG_20140402_210352.jpg)](images/IMG_20140402_210352.jpg)
 
 
 75mm and 54mm Motor Casings. An Areopac 74mm to 54mm adapter will be used for an initial test flight of the airframe on the K motor.
 
-[![Parts](images/tiny/IMG_20140208_232828.jpg)]
-(images/IMG_20140208_232828.jpg)
-[![Parts](images/tiny/IMG_20140208_233031.jpg)]
-(images/IMG_20140208_233031.jpg)
-[![Parts](images/tiny/IMG_20140209_113630.jpg)]
-(images/IMG_20140209_113630.jpg)
-[![Parts](images/tiny/IMG_20140209_113641.jpg)]
-(images/IMG_20140209_113641.jpg)
-[![Parts](images/tiny/IMG_20140209_113856.jpg)]
-(images/IMG_20140209_113856.jpg)
-[![Parts](images/tiny/IMG_20140209_113910.jpg)]
-(images/IMG_20140209_113910.jpg)
+[![Parts](images/tiny/IMG_20140208_232828.jpg)](images/IMG_20140208_232828.jpg)
+[![Parts](images/tiny/IMG_20140208_233031.jpg)](images/IMG_20140208_233031.jpg)
+[![Parts](images/tiny/IMG_20140209_113630.jpg)](images/IMG_20140209_113630.jpg)
+[![Parts](images/tiny/IMG_20140209_113641.jpg)](images/IMG_20140209_113641.jpg)
+[![Parts](images/tiny/IMG_20140209_113856.jpg)](images/IMG_20140209_113856.jpg)
+[![Parts](images/tiny/IMG_20140209_113910.jpg)](images/IMG_20140209_113910.jpg)
 
 
 
